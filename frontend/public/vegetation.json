@@ -1,0 +1,34 @@
+{
+  "period": {
+    "start": "2022-12-01",
+    "end": "2023-02-28"
+  },
+  "scenes": [
+    { "id": "LC08_L2SP_225084_20221209_02_T1", "datetime": "2022-12-09T13:45:10.236985Z", "scene_cloud_cover": 0.0 },
+    { "id": "LC09_L2SP_225084_20221217_02_T1", "datetime": "2022-12-17T13:45:04.241166Z", "scene_cloud_cover": 24.47 },
+    { "id": "LC08_L2SP_225084_20221225_02_T1", "datetime": "2022-12-25T13:45:01.624451Z", "scene_cloud_cover": 24.72 },
+    { "id": "LC09_L2SP_225084_20230102_02_T1", "datetime": "2023-01-02T13:45:05.253449Z", "scene_cloud_cover": 1.1 },
+    { "id": "LC09_L2SP_225084_20230203_02_T1", "datetime": "2023-02-03T13:45:07.384470Z", "scene_cloud_cover": 41.13 },
+    { "id": "LC08_L2SP_225084_20230211_02_T1", "datetime": "2023-02-11T13:44:56.598147Z", "scene_cloud_cover": 0.04 },
+    { "id": "LC09_L2SP_224084_20230212_02_T1", "datetime": "2023-02-12T13:38:56.766201Z", "scene_cloud_cover": 29.84 },
+    { "id": "LC09_L2SP_225084_20230219_02_T1", "datetime": "2023-02-19T13:45:00.365687Z", "scene_cloud_cover": 1.63 },
+    { "id": "LC08_L2SP_225084_20230227_02_T1", "datetime": "2023-02-27T13:44:41.511435Z", "scene_cloud_cover": 1.26 }
+  ],
+  "comunas": {
+    "1": { "ndvi": { "mean": 0.272, "coverage": 0.9772, "mean_observations": 4.6 } },
+    "2": { "ndvi": { "mean": 0.221, "coverage": 0.9976, "mean_observations": 4.93 } },
+    "3": { "ndvi": { "mean": 0.163, "coverage": 1.0, "mean_observations": 3.24 } },
+    "4": { "ndvi": { "mean": 0.216, "coverage": 0.9992, "mean_observations": 3.74 } },
+    "5": { "ndvi": { "mean": 0.192, "coverage": 1.0, "mean_observations": 3.46 } },
+    "6": { "ndvi": { "mean": 0.256, "coverage": 1.0, "mean_observations": 3.64 } },
+    "7": { "ndvi": { "mean": 0.229, "coverage": 1.0, "mean_observations": 3.44 } },
+    "8": { "ndvi": { "mean": 0.292, "coverage": 0.9868, "mean_observations": 4.34 } },
+    "9": { "ndvi": { "mean": 0.236, "coverage": 0.9998, "mean_observations": 3.65 } },
+    "10": { "ndvi": { "mean": 0.237, "coverage": 1.0, "mean_observations": 3.12 } },
+    "11": { "ndvi": { "mean": 0.257, "coverage": 1.0, "mean_observations": 3.57 } },
+    "12": { "ndvi": { "mean": 0.301, "coverage": 0.9999, "mean_observations": 4.05 } },
+    "13": { "ndvi": { "mean": 0.341, "coverage": 0.9975, "mean_observations": 4.4 } },
+    "14": { "ndvi": { "mean": 0.33, "coverage": 0.9942, "mean_observations": 4.72 } },
+    "15": { "ndvi": { "mean": 0.275, "coverage": 1.0, "mean_observations": 3.26 } }
+  }
+}

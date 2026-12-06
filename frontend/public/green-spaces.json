@@ -1,0 +1,77 @@
+[
+  {
+    "comuna": 1,
+    "year": 2018,
+    "green_space_hectares_per_1000_inhabitants": 1.852
+  },
+  {
+    "comuna": 2,
+    "year": 2018,
+    "green_space_hectares_per_1000_inhabitants": 0.497
+  },
+  {
+    "comuna": 3,
+    "year": 2018,
+    "green_space_hectares_per_1000_inhabitants": 0.049
+  },
+  {
+    "comuna": 4,
+    "year": 2018,
+    "green_space_hectares_per_1000_inhabitants": 0.422
+  },
+  {
+    "comuna": 5,
+    "year": 2018,
+    "green_space_hectares_per_1000_inhabitants": 0.019
+  },
+  {
+    "comuna": 6,
+    "year": 2018,
+    "green_space_hectares_per_1000_inhabitants": 0.151
+  },
+  {
+    "comuna": 7,
+    "year": 2018,
+    "green_space_hectares_per_1000_inhabitants": 0.171
+  },
+  {
+    "comuna": 8,
+    "year": 2018,
+    "green_space_hectares_per_1000_inhabitants": 1.411
+  },
+  {
+    "comuna": 9,
+    "year": 2018,
+    "green_space_hectares_per_1000_inhabitants": 0.666
+  },
+  {
+    "comuna": 10,
+    "year": 2018,
+    "green_space_hectares_per_1000_inhabitants": 0.141
+  },
+  {
+    "comuna": 11,
+    "year": 2018,
+    "green_space_hectares_per_1000_inhabitants": 0.332
+  },
+  {
+    "comuna": 12,
+    "year": 2018,
+    "green_space_hectares_per_1000_inhabitants": 0.752
+  },
+  {
+    "comuna": 13,
+    "year": 2018,
+    "green_space_hectares_per_1000_inhabitants": 0.482
+  },
+  {
+    "comuna": 14,
+    "year": 2018,
+    "green_space_hectares_per_1000_inhabitants": 1.384
+  },
+  {
+    "comuna": 15,
+    "year": 2018,
+    "green_space_hectares_per_1000_inhabitants": 0.175
+  }
+]

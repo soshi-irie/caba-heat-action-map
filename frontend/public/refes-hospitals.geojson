@@ -1,0 +1,2776 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3903943,
+          -34.6107735
+        ]
+      },
+      "properties": {
+        "id": 14020012315294,
+        "nombre": "CLINICA BASILEA S.A. D",
+        "tipo": "Mediano riesgo con internación con cuidados especiales",
+        "dirreccion": "SOLIS 1025",
+        "comuna": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3903207,
+          -34.6332538
+        ]
+      },
+      "properties": {
+        "id": 13020012315286,
+        "nombre": "INSTITUTO FRENOPATICO S.A. (M)",
+        "tipo": "Mediano riesgo con internación con cuidados especiales",
+        "dirreccion": "AVENIDA ENTRE RIOS 2144",
+        "comuna": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3911943,
+          -34.6143678
+        ]
+      },
+      "properties": {
+        "id": 14020012315317,
+        "nombre": "INSTITUTO DE CARDIOLOGIA Y CIRUGIA CARDIOVASCULAR - FUNDACION FAVALORO (EDIFICIO CENTRAL)",
+        "tipo": "Alto riesgo con terapia intensiva especializada",
+        "dirreccion": "Av. Belgrano 1746",
+        "comuna": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4016762,
+          -34.5846894
+        ]
+      },
+      "properties": {
+        "id": 10020012215213,
+        "nombre": "HOSPITAL GENERAL DE AGUDOS BERNARDINO RIVADAVIA",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "AV. GENERAL LAS HERAS 2670",
+        "comuna": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4113926,
+          -34.5941751
+        ]
+      },
+      "properties": {
+        "id": 11020012215259,
+        "nombre": "HOSPITAL GENERAL DE NIÑOS DR. RICARDO GUTIERREZ",
+        "tipo": "Alto riesgo con terapia intensiva especializada",
+        "dirreccion": "Gallo 1330",
+        "comuna": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4131987,
+          -34.5947223
+        ]
+      },
+      "properties": {
+        "id": 14020012315301,
+        "nombre": "FUNDACION DE LA HEMOFILIA",
+        "tipo": "Mediano riesgo con internación con cuidados especiales",
+        "dirreccion": "SOLER 3485",
+        "comuna": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3990854,
+          -34.5859546
+        ]
+      },
+      "properties": {
+        "id": 13020012315276,
+        "nombre": "CLINICA LAS HERAS",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Las Heras 2492",
+        "comuna": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3977673,
+          -34.5880603
+        ]
+      },
+      "properties": {
+        "id": 14020012315288,
+        "nombre": "CENTRO DE INTERNACION E INVESTIGACION CLINICA FUNDALEU",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "JOSE EVARISTO URIBURU 1450 / 1520",
+        "comuna": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4335006,
+          -34.5774442
+        ]
+      },
+      "properties": {
+        "id": 14020012315326,
+        "nombre": "INSTITUTO SACRE COEUR",
+        "tipo": "Alto riesgo con terapia intensiva especializada",
+        "dirreccion": "Paraguay 3128",
+        "comuna": 14
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4096878,
+          -34.5941258
+        ]
+      },
+      "properties": {
+        "id": 13020012315272,
+        "nombre": "CLINICA DE NEUROPSIQUIATRIA Y PSICOLOGIA MEDICA S.A. (M)",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "MANSILLA 3057",
+        "comuna": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4428447,
+          -34.582211
+        ]
+      },
+      "properties": {
+        "id": 13020012315284,
+        "nombre": "INSTITUTO DE PSICOPATOLOGIA NUESTRA SEÑORA DE LUJAN S.R.L.",
+        "tipo": "Mediano riesgo con internación con cuidados especiales",
+        "dirreccion": "JOSE ANTONIO CABRERA 3314/20",
+        "comuna": 14
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3944684,
+          -34.5853309
+        ]
+      },
+      "properties": {
+        "id": 10020012315234,
+        "nombre": "SANATORIO AGOTE",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Dr. Luis Agote 2477",
+        "comuna": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4120171,
+          -34.6088795
+        ]
+      },
+      "properties": {
+        "id": 10020012315235,
+        "nombre": "SANATORIO ANCHORENA",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Anchorena 1872",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3956052,
+          -34.598686
+        ]
+      },
+      "properties": {
+        "id": 13020012315277,
+        "nombre": "CLINICA MODELO DE PSIQUIATRIA S.A. (M)",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "PARAGUAY 1983",
+        "comuna": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4014075,
+          -34.5920375
+        ]
+      },
+      "properties": {
+        "id": 10020012315204,
+        "nombre": "HOSPITAL ALEMAN",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Avenida Pueyrredón 1650",
+        "comuna": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4009243,
+          -34.5966125
+        ]
+      },
+      "properties": {
+        "id": 10020012315226,
+        "nombre": "INSTITUTO ARGENTINO DE DIAGNOSTICO Y TRATAMIENTO S.A.",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Marcelo T. de Alvear 2346",
+        "comuna": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4079701,
+          -34.5864867
+        ]
+      },
+      "properties": {
+        "id": 10020012315191,
+        "nombre": "CLINICA DEL SOL",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Avenida Coronel Díaz 2211",
+        "comuna": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3876063,
+          -34.5901378
+        ]
+      },
+      "properties": {
+        "id": 10020012315251,
+        "nombre": "SANATORIO QUINTANA",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Av. Presidente Quintana 281",
+        "comuna": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4101064,
+          -34.5916211
+        ]
+      },
+      "properties": {
+        "id": 10020012315252,
+        "nombre": "SANATORIO SAN JOSE",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Sánchez de Bustamante 1674",
+        "comuna": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.400946,
+          -34.5984717
+        ]
+      },
+      "properties": {
+        "id": 10020012315249,
+        "nombre": "SANATORIO OTAMENDI Y MIROLI S.A.",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Azcuénaga 870",
+        "comuna": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.407763,
+          -34.5875104
+        ]
+      },
+      "properties": {
+        "id": 10020012315185,
+        "nombre": "CLINICA BAZTERRICA S.A.",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Billinghurst 2072 (esquina Juncal)",
+        "comuna": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4017694,
+          -34.5937988
+        ]
+      },
+      "properties": {
+        "id": 10020012315201,
+        "nombre": "CLINICA Y MATERNIDAD SUIZO ARGENTINA",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Av. Pueyrredón 1461",
+        "comuna": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4352834,
+          -34.576044
+        ]
+      },
+      "properties": {
+        "id": 10020012315461,
+        "nombre": "CLINICA NUEVO PALERMO",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Paraguay 3144",
+        "comuna": 14
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4000403,
+          -34.598964
+        ]
+      },
+      "properties": {
+        "id": 10020012515209,
+        "nombre": "HOSPITAL DE CLINICAS JOSE DE SAN MARTIN",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "AV. CÓRDOBA 2351",
+        "comuna": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3999134,
+          -34.5970303
+        ]
+      },
+      "properties": {
+        "id": 50020012517474,
+        "nombre": "INSTITUTO DE INVESTIGACIONES CARDIOLOGICAS PROF. DR. ALBERTO C. TAQUINI",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Marcelo T. de Alvear 2270",
+        "comuna": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4101818,
+          -34.6180444
+        ]
+      },
+      "properties": {
+        "id": 10020012215211,
+        "nombre": "HOSPITAL GENERAL DE AGUDOS JOSE MARIA RAMOS MEJIA",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "GENERAL URQUIZA 609",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4077439,
+          -34.6182687
+        ]
+      },
+      "properties": {
+        "id": 14020012317377,
+        "nombre": "CLINICA SANTA CATALINA - ANEXO",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "México 2990",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3918094,
+          -34.6185334
+        ]
+      },
+      "properties": {
+        "id": 13020012316436,
+        "nombre": "FUNDACION MANANTIALES - SEDE CENTRAL (A)",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Av. Entre Ríos 831",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3955657,
+          -34.6083155
+        ]
+      },
+      "properties": {
+        "id": 50020012316714,
+        "nombre": "CLINICA A.M.E.B.P.B.A.  ASOCIACION MUTUALISTA DE EMPLEADOS DEL BANCO DE LA PROVINCIA DE BUENOS AIRES",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Bartolomé Mitre 2040",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4079487,
+          -34.6144304
+        ]
+      },
+      "properties": {
+        "id": 10020012315255,
+        "nombre": "SOCIEDAD ESPAÑOLA DE BENEFICENCIA HOSPITAL ESPAÑOL",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Avenida Belgrano 2975",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4074801,
+          -34.6138497
+        ]
+      },
+      "properties": {
+        "id": 14020012315324,
+        "nombre": "INSTITUTO MEDICO DE ALTA COMPLEJIDAD",
+        "tipo": "Alto riesgo con terapia intensiva especializada",
+        "dirreccion": "Moreno 2950",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3927196,
+          -34.6069001
+        ]
+      },
+      "properties": {
+        "id": 14020012315296,
+        "nombre": "CLINICA DE MICROCIRUGIA S.A.",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "TENIENTE GENERAL JUAN DOMINGO PERON 1834",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4042344,
+          -34.6004392
+        ]
+      },
+      "properties": {
+        "id": 10020012315482,
+        "nombre": "SANATORIO PRIVADO DEL CENTRO",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Av. Pueyrredón 845",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4129241,
+          -34.6034179
+        ]
+      },
+      "properties": {
+        "id": 14020012315300,
+        "nombre": "CLINICA SANTA MARIA DE LOS BUENOS AIRES",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "GALLO 495",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3971442,
+          -34.6072909
+        ]
+      },
+      "properties": {
+        "id": 14020012315325,
+        "nombre": "INSTITUTO OTORRINOLARINGOLOGICO S.A.",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Juan Domingo Perón 2150",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.399897,
+          -34.6005677
+        ]
+      },
+      "properties": {
+        "id": 14020012315327,
+        "nombre": "INSTITUTO SUPERIOR DE OTORRINOLARINGOLOGIA S.A.",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Pasteur 740",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3924127,
+          -34.6139755
+        ]
+      },
+      "properties": {
+        "id": 10020012315178,
+        "nombre": "CENTRO MEDICO INTEGRAL CLINICA LOPEZ",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Avenida Belgrano 1844",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3973486,
+          -34.6140743
+        ]
+      },
+      "properties": {
+        "id": 10020012315175,
+        "nombre": "CENTRO GALLEGO DE BUENOS AIRES",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Avenida Belgrano 2199",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4026041,
+          -34.6083456
+        ]
+      },
+      "properties": {
+        "id": 10020012315238,
+        "nombre": "SANATORIO DE LA TRINIDAD MITRE",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Bartolomé Mitre 2553",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4025298,
+          -34.5994001
+        ]
+      },
+      "properties": {
+        "id": 14020012315476,
+        "nombre": "INSTITUTO MEDICO INTEGRAL DE FERTILIDAD FECUNDITAS",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Larrea 790",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3944288,
+          -34.6079392
+        ]
+      },
+      "properties": {
+        "id": 10020012315449,
+        "nombre": "SANATORIO SAGRADO CORAZON",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Bartolomé Mitre 1955",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3936574,
+          -34.6019496
+        ]
+      },
+      "properties": {
+        "id": 10020012315237,
+        "nombre": "SANATORIO DE LA PROVIDENCIA",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Tucumán 1863",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4036109,
+          -34.6156579
+        ]
+      },
+      "properties": {
+        "id": 14020012315289,
+        "nombre": "CLINICA SANTA CATALINA  (D)",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Venezuela 2592",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4085073,
+          -34.5912861
+        ]
+      },
+      "properties": {
+        "id": 13020012315480,
+        "nombre": "INSTITUTO SALUD MENTAL NUESTRA SEÑORA DE LUJAN - SEDE CASA DE MEDIO CAMINO NEW LIFE SECTOR MUJERES",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Gallo 931/933",
+        "comuna": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3955657,
+          -34.6083155
+        ]
+      },
+      "properties": {
+        "id": 10020032718937,
+        "nombre": "CLINICA AMEBPBA",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "bartolome mitre 2040",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4051715,
+          -34.5981624
+        ]
+      },
+      "properties": {
+        "id": 14020012718696,
+        "nombre": "SANATORIO FINOCHIETTO - OBRA SOCIAL DEL PERSONAL DE DIRECCION DE ACCION SOCIAL DE EMPRESARIOS (ASE)",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Córdoba 2674",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3993806,
+          -34.6304118
+        ]
+      },
+      "properties": {
+        "id": 10020012715186,
+        "nombre": "CLINICA CIUDAD DE LA VIDA - OBRA SOCIAL DEL PERSONAL GRAFICO",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "ALBERTI 447/9",
+        "comuna": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3949269,
+          -34.6033321
+        ]
+      },
+      "properties": {
+        "id": 10020012715233,
+        "nombre": "POLICLINICO DEL DOCENTE - OSPLAD",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Lavalle 1974",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3940905,
+          -34.6227747
+        ]
+      },
+      "properties": {
+        "id": 14020012215305,
+        "nombre": "HOSPITAL DE OFTALMOLOGIA SANTA LUCIA",
+        "tipo": "Alto riesgo con terapia intensiva especializada",
+        "dirreccion": "AVENIDA SAN JUAN 2021",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4032632,
+          -34.6116567
+        ]
+      },
+      "properties": {
+        "id": 10020012315195,
+        "nombre": "CLIMEDICA",
+        "tipo": "Mediano riesgo con internación con cuidados especiales",
+        "dirreccion": "Saavedra 1039",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4083032,
+          -34.6216331
+        ]
+      },
+      "properties": {
+        "id": 14020012715328,
+        "nombre": "UNIDAD ASISTENCIAL POR MAS SALUD DR. CESAR MILSTEIN (EX HOSPITAL FRANCES)",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "LA RIOJA 951",
+        "comuna": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3756995,
+          -34.6300753
+        ]
+      },
+      "properties": {
+        "id": 14020012215307,
+        "nombre": "HOSPITAL DE REHABILITACION RESPIRATORIA MARIA FERRER",
+        "tipo": "Alto riesgo con terapia intensiva especializada",
+        "dirreccion": "DOCTOR ENRIQUE FINOCHIETTO 849",
+        "comuna": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3764446,
+          -34.6291788
+        ]
+      },
+      "properties": {
+        "id": 11020012215260,
+        "nombre": "HOSPITAL GENERAL DE NIÑOS PEDRO DE ELIZALDE",
+        "tipo": "Alto riesgo con terapia intensiva especializada",
+        "dirreccion": "MANUEL A. MONTES DE OCA 40",
+        "comuna": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3819002,
+          -34.6365068
+        ]
+      },
+      "properties": {
+        "id": 13020012215282,
+        "nombre": "HOSPITAL INFANTO JUVENIL CAROLINA TOBAR GARCIA",
+        "tipo": "Mediano riesgo con internación con cuidados especiales",
+        "dirreccion": "DOCTOR RAMÓN CARRILLO 315",
+        "comuna": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3837718,
+          -34.6358658
+        ]
+      },
+      "properties": {
+        "id": 13020012215281,
+        "nombre": "HOSPITAL DE SALUD MENTAL JOSE T. BORDA",
+        "tipo": "Mediano riesgo con internación con cuidados especiales",
+        "dirreccion": "Doctor Ramón Carrillo 375",
+        "comuna": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3747369,
+          -34.637847
+        ]
+      },
+      "properties": {
+        "id": 13020012215280,
+        "nombre": "HOSPITAL DE SALUD MENTAL BRAULIO MOYANO",
+        "tipo": "Mediano riesgo con internación con cuidados especiales",
+        "dirreccion": "Brandsen 2570",
+        "comuna": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3874672,
+          -34.6343929
+        ]
+      },
+      "properties": {
+        "id": 10020012315207,
+        "nombre": "HOSPITAL BRITANICO DE BUENOS AIRES",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Perdriel 74",
+        "comuna": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3755226,
+          -34.634492
+        ]
+      },
+      "properties": {
+        "id": 13020012315278,
+        "nombre": "CLINICA PLAN DE SALUD MENTAL S.A. (M)",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "AVENIDA MONTES DE OCA 499",
+        "comuna": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4123181,
+          -34.6528418
+        ]
+      },
+      "properties": {
+        "id": 10020012415206,
+        "nombre": "HOSPITAL AERONAUTICO CENTRAL",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Ventura de la Vega 3697",
+        "comuna": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3914283,
+          -34.6321353
+        ]
+      },
+      "properties": {
+        "id": 13020012015268,
+        "nombre": "HOSPITAL NACIONAL EN RED ESPECIALIZADO EN SALUD MENTAL Y ADICCIONES - LAURA BONAPARTE  EX CENARESO",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Combate de los Pozos 2133",
+        "comuna": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3909578,
+          -34.6340908
+        ]
+      },
+      "properties": {
+        "id": 11020012015258,
+        "nombre": "HOSPITAL DE PEDIATRIA DR. JUAN P. GARRAHAN",
+        "tipo": "Alto riesgo con terapia intensiva especializada",
+        "dirreccion": "COMBATE DE LOS POZOS 1881",
+        "comuna": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.403122,
+          -34.6346863
+        ]
+      },
+      "properties": {
+        "id": 12020012215264,
+        "nombre": "HOSPITAL MATERNO INFANTIL RAMON SARDA",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Esteban de Luca 2151",
+        "comuna": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3927379,
+          -34.6333415
+        ]
+      },
+      "properties": {
+        "id": 14020012215303,
+        "nombre": "HOSPITAL DE GASTROENTEROLOGIA  DR. CARLOS BONORINO UDAONDO",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "CASEROS 2061",
+        "comuna": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3937846,
+          -34.6374961
+        ]
+      },
+      "properties": {
+        "id": 14020012215304,
+        "nombre": "HOSPITAL DE INFECCIOSAS FRANCISCO MUÑIZ",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Uspallata 2272",
+        "comuna": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.410522,
+          -34.6405022
+        ]
+      },
+      "properties": {
+        "id": 10020012415208,
+        "nombre": "HOSPITAL COMPLEJO MEDICO DE LA POLICIA FEDERAL CHURRUCA - VISCA",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Uspallata 3400",
+        "comuna": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3900912,
+          -34.639281
+        ]
+      },
+      "properties": {
+        "id": 14020012515323,
+        "nombre": "INSTITUTO DE TISIONEUMONOLOGIA PROFESOR DR. RAUL VACCAREZZA",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "AVENIDA VELEZ SARSFIELD 405",
+        "comuna": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3902152,
+          -34.6379774
+        ]
+      },
+      "properties": {
+        "id": 50020012415342,
+        "nombre": "U. 21 CENTRO PENITENCIARIO DE ENFERMEDADES INFECCIOSAS",
+        "tipo": "Mediano riesgo con internación con cuidados especiales",
+        "dirreccion": "AVENIDA VELEZ SARSFIELD 301",
+        "comuna": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3783844,
+          -34.6284119
+        ]
+      },
+      "properties": {
+        "id": 13020012315548,
+        "nombre": "CENTRO PREV. ASIST. DE LA DROGAD. NIVEL II Y NIVEL III",
+        "tipo": "Alto riesgo con terapia intensiva especializada",
+        "dirreccion": "HIpólito Irigoyen 3447",
+        "comuna": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.415213,
+          -34.6157849
+        ]
+      },
+      "properties": {
+        "id": 10020012316137,
+        "nombre": "SANATORIO DUPUYTREN",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Avenida Belgrano 3460",
+        "comuna": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4271644,
+          -34.6128008
+        ]
+      },
+      "properties": {
+        "id": 13020012316871,
+        "nombre": "EL HOSTAL - CASA DE MEDIO CAMINO (M)",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Lezica 3935",
+        "comuna": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4274937,
+          -34.6130222
+        ]
+      },
+      "properties": {
+        "id": 13020012315472,
+        "nombre": "CLINICA SANTA ROSA",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Lezica 4348",
+        "comuna": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4174485,
+          -34.6021782
+        ]
+      },
+      "properties": {
+        "id": 13020012315270,
+        "nombre": "CLINICA AVRIL (INSTITUTO ALMAGRO DE SALUD) (M)",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "HUMAHUACA 3771",
+        "comuna": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4131905,
+          -34.6028851
+        ]
+      },
+      "properties": {
+        "id": 10020012315198,
+        "nombre": "CLINICA SAN JERONIMO - SEDE ABASTO",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Gallo 548",
+        "comuna": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4157669,
+          -34.6103339
+        ]
+      },
+      "properties": {
+        "id": 14020012315315,
+        "nombre": "INSTITUTO ARGENTINO DE RIÑON Y TRANSPLANTE S.A.",
+        "tipo": "Alto riesgo con terapia intensiva especializada",
+        "dirreccion": "BILLINGHURST 31",
+        "comuna": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4139803,
+          -34.613228
+        ]
+      },
+      "properties": {
+        "id": 10020012715232,
+        "nombre": "POLICLINICO CENTRAL - O.S.U.O.M.R.A",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Hipolito Yrigoyen 3352",
+        "comuna": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4166919,
+          -34.6093812
+        ]
+      },
+      "properties": {
+        "id": 10020012715242,
+        "nombre": "SANATORIO FRANCHIN - OBRA SOCIAL DEL PERSONAL DE LA CONSTRUCCION",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Bartolomé Mitre 3545",
+        "comuna": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4216808,
+          -34.6420056
+        ]
+      },
+      "properties": {
+        "id": 13020012315273,
+        "nombre": "CLINICA PSIQUIATRICA DHARMA",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Av. Chiclana 3311/19",
+        "comuna": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4272968,
+          -34.5999721
+        ]
+      },
+      "properties": {
+        "id": 13020012315474,
+        "nombre": "FUNDACION INEBA - INSTITUTO DE NEUROCIENCIA BUENOS AIRES",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Guardia Vieja 4435",
+        "comuna": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4247134,
+          -34.6066149
+        ]
+      },
+      "properties": {
+        "id": 10020012315256,
+        "nombre": "HOSPITAL ITALIANO DE BUENOS AIRES",
+        "tipo": "Alto riesgo con terapia intensiva especializada",
+        "dirreccion": "Gascón 450",
+        "comuna": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4323559,
+          -34.6255438
+        ]
+      },
+      "properties": {
+        "id": 14020012215309,
+        "nombre": "HOSPITAL MUNICIPAL DE QUEMADOS",
+        "tipo": "Alto riesgo con terapia intensiva especializada",
+        "dirreccion": "PEDRO GOYENA 369",
+        "comuna": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4379201,
+          -34.6089049
+        ]
+      },
+      "properties": {
+        "id": 10020012215218,
+        "nombre": "HOSPITAL GENERAL DE AGUDOS DR. CARLOS G. DURAND",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Av. Diaz Velez 5044",
+        "comuna": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4376917,
+          -34.6049949
+        ]
+      },
+      "properties": {
+        "id": 14020012215308,
+        "nombre": "HOSPITAL MUNICIPAL DE ONCOLOGIA MARIE CURIE",
+        "tipo": "Alto riesgo con terapia intensiva especializada",
+        "dirreccion": "Avenida Patricias Argentinas 750",
+        "comuna": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4561167,
+          -34.6126636
+        ]
+      },
+      "properties": {
+        "id": 13020012317387,
+        "nombre": "ESTABLECIMIENTO GRADIVA (A)",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Gaona 2028",
+        "comuna": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4312444,
+          -34.6128958
+        ]
+      },
+      "properties": {
+        "id": 13020012316873,
+        "nombre": "FUNDACION BASSO (D)",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Eduardo Acevedo 268",
+        "comuna": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4498578,
+          -34.6262997
+        ]
+      },
+      "properties": {
+        "id": 13020012315274,
+        "nombre": "CLINICA EMANU-EL S.A. - INNOVACIONES EN SALUD",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Av. Juan Bautista Alberdi 1537",
+        "comuna": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4493216,
+          -34.6129272
+        ]
+      },
+      "properties": {
+        "id": 13020012315271,
+        "nombre": "COMUNIDAD TERAPEUTICA DE PALERMO S.A. (CLINICA MORAVIA) (M)",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "PUJOL 1430/32",
+        "comuna": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4430604,
+          -34.6081451
+        ]
+      },
+      "properties": {
+        "id": 14020012315478,
+        "nombre": "INSTITUTO DE MEDICINA Y CIRUGIA CARDIOVASCULAR - I.M.E.C.C.",
+        "tipo": "Alto riesgo con terapia intensiva especializada",
+        "dirreccion": "Av. Díaz Vélez 4790/92",
+        "comuna": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4327122,
+          -34.6043552
+        ]
+      },
+      "properties": {
+        "id": 10020012315187,
+        "nombre": "CLINICA DE LA CIUDAD",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "ANTONIO MACHADO 66",
+        "comuna": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4386429,
+          -34.6106125
+        ]
+      },
+      "properties": {
+        "id": 11020012315257,
+        "nombre": "ATENCION PEDIATRICA INTEGRAL (A.P.I.)",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Felipe Vallese 326",
+        "comuna": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4303524,
+          -34.6196426
+        ]
+      },
+      "properties": {
+        "id": 13020012315285,
+        "nombre": "INSTITUTO DE SALUD MENTAL BUENOS AIRES (M)",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Guayaquil 137",
+        "comuna": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4332658,
+          -34.604988
+        ]
+      },
+      "properties": {
+        "id": 10020012415225,
+        "nombre": "HOSPITAL NAVAL BUENOS AIRES CIRUJANO MAYOR DR. PEDRO MALLO",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Avenida Patricias Argentinas 351",
+        "comuna": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.438887,
+          -34.6140463
+        ]
+      },
+      "properties": {
+        "id": 10020012715245,
+        "nombre": "SANATORIO JULIO MENDEZ",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Avellaneda 551",
+        "comuna": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4589114,
+          -34.6122905
+        ]
+      },
+      "properties": {
+        "id": 10020012715231,
+        "nombre": "POLICLINICA BANCARIA 9 DE JULIO - OSBA",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Av. Gaona 2197",
+        "comuna": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4696314,
+          -34.6238151
+        ]
+      },
+      "properties": {
+        "id": 10020012215221,
+        "nombre": "HOSPITAL GENERAL DE AGUDOS DR. TEODORO ALVAREZ",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Aranguren 2701",
+        "comuna": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.453921,
+          -34.643972
+        ]
+      },
+      "properties": {
+        "id": 10020012215212,
+        "nombre": "HOSPITAL GENERAL DE AGUDOS P. PIÑERO",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Avenida Varela 1301",
+        "comuna": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4559848,
+          -34.6317912
+        ]
+      },
+      "properties": {
+        "id": 12020012316686,
+        "nombre": "CLINICA Y MATERNIDAD SANTA ISABEL",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Av. Directorio 2037",
+        "comuna": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4613433,
+          -34.6249534
+        ]
+      },
+      "properties": {
+        "id": 13020012316879,
+        "nombre": "REENCONTRANDONOS - COMUNIDAD TERAPEUTICA (A)",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Gavilán 359",
+        "comuna": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.465115,
+          -34.6200066
+        ]
+      },
+      "properties": {
+        "id": 13020012315443,
+        "nombre": "CENTRO DE EDUCACION TERAPEUTICA CETRE (M)",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Caracas 852",
+        "comuna": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4706641,
+          -34.6253283
+        ]
+      },
+      "properties": {
+        "id": 10020012315468,
+        "nombre": "ITEBA - INSTITUTO DE TERAPIAS ESPECIALIZADAS DE BUENOS AIRES",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Terrada 550",
+        "comuna": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4586613,
+          -34.6309222
+        ]
+      },
+      "properties": {
+        "id": 13020012315275,
+        "nombre": "CLINICA FLORES S.A.",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Coronel Esteban Bonorino 243",
+        "comuna": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4649831,
+          -34.6241715
+        ]
+      },
+      "properties": {
+        "id": 13020012315269,
+        "nombre": "CLINICA ARGOS (M)",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "AVENIDA AVELLANEDA 2429",
+        "comuna": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4635665,
+          -34.6457929
+        ]
+      },
+      "properties": {
+        "id": 10020012315457,
+        "nombre": "CLINICA UNIVERSITARIA ( UAI )",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Portela 2967/75",
+        "comuna": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5150399,
+          -34.6486894
+        ]
+      },
+      "properties": {
+        "id": 10020012215215,
+        "nombre": "HOSPITAL GENERAL DE AGUDOS DONACION FRANCISCO SANTOJANNI",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "PILAR 950",
+        "comuna": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4888183,
+          -34.6487991
+        ]
+      },
+      "properties": {
+        "id": 10020012715453,
+        "nombre": "SANATORIO SAN CAYETANO - OSMATA",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Av. Directorio 4743",
+        "comuna": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4890955,
+          -34.6490399
+        ]
+      },
+      "properties": {
+        "id": 14020012317750,
+        "nombre": "CLINICA ARGENTINA",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "DIRECTORIO 4769",
+        "comuna": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5078105,
+          -34.6254601
+        ]
+      },
+      "properties": {
+        "id": 10020012215214,
+        "nombre": "HOSPITAL GENERAL DE AGUDOS DALMACIO VELEZ SARSFIELD",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "PEDRO CALDERON DE LA BARCA 1550",
+        "comuna": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.501763,
+          -34.6184069
+        ]
+      },
+      "properties": {
+        "id": 14020012215306,
+        "nombre": "HOSPITAL DE REHABILITACION M. ROCCA",
+        "tipo": "Mediano riesgo con internación con cuidados especiales",
+        "dirreccion": "SEGUROLA 1949",
+        "comuna": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5288158,
+          -34.6159753
+        ]
+      },
+      "properties": {
+        "id": 13020012318647,
+        "nombre": "CTRO PREVENTIVO ASISTENCIAL DE DROGADEPENDENCIA NIVEL III VICTOR HUGO 2839",
+        "tipo": "Mediano riesgo con internación con cuidados especiales",
+        "dirreccion": "Víctor Hugo 2839",
+        "comuna": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.486358,
+          -34.6033897
+        ]
+      },
+      "properties": {
+        "id": 14020012315298,
+        "nombre": "CLINICA DEL PARQUE REHABILITACION (D)",
+        "tipo": "Mediano riesgo con internación con cuidados especiales",
+        "dirreccion": "TERRADA 2749",
+        "comuna": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5108562,
+          -34.600148
+        ]
+      },
+      "properties": {
+        "id": 10020012215216,
+        "nombre": "HOSPITAL GENERAL DE AGUDOS DR. ABEL ZUBIZARRETA",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "NUEVA YORK 3952",
+        "comuna": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4948889,
+          -34.6237903
+        ]
+      },
+      "properties": {
+        "id": 13020012316456,
+        "nombre": "CENTRO TERAPEUTICO ETHOS (A)",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Av. Segurola 3249",
+        "comuna": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5074603,
+          -34.5901268
+        ]
+      },
+      "properties": {
+        "id": 10020012315205,
+        "nombre": "HOSPITAL ASOCIACION DE BENEFICENCIA HOSPITAL SIRIO LIBANES",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Campana 4658",
+        "comuna": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.505565,
+          -34.6016556
+        ]
+      },
+      "properties": {
+        "id": 14020012315463,
+        "nombre": "CLINICA ALTERGARTEN",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Av. Beiró 3735",
+        "comuna": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5145393,
+          -34.6144674
+        ]
+      },
+      "properties": {
+        "id": 10020012416998,
+        "nombre": "CPFCABA    PENITENCIARIO FEDERAL DE LA CIUDAD AUTONOMA DE BUENOS AIRES",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Bermúdez 2651",
+        "comuna": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4566629,
+          -34.6033271
+        ]
+      },
+      "properties": {
+        "id": 14020012215310,
+        "nombre": "HOSPITAL OFTALMOLOGICO DR. PEDRO LAGLEYZE",
+        "tipo": "Mediano riesgo con internación con cuidados especiales",
+        "dirreccion": "JUAN B. JUSTO 4151",
+        "comuna": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4662953,
+          -34.6122557
+        ]
+      },
+      "properties": {
+        "id": 10020012315192,
+        "nombre": "CLINICA DE LA ESPERANZA",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Tres Arroyos 2060",
+        "comuna": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4738486,
+          -34.6193488
+        ]
+      },
+      "properties": {
+        "id": 10020012315223,
+        "nombre": "HOSPITAL ISRAELITA EZRAH",
+        "tipo": "Mediano riesgo con internación con cuidados especiales",
+        "dirreccion": "Terrada 1164",
+        "comuna": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4744179,
+          -34.6198285
+        ]
+      },
+      "properties": {
+        "id": 10020012315455,
+        "nombre": "INSTITUTO DEL CORAZON DENTON A. COOLEY (SANATORIO)",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Av. Nazca 1169",
+        "comuna": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4718644,
+          -34.5641411
+        ]
+      },
+      "properties": {
+        "id": 10020012215219,
+        "nombre": "HOSPITAL GENERAL DE AGUDOS DR. IGNACIO PIROVANO",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Monroe 3555",
+        "comuna": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4955774,
+          -34.5573213
+        ]
+      },
+      "properties": {
+        "id": 10020012315173,
+        "nombre": "CEMIC - HOSPITAL UNIVERSITARIO SEDE SAAVEDRA",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Galván 4102",
+        "comuna": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46763,
+          -34.5573746
+        ]
+      },
+      "properties": {
+        "id": 12020012315486,
+        "nombre": "HOSPITAL PRIVADO DE NIÑOS FUNDACION HOSPITALARIA",
+        "tipo": "Alto riesgo con terapia intensiva especializada",
+        "dirreccion": "Av. Crámer 4601",
+        "comuna": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46069,
+          -34.5605496
+        ]
+      },
+      "properties": {
+        "id": 10020012315190,
+        "nombre": "CLINICA DEL ROSARIO S.A.",
+        "tipo": "Alto riesgo con terapia intensiva especializada",
+        "dirreccion": "Amenábar 2375",
+        "comuna": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4820827,
+          -34.5719357
+        ]
+      },
+      "properties": {
+        "id": 14020012315292,
+        "nombre": "CIAREC - CLINICA DE REHABILITACION Y CIRUGIA",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Monroe 4770",
+        "comuna": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4777855,
+          -34.5792712
+        ]
+      },
+      "properties": {
+        "id": 14020132318940,
+        "nombre": "CEBTRO MEDICO VILLA URQUIZA (HTAL ITALIANO)",
+        "tipo": "Mediano riesgo con internación con cuidados especiales",
+        "dirreccion": "TRIUNVIRATO 4035",
+        "comuna": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4541037,
+          -34.5672635
+        ]
+      },
+      "properties": {
+        "id": 14020012315299,
+        "nombre": "CLINICA ROBLES DE CIRUGIA PLASTICA S.R.L.",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "VIRREY DEL PINO 2530",
+        "comuna": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4516737,
+          -34.5717828
+        ]
+      },
+      "properties": {
+        "id": 14020012315313,
+        "nombre": "INSTITUTO ALEXANDER FLEMING",
+        "tipo": "Alto riesgo con terapia intensiva especializada",
+        "dirreccion": "Avenida Crámer 1180",
+        "comuna": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4575027,
+          -34.5728001
+        ]
+      },
+      "properties": {
+        "id": 14020012315316,
+        "nombre": "INSTITUTO CARDIOVASCULAR INFANTIL",
+        "tipo": "Alto riesgo con terapia intensiva especializada",
+        "dirreccion": "CAPITAN GENERAL RAMON FREIRE 1458",
+        "comuna": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.469801,
+          -34.5506415
+        ]
+      },
+      "properties": {
+        "id": 14020012316143,
+        "nombre": "CENTRO MEDICO AMENABAR",
+        "tipo": "Mediano riesgo con internación con cuidados especiales",
+        "dirreccion": "Amenábar 3554",
+        "comuna": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4644997,
+          -34.5517669
+        ]
+      },
+      "properties": {
+        "id": 14020012317001,
+        "nombre": "CLINICA ALCLA - REHABILITACION Y RECUPERACION (D)",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Vuelta de Obligado 3165",
+        "comuna": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4700158,
+          -34.5513948
+        ]
+      },
+      "properties": {
+        "id": 14020012315291,
+        "nombre": "CLINICA DE REHABILITACION ULME (D)",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Nuñez 2683",
+        "comuna": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4667854,
+          -34.5471975
+        ]
+      },
+      "properties": {
+        "id": 14020012315297,
+        "nombre": "CLINICA DE NUTRICION Y SALUD DR. ALBERTO CORMILLOT",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "CUBA 3684",
+        "comuna": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4069437,
+          -34.5813693
+        ]
+      },
+      "properties": {
+        "id": 10020012215220,
+        "nombre": "HOSPITAL GENERAL DE AGUDOS DR. JUAN A. FERNANDEZ",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Cerviño 3356",
+        "comuna": 14
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4056953,
+          -34.5812837
+        ]
+      },
+      "properties": {
+        "id": 14020012315465,
+        "nombre": "CLINICA JURI DE CIRUGIA PLASTICA",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Cerviño 3251",
+        "comuna": 14
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4541495,
+          -34.5968999
+        ]
+      },
+      "properties": {
+        "id": 13020012317375,
+        "nombre": "HOSTAL DE SALUD MENTAL TEMPORA",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Av. Dorrego 2286 P.B",
+        "comuna": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4217622,
+          -34.5910087
+        ]
+      },
+      "properties": {
+        "id": 13020012316869,
+        "nombre": "LA CASA, HOSTAL DE MEDIO CAMINO",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Julián Álvarez 1762",
+        "comuna": 14
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4230697,
+          -34.6085908
+        ]
+      },
+      "properties": {
+        "id": 10020012315445,
+        "nombre": "SANATORIO GUEMES",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Francisco Acuña de Figueroa 1240",
+        "comuna": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4360982,
+          -34.5779842
+        ]
+      },
+      "properties": {
+        "id": 13020012315283,
+        "nombre": "INSTITUCION PSICOTERAPEUTICA TEMPORA S.R.L. (M)",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "SOLER 5951",
+        "comuna": 14
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4241928,
+          -34.5753459
+        ]
+      },
+      "properties": {
+        "id": 10020012315239,
+        "nombre": "SANATORIO DE LA TRINIDAD PALERMO",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Cerviño 4720",
+        "comuna": 14
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.404202,
+          -34.5779656
+        ]
+      },
+      "properties": {
+        "id": 10020012315246,
+        "nombre": "SANATORIO MATER DEI",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "San Martín de Tours 2952",
+        "comuna": 14
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4137152,
+          -34.5797284
+        ]
+      },
+      "properties": {
+        "id": 14020012315320,
+        "nombre": "INSTITUTO DE NEFROLOGIA NEPHROLOGY S.A.",
+        "tipo": "Alto riesgo con terapia intensiva especializada",
+        "dirreccion": "CABELLO 3889",
+        "comuna": 14
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4566629,
+          -34.6033271
+        ]
+      },
+      "properties": {
+        "id": 10020012315240,
+        "nombre": "SANATORIO DE LOS ARCOS",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "AV. JUAN B. JUSTO 909",
+        "comuna": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.417311,
+          -34.591813
+        ]
+      },
+      "properties": {
+        "id": 14020012315314,
+        "nombre": "INSTITUTO ALPI",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "SOLER 3945",
+        "comuna": 14
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4358554,
+          -34.5705268
+        ]
+      },
+      "properties": {
+        "id": 10020012415224,
+        "nombre": "HOSPITAL MILITAR CENTRAL CIRUJANO MAYOR DR. COSME ARGERICH",
+        "tipo": "Alto riesgo con terapia intensiva especializada",
+        "dirreccion": "Avenida Luis María Campos 726",
+        "comuna": 14
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.468514,
+          -34.5744621
+        ]
+      },
+      "properties": {
+        "id": 10020012315184,
+        "nombre": "CLINICA ADVENTISTA BELGRANO",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Estomba 1710",
+        "comuna": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4947224,
+          -34.5960709
+        ]
+      },
+      "properties": {
+        "id": 14020012515321,
+        "nombre": "INSTITUTO DE ONCOLOGIA ANGEL H. ROFFO",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Avenida San Martín 5481",
+        "comuna": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4490408,
+          -34.590158
+        ]
+      },
+      "properties": {
+        "id": 13020012317371,
+        "nombre": "PROGAMA MYRIAS (A)",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Av. Corrientes 6349",
+        "comuna": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4428148,
+          -34.6059271
+        ]
+      },
+      "properties": {
+        "id": 10020012315197,
+        "nombre": "CLINICA SAN CAMILO",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Avenida Ángel Gallardo 899",
+        "comuna": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4728298,
+          -34.586686
+        ]
+      },
+      "properties": {
+        "id": 10020012215210,
+        "nombre": "HOSPITAL GENERAL DE AGUDOS DR. ENRIQUE TORNU",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Combatientes de Malvinas 3002",
+        "comuna": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4725233,
+          -34.5849029
+        ]
+      },
+      "properties": {
+        "id": 10020012515227,
+        "nombre": "INSTITUTO DE INVESTIGACIONES MEDICAS DR. ALFREDO LANARI",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Combatientes de Malvinas 3150",
+        "comuna": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4746326,
+          -34.5971307
+        ]
+      },
+      "properties": {
+        "id": 13020012215279,
+        "nombre": "HOSPITAL DE EMERGENCIAS PSIQUIATRICAS TORCUATO DE ALVEAR (M)",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Avenida Warnes 2630",
+        "comuna": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4686064,
+          -34.6017954
+        ]
+      },
+      "properties": {
+        "id": 10020012715229,
+        "nombre": "INSTITUTO MEDICO RODRIGUEZ PEÑA - OBRA SOCIAL PERSONAL PERFUMISTA",
+        "tipo": "Mediano riesgo con internación con cuidados especiales",
+        "dirreccion": "Av. San Martín 3175",
+        "comuna": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4377432,
+          -34.5905118
+        ]
+      },
+      "properties": {
+        "id": 13020012316897,
+        "nombre": "FUNDACION PROGRAMA SAN CARLOS (A)",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Jufré 1067",
+        "comuna": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4354513,
+          -34.5951747
+        ]
+      },
+      "properties": {
+        "id": 10020012315179,
+        "nombre": "CENTRO MEDICO INTEGRAL FITZ ROY",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Acevedo 865",
+        "comuna": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4412418,
+          -34.5535287
+        ]
+      },
+      "properties": {
+        "id": 14020012215322,
+        "nombre": "INSTITUTO DE REHABILITACION PSICOFISICA (I.R.E.P.)",
+        "tipo": "Mediano riesgo con internación con cuidados especiales",
+        "dirreccion": "Echeverría 955",
+        "comuna": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3736729,
+          -34.6088795
+        ]
+      },
+      "properties": {
+        "id": 10020132318936,
+        "nombre": "CLINICA ZABALA",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "cabildo 1295",
+        "comuna": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4613265,
+          -34.5633762
+        ]
+      },
+      "properties": {
+        "id": 13020012316893,
+        "nombre": "EL REPARO - COMUNIDAD TERAPEUTICA (A)",
+        "tipo": "Bajo riesgo con internación simple",
+        "dirreccion": "Mendoza 2812",
+        "comuna": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4640808,
+          -34.56485
+        ]
+      },
+      "properties": {
+        "id": 13020012315267,
+        "nombre": "CLINICA SAN MARTIN DE PORRES - CENTRO DE INVESTIGACIONES PSIQUIATRICAS DE BUENOS AIRES (M)",
+        "tipo": "Mediano riesgo con internación con cuidados especiales",
+        "dirreccion": "Mendoza 3095",
+        "comuna": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4495336,
+          -34.5692155
+        ]
+      },
+      "properties": {
+        "id": 10020012315188,
+        "nombre": "CLINICA DE LOS VIRREYES",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Ciudad de la Paz 1157",
+        "comuna": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4390016,
+          -34.5552291
+        ]
+      },
+      "properties": {
+        "id": 10020012315194,
+        "nombre": "CLINICA LOIACONO (MEDICONEX)",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "DRAGONES 1840",
+        "comuna": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4520698,
+          -34.566256
+        ]
+      },
+      "properties": {
+        "id": 10020012315193,
+        "nombre": "CLINICA LA SAGRADA FAMILIA",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "José Hernández 1642",
+        "comuna": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4888718,
+          -34.5769943
+        ]
+      },
+      "properties": {
+        "id": 14020012315311,
+        "nombre": "ICBA INSTITUTO CARDIOVASCULAR DE BUENOS AIRES",
+        "tipo": "Alto riesgo con terapia intensiva especializada",
+        "dirreccion": "BLANCO ENCALADA 1543/47",
+        "comuna": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4504959,
+          -34.5549194
+        ]
+      },
+      "properties": {
+        "id": 14020012315319,
+        "nombre": "FLENI - SEDE BELGRANO",
+        "tipo": "Alto riesgo con terapia intensiva especializada",
+        "dirreccion": "Montañeses 2325",
+        "comuna": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4510404,
+          -34.5768612
+        ]
+      },
+      "properties": {
+        "id": 10020012315236,
+        "nombre": "SANATORIO COLEGIALES S.A.",
+        "tipo": "Alto riesgo con terapia intensiva",
+        "dirreccion": "Conde 851",
+        "comuna": 13
+      }
+    }
+  ]
+}
