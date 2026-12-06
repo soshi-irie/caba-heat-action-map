@@ -1,0 +1,12 @@
+# misc
+.DS_Store
+*.pem
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vscode settings
+.vscode/*
+
+# files and directories only to be used in the local
+/local
