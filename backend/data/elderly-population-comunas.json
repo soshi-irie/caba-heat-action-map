@@ -1,0 +1,77 @@
+{
+  "1": {
+    "elderly": 30988,
+    "total": 221001,
+    "percentage": 14.02
+  },
+  "2": {
+    "elderly": 32564,
+    "total": 160609,
+    "percentage": 20.28
+  },
+  "3": {
+    "elderly": 30948,
+    "total": 193537,
+    "percentage": 15.99
+  },
+  "4": {
+    "elderly": 31021,
+    "total": 227024,
+    "percentage": 13.66
+  },
+  "5": {
+    "elderly": 34670,
+    "total": 192449,
+    "percentage": 18.02
+  },
+  "6": {
+    "elderly": 39967,
+    "total": 201764,
+    "percentage": 19.81
+  },
+  "7": {
+    "elderly": 37857,
+    "total": 213262,
+    "percentage": 17.75
+  },
+  "8": {
+    "elderly": 22550,
+    "total": 203888,
+    "percentage": 11.06
+  },
+  "9": {
+    "elderly": 29092,
+    "total": 167908,
+    "percentage": 17.33
+  },
+  "10": {
+    "elderly": 32997,
+    "total": 171896,
+    "percentage": 19.2
+  },
+  "11": {
+    "elderly": 39298,
+    "total": 201905,
+    "percentage": 19.46
+  },
+  "12": {
+    "elderly": 42372,
+    "total": 235364,
+    "percentage": 18.0
+  },
+  "13": {
+    "elderly": 53085,
+    "total": 262330,
+    "percentage": 20.24
+  },
+  "14": {
+    "elderly": 47219,
+    "total": 247252,
+    "percentage": 19.1
+  },
+  "15": {
+    "elderly": 32376,
+    "total": 195265,
+    "percentage": 16.58
+  }
+}
