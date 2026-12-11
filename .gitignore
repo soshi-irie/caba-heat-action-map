@@ -4,6 +4,7 @@
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
 
 # vscode settings
 .vscode/*

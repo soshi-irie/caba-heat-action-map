@@ -1,0 +1,3973 @@
+{
+  "parameters": {
+    "radius_m": 500,
+    "grid_spacing_m": 100,
+    "candidate_spacing_m": 250,
+    "targets": [
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95
+    ],
+    "existing_facilities": {
+      "climate_shelters": 251,
+      "hospitals": 163,
+      "note": "counted citywide, fixed in place"
+    },
+    "people_method": "65+ residents of each census radio are spread evenly over its grid points; people counts are therefore fractional before rounding",
+    "candidate_sites": "grid points inside public green spaces of the target comuna (static/espacio_verde_publico.geojson, City of Buenos Aires open data, CC BY 2.5 AR)",
+    "solver": "exact mixed-integer program (scipy.optimize.milp, HiGHS): fewest sites whose served people reach the required count"
+  },
+  "comunas": {
+    "1": {
+      "elderly": 30988,
+      "baseline_share": 0.8273,
+      "max_share": 0.9999,
+      "candidate_points": 425,
+      "targets": {
+        "0.50": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 30988,
+            "required": 15494,
+            "served_now": 25637,
+            "served_after": 25637
+          },
+          "sites": [],
+          "achieved_share": 0.8273
+        },
+        "0.55": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 30988,
+            "required": 17044,
+            "served_now": 25637,
+            "served_after": 25637
+          },
+          "sites": [],
+          "achieved_share": 0.8273
+        },
+        "0.60": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 30988,
+            "required": 18593,
+            "served_now": 25637,
+            "served_after": 25637
+          },
+          "sites": [],
+          "achieved_share": 0.8273
+        },
+        "0.65": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 30988,
+            "required": 20143,
+            "served_now": 25637,
+            "served_after": 25637
+          },
+          "sites": [],
+          "achieved_share": 0.8273
+        },
+        "0.70": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 30988,
+            "required": 21692,
+            "served_now": 25637,
+            "served_after": 25637
+          },
+          "sites": [],
+          "achieved_share": 0.8273
+        },
+        "0.75": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 30988,
+            "required": 23241,
+            "served_now": 25637,
+            "served_after": 25637
+          },
+          "sites": [],
+          "achieved_share": 0.8273
+        },
+        "0.80": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 30988,
+            "required": 24791,
+            "served_now": 25637,
+            "served_after": 25637
+          },
+          "sites": [],
+          "achieved_share": 0.8273
+        },
+        "0.85": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 30988,
+            "required": 26340,
+            "served_now": 25637,
+            "served_after": 26736
+          },
+          "sites": [
+            {
+              "park_id": 484,
+              "nombre": "Pcia. de Neuquén",
+              "barrio": "San Nicolas",
+              "lon": -58.381744,
+              "lat": -34.607897,
+              "people_newly_served": 1099
+            }
+          ],
+          "achieved_share": 0.8628
+        },
+        "0.90": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 30988,
+            "required": 27890,
+            "served_now": 25637,
+            "served_after": 28609
+          },
+          "sites": [
+            {
+              "park_id": 379,
+              "nombre": "Juana Manso",
+              "barrio": "Puerto Madero",
+              "lon": -58.362388,
+              "lat": -34.612624,
+              "people_newly_served": 877
+            },
+            {
+              "park_id": 484,
+              "nombre": "Pcia. de Neuquén",
+              "barrio": "San Nicolas",
+              "lon": -58.381744,
+              "lat": -34.607897,
+              "people_newly_served": 1099
+            },
+            {
+              "park_id": 683,
+              "nombre": "Plaza Lola Mora",
+              "barrio": "Constitucion",
+              "lon": -58.388123,
+              "lat": -34.622803,
+              "people_newly_served": 997
+            }
+          ],
+          "achieved_share": 0.9232
+        },
+        "0.95": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 30988,
+            "required": 29439,
+            "served_now": 25637,
+            "served_after": 29600
+          },
+          "sites": [
+            {
+              "park_id": 280,
+              "nombre": null,
+              "barrio": "Puerto Madero",
+              "lon": -58.363531,
+              "lat": -34.611952,
+              "people_newly_served": 900
+            },
+            {
+              "park_id": 651,
+              "nombre": "Pcia. de Misiones",
+              "barrio": "Monserrat",
+              "lon": -58.381832,
+              "lat": -34.60865,
+              "people_newly_served": 1056
+            },
+            {
+              "park_id": 683,
+              "nombre": "Plaza Lola Mora",
+              "barrio": "Constitucion",
+              "lon": -58.388123,
+              "lat": -34.622803,
+              "people_newly_served": 997
+            },
+            {
+              "park_id": 934,
+              "nombre": "Paloma Efron",
+              "barrio": "San Nicolas",
+              "lon": -58.382125,
+              "lat": -34.602811,
+              "people_newly_served": 645
+            },
+            {
+              "park_id": 1564,
+              "nombre": "Plaza Triángulo",
+              "barrio": "Retiro",
+              "lon": -58.385857,
+              "lat": -34.581112,
+              "people_newly_served": 366
+            }
+          ],
+          "achieved_share": 0.9552
+        }
+      }
+    },
+    "2": {
+      "elderly": 32564,
+      "baseline_share": 0.9767,
+      "max_share": 0.9999,
+      "candidate_points": 68,
+      "targets": {
+        "0.50": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 32564,
+            "required": 16282,
+            "served_now": 31805,
+            "served_after": 31805
+          },
+          "sites": [],
+          "achieved_share": 0.9767
+        },
+        "0.55": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 32564,
+            "required": 17911,
+            "served_now": 31805,
+            "served_after": 31805
+          },
+          "sites": [],
+          "achieved_share": 0.9767
+        },
+        "0.60": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 32564,
+            "required": 19539,
+            "served_now": 31805,
+            "served_after": 31805
+          },
+          "sites": [],
+          "achieved_share": 0.9767
+        },
+        "0.65": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 32564,
+            "required": 21167,
+            "served_now": 31805,
+            "served_after": 31805
+          },
+          "sites": [],
+          "achieved_share": 0.9767
+        },
+        "0.70": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 32564,
+            "required": 22795,
+            "served_now": 31805,
+            "served_after": 31805
+          },
+          "sites": [],
+          "achieved_share": 0.9767
+        },
+        "0.75": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 32564,
+            "required": 24423,
+            "served_now": 31805,
+            "served_after": 31805
+          },
+          "sites": [],
+          "achieved_share": 0.9767
+        },
+        "0.80": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 32564,
+            "required": 26052,
+            "served_now": 31805,
+            "served_after": 31805
+          },
+          "sites": [],
+          "achieved_share": 0.9767
+        },
+        "0.85": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 32564,
+            "required": 27680,
+            "served_now": 31805,
+            "served_after": 31805
+          },
+          "sites": [],
+          "achieved_share": 0.9767
+        },
+        "0.90": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 32564,
+            "required": 29308,
+            "served_now": 31805,
+            "served_after": 31805
+          },
+          "sites": [],
+          "achieved_share": 0.9767
+        },
+        "0.95": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 32564,
+            "required": 30936,
+            "served_now": 31805,
+            "served_after": 31805
+          },
+          "sites": [],
+          "achieved_share": 0.9767
+        }
+      }
+    },
+    "3": {
+      "elderly": 30948,
+      "baseline_share": 0.9984,
+      "max_share": 1.0,
+      "candidate_points": 24,
+      "targets": {
+        "0.50": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 30948,
+            "required": 15474,
+            "served_now": 30900,
+            "served_after": 30900
+          },
+          "sites": [],
+          "achieved_share": 0.9984
+        },
+        "0.55": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 30948,
+            "required": 17022,
+            "served_now": 30900,
+            "served_after": 30900
+          },
+          "sites": [],
+          "achieved_share": 0.9984
+        },
+        "0.60": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 30948,
+            "required": 18569,
+            "served_now": 30900,
+            "served_after": 30900
+          },
+          "sites": [],
+          "achieved_share": 0.9984
+        },
+        "0.65": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 30948,
+            "required": 20117,
+            "served_now": 30900,
+            "served_after": 30900
+          },
+          "sites": [],
+          "achieved_share": 0.9984
+        },
+        "0.70": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 30948,
+            "required": 21664,
+            "served_now": 30900,
+            "served_after": 30900
+          },
+          "sites": [],
+          "achieved_share": 0.9984
+        },
+        "0.75": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 30948,
+            "required": 23211,
+            "served_now": 30900,
+            "served_after": 30900
+          },
+          "sites": [],
+          "achieved_share": 0.9984
+        },
+        "0.80": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 30948,
+            "required": 24759,
+            "served_now": 30900,
+            "served_after": 30900
+          },
+          "sites": [],
+          "achieved_share": 0.9984
+        },
+        "0.85": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 30948,
+            "required": 26306,
+            "served_now": 30900,
+            "served_after": 30900
+          },
+          "sites": [],
+          "achieved_share": 0.9984
+        },
+        "0.90": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 30948,
+            "required": 27854,
+            "served_now": 30900,
+            "served_after": 30900
+          },
+          "sites": [],
+          "achieved_share": 0.9984
+        },
+        "0.95": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 30948,
+            "required": 29401,
+            "served_now": 30900,
+            "served_after": 30900
+          },
+          "sites": [],
+          "achieved_share": 0.9984
+        }
+      }
+    },
+    "4": {
+      "elderly": 31021,
+      "baseline_share": 0.9027,
+      "max_share": 1.0,
+      "candidate_points": 227,
+      "targets": {
+        "0.50": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 31021,
+            "required": 15511,
+            "served_now": 28002,
+            "served_after": 28002
+          },
+          "sites": [],
+          "achieved_share": 0.9027
+        },
+        "0.55": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 31021,
+            "required": 17062,
+            "served_now": 28002,
+            "served_after": 28002
+          },
+          "sites": [],
+          "achieved_share": 0.9027
+        },
+        "0.60": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 31021,
+            "required": 18613,
+            "served_now": 28002,
+            "served_after": 28002
+          },
+          "sites": [],
+          "achieved_share": 0.9027
+        },
+        "0.65": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 31021,
+            "required": 20164,
+            "served_now": 28002,
+            "served_after": 28002
+          },
+          "sites": [],
+          "achieved_share": 0.9027
+        },
+        "0.70": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 31021,
+            "required": 21715,
+            "served_now": 28002,
+            "served_after": 28002
+          },
+          "sites": [],
+          "achieved_share": 0.9027
+        },
+        "0.75": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 31021,
+            "required": 23266,
+            "served_now": 28002,
+            "served_after": 28002
+          },
+          "sites": [],
+          "achieved_share": 0.9027
+        },
+        "0.80": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 31021,
+            "required": 24817,
+            "served_now": 28002,
+            "served_after": 28002
+          },
+          "sites": [],
+          "achieved_share": 0.9027
+        },
+        "0.85": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 31021,
+            "required": 26368,
+            "served_now": 28002,
+            "served_after": 28002
+          },
+          "sites": [],
+          "achieved_share": 0.9027
+        },
+        "0.90": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 31021,
+            "required": 27919,
+            "served_now": 28002,
+            "served_after": 28002
+          },
+          "sites": [],
+          "achieved_share": 0.9027
+        },
+        "0.95": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 31021,
+            "required": 29470,
+            "served_now": 28002,
+            "served_after": 29540
+          },
+          "sites": [
+            {
+              "park_id": 628,
+              "nombre": "Agustín Magaldi",
+              "barrio": "Barracas",
+              "lon": -58.393546,
+              "lat": -34.652083,
+              "people_newly_served": 268
+            },
+            {
+              "park_id": 1391,
+              "nombre": "Parque de Flora Nativa Benito Quinquela Martin",
+              "barrio": "La Boca",
+              "lon": -58.366984,
+              "lat": -34.634016,
+              "people_newly_served": 751
+            },
+            {
+              "park_id": 1858,
+              "nombre": null,
+              "barrio": "Barracas",
+              "lon": -58.382237,
+              "lat": -34.64986,
+              "people_newly_served": 519
+            }
+          ],
+          "achieved_share": 0.9523
+        }
+      }
+    },
+    "5": {
+      "elderly": 34670,
+      "baseline_share": 0.89,
+      "max_share": 0.9816,
+      "candidate_points": 23,
+      "targets": {
+        "0.50": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 34670,
+            "required": 17335,
+            "served_now": 30858,
+            "served_after": 30858
+          },
+          "sites": [],
+          "achieved_share": 0.89
+        },
+        "0.55": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 34670,
+            "required": 19069,
+            "served_now": 30858,
+            "served_after": 30858
+          },
+          "sites": [],
+          "achieved_share": 0.89
+        },
+        "0.60": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 34670,
+            "required": 20802,
+            "served_now": 30858,
+            "served_after": 30858
+          },
+          "sites": [],
+          "achieved_share": 0.89
+        },
+        "0.65": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 34670,
+            "required": 22536,
+            "served_now": 30858,
+            "served_after": 30858
+          },
+          "sites": [],
+          "achieved_share": 0.89
+        },
+        "0.70": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 34670,
+            "required": 24269,
+            "served_now": 30858,
+            "served_after": 30858
+          },
+          "sites": [],
+          "achieved_share": 0.89
+        },
+        "0.75": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 34670,
+            "required": 26003,
+            "served_now": 30858,
+            "served_after": 30858
+          },
+          "sites": [],
+          "achieved_share": 0.89
+        },
+        "0.80": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 34670,
+            "required": 27736,
+            "served_now": 30858,
+            "served_after": 30858
+          },
+          "sites": [],
+          "achieved_share": 0.89
+        },
+        "0.85": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 34670,
+            "required": 29470,
+            "served_now": 30858,
+            "served_after": 30858
+          },
+          "sites": [],
+          "achieved_share": 0.89
+        },
+        "0.90": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 34670,
+            "required": 31203,
+            "served_now": 30858,
+            "served_after": 32249
+          },
+          "sites": [
+            {
+              "park_id": 1617,
+              "nombre": "Jardín de Colombres",
+              "barrio": "Boedo",
+              "lon": -58.416984,
+              "lat": -34.634122,
+              "people_newly_served": 1391
+            }
+          ],
+          "achieved_share": 0.9302
+        },
+        "0.95": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 34670,
+            "required": 32937,
+            "served_now": 30858,
+            "served_after": 33099
+          },
+          "sites": [
+            {
+              "park_id": 241,
+              "nombre": "Plazoleta Simón Lazara",
+              "barrio": "Almagro",
+              "lon": -58.416906,
+              "lat": -34.614662,
+              "people_newly_served": 302
+            },
+            {
+              "park_id": 621,
+              "nombre": "Saara Vaamonde",
+              "barrio": "Boedo",
+              "lon": -58.425917,
+              "lat": -34.622138,
+              "people_newly_served": 548
+            },
+            {
+              "park_id": 1617,
+              "nombre": "Jardín de Colombres",
+              "barrio": "Boedo",
+              "lon": -58.416984,
+              "lat": -34.634122,
+              "people_newly_served": 1391
+            }
+          ],
+          "achieved_share": 0.9547
+        }
+      }
+    },
+    "6": {
+      "elderly": 39967,
+      "baseline_share": 0.8033,
+      "max_share": 0.9946,
+      "candidate_points": 36,
+      "targets": {
+        "0.50": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 39967,
+            "required": 19984,
+            "served_now": 32105,
+            "served_after": 32105
+          },
+          "sites": [],
+          "achieved_share": 0.8033
+        },
+        "0.55": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 39967,
+            "required": 21982,
+            "served_now": 32105,
+            "served_after": 32105
+          },
+          "sites": [],
+          "achieved_share": 0.8033
+        },
+        "0.60": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 39967,
+            "required": 23981,
+            "served_now": 32105,
+            "served_after": 32105
+          },
+          "sites": [],
+          "achieved_share": 0.8033
+        },
+        "0.65": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 39967,
+            "required": 25979,
+            "served_now": 32105,
+            "served_after": 32105
+          },
+          "sites": [],
+          "achieved_share": 0.8033
+        },
+        "0.70": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 39967,
+            "required": 27977,
+            "served_now": 32105,
+            "served_after": 32105
+          },
+          "sites": [],
+          "achieved_share": 0.8033
+        },
+        "0.75": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 39967,
+            "required": 29976,
+            "served_now": 32105,
+            "served_after": 32105
+          },
+          "sites": [],
+          "achieved_share": 0.8033
+        },
+        "0.80": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 39967,
+            "required": 31974,
+            "served_now": 32105,
+            "served_after": 32105
+          },
+          "sites": [],
+          "achieved_share": 0.8033
+        },
+        "0.85": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 39967,
+            "required": 33972,
+            "served_now": 32105,
+            "served_after": 38155
+          },
+          "sites": [
+            {
+              "park_id": 850,
+              "nombre": "Plaza Primera Junta",
+              "barrio": "Caballito",
+              "lon": -58.441406,
+              "lat": -34.620806,
+              "people_newly_served": 6050
+            }
+          ],
+          "achieved_share": 0.9547
+        },
+        "0.90": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 39967,
+            "required": 35971,
+            "served_now": 32105,
+            "served_after": 38155
+          },
+          "sites": [
+            {
+              "park_id": 850,
+              "nombre": "Plaza Primera Junta",
+              "barrio": "Caballito",
+              "lon": -58.441406,
+              "lat": -34.620806,
+              "people_newly_served": 6050
+            }
+          ],
+          "achieved_share": 0.9547
+        },
+        "0.95": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 39967,
+            "required": 37969,
+            "served_now": 32105,
+            "served_after": 38155
+          },
+          "sites": [
+            {
+              "park_id": 850,
+              "nombre": "Plaza Primera Junta",
+              "barrio": "Caballito",
+              "lon": -58.441406,
+              "lat": -34.620806,
+              "people_newly_served": 6050
+            }
+          ],
+          "achieved_share": 0.9547
+        }
+      }
+    },
+    "7": {
+      "elderly": 37857,
+      "baseline_share": 0.9063,
+      "max_share": 0.9917,
+      "candidate_points": 108,
+      "targets": {
+        "0.50": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 37857,
+            "required": 18929,
+            "served_now": 34309,
+            "served_after": 34309
+          },
+          "sites": [],
+          "achieved_share": 0.9063
+        },
+        "0.55": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 37857,
+            "required": 20822,
+            "served_now": 34309,
+            "served_after": 34309
+          },
+          "sites": [],
+          "achieved_share": 0.9063
+        },
+        "0.60": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 37857,
+            "required": 22715,
+            "served_now": 34309,
+            "served_after": 34309
+          },
+          "sites": [],
+          "achieved_share": 0.9063
+        },
+        "0.65": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 37857,
+            "required": 24608,
+            "served_now": 34309,
+            "served_after": 34309
+          },
+          "sites": [],
+          "achieved_share": 0.9063
+        },
+        "0.70": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 37857,
+            "required": 26500,
+            "served_now": 34309,
+            "served_after": 34309
+          },
+          "sites": [],
+          "achieved_share": 0.9063
+        },
+        "0.75": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 37857,
+            "required": 28393,
+            "served_now": 34309,
+            "served_after": 34309
+          },
+          "sites": [],
+          "achieved_share": 0.9063
+        },
+        "0.80": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 37857,
+            "required": 30286,
+            "served_now": 34309,
+            "served_after": 34309
+          },
+          "sites": [],
+          "achieved_share": 0.9063
+        },
+        "0.85": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 37857,
+            "required": 32179,
+            "served_now": 34309,
+            "served_after": 34309
+          },
+          "sites": [],
+          "achieved_share": 0.9063
+        },
+        "0.90": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 37857,
+            "required": 34072,
+            "served_now": 34309,
+            "served_after": 34309
+          },
+          "sites": [],
+          "achieved_share": 0.9063
+        },
+        "0.95": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 37857,
+            "required": 35965,
+            "served_now": 34309,
+            "served_after": 36025
+          },
+          "sites": [
+            {
+              "park_id": 1217,
+              "nombre": "Antonio Millán",
+              "barrio": "Flores",
+              "lon": -58.464469,
+              "lat": -34.638457,
+              "people_newly_served": 990
+            },
+            {
+              "park_id": 1976,
+              "nombre": "Patio Albarracín",
+              "barrio": "Parque Chacabuco",
+              "lon": -58.430259,
+              "lat": -34.633957,
+              "people_newly_served": 725
+            }
+          ],
+          "achieved_share": 0.9516
+        }
+      }
+    },
+    "8": {
+      "elderly": 22550,
+      "baseline_share": 0.6406,
+      "max_share": 0.9928,
+      "candidate_points": 439,
+      "targets": {
+        "0.50": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 22550,
+            "required": 11275,
+            "served_now": 14445,
+            "served_after": 14445
+          },
+          "sites": [],
+          "achieved_share": 0.6406
+        },
+        "0.55": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 22550,
+            "required": 12403,
+            "served_now": 14445,
+            "served_after": 14445
+          },
+          "sites": [],
+          "achieved_share": 0.6406
+        },
+        "0.60": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 22550,
+            "required": 13530,
+            "served_now": 14445,
+            "served_after": 14445
+          },
+          "sites": [],
+          "achieved_share": 0.6406
+        },
+        "0.65": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 22550,
+            "required": 14658,
+            "served_now": 14445,
+            "served_after": 15691
+          },
+          "sites": [
+            {
+              "park_id": 463,
+              "nombre": "Plazoleta Skanderberg (Jorge Castriota) - De los Milagros",
+              "barrio": "Villa Lugano",
+              "lon": -58.481535,
+              "lat": -34.668005,
+              "people_newly_served": 1246
+            }
+          ],
+          "achieved_share": 0.6958
+        },
+        "0.70": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 22550,
+            "required": 15785,
+            "served_now": 14445,
+            "served_after": 16476
+          },
+          "sites": [
+            {
+              "park_id": 1147,
+              "nombre": "Plazoleta Emilio Troncoso",
+              "barrio": "Villa Lugano",
+              "lon": -58.483801,
+              "lat": -34.666043,
+              "people_newly_served": 1238
+            },
+            {
+              "park_id": 1938,
+              "nombre": null,
+              "barrio": "Villa Soldati",
+              "lon": -58.453839,
+              "lat": -34.659433,
+              "people_newly_served": 793
+            }
+          ],
+          "achieved_share": 0.7306
+        },
+        "0.75": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 22550,
+            "required": 16913,
+            "served_now": 14445,
+            "served_after": 17416
+          },
+          "sites": [
+            {
+              "park_id": 428,
+              "nombre": null,
+              "barrio": "Villa Lugano",
+              "lon": -58.475556,
+              "lat": -34.670397,
+              "people_newly_served": 1225
+            },
+            {
+              "park_id": 1147,
+              "nombre": "Plazoleta Emilio Troncoso",
+              "barrio": "Villa Lugano",
+              "lon": -58.483801,
+              "lat": -34.666043,
+              "people_newly_served": 1147
+            },
+            {
+              "park_id": 2145,
+              "nombre": "Parque Barrio Piletones (no oficial)",
+              "barrio": "Villa Soldati",
+              "lon": -58.454616,
+              "lat": -34.662719,
+              "people_newly_served": 599
+            }
+          ],
+          "achieved_share": 0.7723
+        },
+        "0.80": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 22550,
+            "required": 18040,
+            "served_now": 14445,
+            "served_after": 18520
+          },
+          "sites": [
+            {
+              "park_id": 428,
+              "nombre": null,
+              "barrio": "Villa Lugano",
+              "lon": -58.475556,
+              "lat": -34.670397,
+              "people_newly_served": 1225
+            },
+            {
+              "park_id": 740,
+              "nombre": "Paseo de los Vecinos destacados de Villa Lugano Comuna 8",
+              "barrio": "Villa Lugano",
+              "lon": -58.478251,
+              "lat": -34.679863,
+              "people_newly_served": 1046
+            },
+            {
+              "park_id": 1147,
+              "nombre": "Plazoleta Emilio Troncoso",
+              "barrio": "Villa Lugano",
+              "lon": -58.483801,
+              "lat": -34.666043,
+              "people_newly_served": 1147
+            },
+            {
+              "park_id": 1934,
+              "nombre": null,
+              "barrio": "Villa Soldati",
+              "lon": -58.455313,
+              "lat": -34.658721,
+              "people_newly_served": 658
+            }
+          ],
+          "achieved_share": 0.8213
+        },
+        "0.85": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 22550,
+            "required": 19168,
+            "served_now": 14445,
+            "served_after": 19299
+          },
+          "sites": [
+            {
+              "park_id": 428,
+              "nombre": null,
+              "barrio": "Villa Lugano",
+              "lon": -58.475556,
+              "lat": -34.670397,
+              "people_newly_served": 1225
+            },
+            {
+              "park_id": 740,
+              "nombre": "Paseo de los Vecinos destacados de Villa Lugano Comuna 8",
+              "barrio": "Villa Lugano",
+              "lon": -58.478251,
+              "lat": -34.679863,
+              "people_newly_served": 1046
+            },
+            {
+              "park_id": 1147,
+              "nombre": "Plazoleta Emilio Troncoso",
+              "barrio": "Villa Lugano",
+              "lon": -58.483801,
+              "lat": -34.666043,
+              "people_newly_served": 1147
+            },
+            {
+              "park_id": 1156,
+              "nombre": "José Soldati",
+              "barrio": "Villa Soldati",
+              "lon": -58.433289,
+              "lat": -34.658532,
+              "people_newly_served": 642
+            },
+            {
+              "park_id": 1938,
+              "nombre": null,
+              "barrio": "Villa Soldati",
+              "lon": -58.453839,
+              "lat": -34.659433,
+              "people_newly_served": 793
+            }
+          ],
+          "achieved_share": 0.8558
+        },
+        "0.90": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 22550,
+            "required": 20295,
+            "served_now": 14445,
+            "served_after": 20315
+          },
+          "sites": [
+            {
+              "park_id": 119,
+              "nombre": "Paseo de los Vecinos destacados de Villa Lugano Comuna 8 - Amalia Celia Figueredo",
+              "barrio": "Villa Lugano",
+              "lon": -58.476459,
+              "lat": -34.67829,
+              "people_newly_served": 991
+            },
+            {
+              "park_id": 394,
+              "nombre": null,
+              "barrio": "Villa Lugano",
+              "lon": -58.482055,
+              "lat": -34.68373,
+              "people_newly_served": 528
+            },
+            {
+              "park_id": 428,
+              "nombre": null,
+              "barrio": "Villa Lugano",
+              "lon": -58.475556,
+              "lat": -34.670397,
+              "people_newly_served": 1172
+            },
+            {
+              "park_id": 1051,
+              "nombre": "Plazoleta Caras y Caretas",
+              "barrio": "Villa Lugano",
+              "lon": -58.46571,
+              "lat": -34.689117,
+              "people_newly_served": 597
+            },
+            {
+              "park_id": 1147,
+              "nombre": "Plazoleta Emilio Troncoso",
+              "barrio": "Villa Lugano",
+              "lon": -58.483801,
+              "lat": -34.666043,
+              "people_newly_served": 1147
+            },
+            {
+              "park_id": 1156,
+              "nombre": "José Soldati",
+              "barrio": "Villa Soldati",
+              "lon": -58.433289,
+              "lat": -34.658532,
+              "people_newly_served": 642
+            },
+            {
+              "park_id": 1938,
+              "nombre": null,
+              "barrio": "Villa Soldati",
+              "lon": -58.453839,
+              "lat": -34.659433,
+              "people_newly_served": 793
+            }
+          ],
+          "achieved_share": 0.9009
+        },
+        "0.95": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 22550,
+            "required": 21423,
+            "served_now": 14445,
+            "served_after": 21449
+          },
+          "sites": [
+            {
+              "park_id": 145,
+              "nombre": null,
+              "barrio": "Villa Soldati",
+              "lon": -58.430776,
+              "lat": -34.661295,
+              "people_newly_served": 584
+            },
+            {
+              "park_id": 344,
+              "nombre": null,
+              "barrio": "Villa Soldati",
+              "lon": -58.448023,
+              "lat": -34.658181,
+              "people_newly_served": 438
+            },
+            {
+              "park_id": 424,
+              "nombre": null,
+              "barrio": "Villa Lugano",
+              "lon": -58.481073,
+              "lat": -34.681416,
+              "people_newly_served": 814
+            },
+            {
+              "park_id": 427,
+              "nombre": null,
+              "barrio": "Villa Lugano",
+              "lon": -58.475625,
+              "lat": -34.66845,
+              "people_newly_served": 1224
+            },
+            {
+              "park_id": 735,
+              "nombre": null,
+              "barrio": "Villa Lugano",
+              "lon": -58.471449,
+              "lat": -34.684061,
+              "people_newly_served": 402
+            },
+            {
+              "park_id": 977,
+              "nombre": "María T. de Weiss",
+              "barrio": "Villa Soldati",
+              "lon": -58.439432,
+              "lat": -34.656764,
+              "people_newly_served": 376
+            },
+            {
+              "park_id": 1130,
+              "nombre": "Plaza Unidad Nacional",
+              "barrio": "Villa Lugano",
+              "lon": -58.476083,
+              "lat": -34.676942,
+              "people_newly_served": 590
+            },
+            {
+              "park_id": 1147,
+              "nombre": "Plazoleta Emilio Troncoso",
+              "barrio": "Villa Lugano",
+              "lon": -58.483801,
+              "lat": -34.666043,
+              "people_newly_served": 1045
+            },
+            {
+              "park_id": 1446,
+              "nombre": null,
+              "barrio": "Villa Soldati",
+              "lon": -58.453876,
+              "lat": -34.65501,
+              "people_newly_served": 310
+            },
+            {
+              "park_id": 1835,
+              "nombre": null,
+              "barrio": "Villa Riachuelo",
+              "lon": -58.464388,
+              "lat": -34.691071,
+              "people_newly_served": 588
+            },
+            {
+              "park_id": 1948,
+              "nombre": null,
+              "barrio": "Villa Lugano",
+              "lon": -58.482374,
+              "lat": -34.68796,
+              "people_newly_served": 248
+            },
+            {
+              "park_id": 2145,
+              "nombre": "Parque Barrio Piletones (no oficial)",
+              "barrio": "Villa Soldati",
+              "lon": -58.454616,
+              "lat": -34.662719,
+              "people_newly_served": 385
+            }
+          ],
+          "achieved_share": 0.9512
+        }
+      }
+    },
+    "9": {
+      "elderly": 29092,
+      "baseline_share": 0.4852,
+      "max_share": 0.9758,
+      "candidate_points": 179,
+      "targets": {
+        "0.50": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 29092,
+            "required": 14546,
+            "served_now": 14117,
+            "served_after": 15948
+          },
+          "sites": [
+            {
+              "park_id": 1142,
+              "nombre": "Plaza Sarmiento",
+              "barrio": "Liniers",
+              "lon": -58.523605,
+              "lat": -34.644946,
+              "people_newly_served": 1832
+            }
+          ],
+          "achieved_share": 0.5482
+        },
+        "0.55": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 29092,
+            "required": 16001,
+            "served_now": 14117,
+            "served_after": 16845
+          },
+          "sites": [
+            {
+              "park_id": 1142,
+              "nombre": "Plaza Sarmiento",
+              "barrio": "Liniers",
+              "lon": -58.523605,
+              "lat": -34.644946,
+              "people_newly_served": 1832
+            },
+            {
+              "park_id": 2206,
+              "nombre": null,
+              "barrio": "Liniers",
+              "lon": -58.524276,
+              "lat": -34.636054,
+              "people_newly_served": 897
+            }
+          ],
+          "achieved_share": 0.579
+        },
+        "0.60": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 29092,
+            "required": 17456,
+            "served_now": 14117,
+            "served_after": 18164
+          },
+          "sites": [
+            {
+              "park_id": 1142,
+              "nombre": "Plaza Sarmiento",
+              "barrio": "Liniers",
+              "lon": -58.523605,
+              "lat": -34.644946,
+              "people_newly_served": 1832
+            },
+            {
+              "park_id": 1861,
+              "nombre": "Adolfo García Grau - Paseo de los Vecinos Destacados de Mataderos Comuna 9",
+              "barrio": "Mataderos",
+              "lon": -58.502554,
+              "lat": -34.651686,
+              "people_newly_served": 1319
+            },
+            {
+              "park_id": 2206,
+              "nombre": null,
+              "barrio": "Liniers",
+              "lon": -58.524276,
+              "lat": -34.636054,
+              "people_newly_served": 897
+            }
+          ],
+          "achieved_share": 0.6244
+        },
+        "0.65": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 29092,
+            "required": 18910,
+            "served_now": 14117,
+            "served_after": 19210
+          },
+          "sites": [
+            {
+              "park_id": 1142,
+              "nombre": "Plaza Sarmiento",
+              "barrio": "Liniers",
+              "lon": -58.523605,
+              "lat": -34.644946,
+              "people_newly_served": 1832
+            },
+            {
+              "park_id": 1861,
+              "nombre": "Adolfo García Grau - Paseo de los Vecinos Destacados de Mataderos Comuna 9",
+              "barrio": "Mataderos",
+              "lon": -58.502554,
+              "lat": -34.651686,
+              "people_newly_served": 1319
+            },
+            {
+              "park_id": 2206,
+              "nombre": null,
+              "barrio": "Liniers",
+              "lon": -58.524276,
+              "lat": -34.636054,
+              "people_newly_served": 897
+            },
+            {
+              "park_id": 2288,
+              "nombre": null,
+              "barrio": "Parque Avellaneda",
+              "lon": -58.495068,
+              "lat": -34.644818,
+              "people_newly_served": 1046
+            }
+          ],
+          "achieved_share": 0.6603
+        },
+        "0.70": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 29092,
+            "required": 20365,
+            "served_now": 14117,
+            "served_after": 20469
+          },
+          "sites": [
+            {
+              "park_id": 334,
+              "nombre": null,
+              "barrio": "Parque Avellaneda",
+              "lon": -58.481392,
+              "lat": -34.653658,
+              "people_newly_served": 1144
+            },
+            {
+              "park_id": 1142,
+              "nombre": "Plaza Sarmiento",
+              "barrio": "Liniers",
+              "lon": -58.523605,
+              "lat": -34.644946,
+              "people_newly_served": 1832
+            },
+            {
+              "park_id": 1791,
+              "nombre": null,
+              "barrio": "Mataderos",
+              "lon": -58.516661,
+              "lat": -34.660594,
+              "people_newly_served": 1152
+            },
+            {
+              "park_id": 1826,
+              "nombre": null,
+              "barrio": "Liniers",
+              "lon": -58.522486,
+              "lat": -34.637146,
+              "people_newly_served": 906
+            },
+            {
+              "park_id": 1861,
+              "nombre": "Adolfo García Grau - Paseo de los Vecinos Destacados de Mataderos Comuna 9",
+              "barrio": "Mataderos",
+              "lon": -58.502554,
+              "lat": -34.651686,
+              "people_newly_served": 1319
+            }
+          ],
+          "achieved_share": 0.7036
+        },
+        "0.75": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 29092,
+            "required": 21819,
+            "served_now": 14117,
+            "served_after": 21844
+          },
+          "sites": [
+            {
+              "park_id": 334,
+              "nombre": null,
+              "barrio": "Parque Avellaneda",
+              "lon": -58.481392,
+              "lat": -34.653658,
+              "people_newly_served": 1144
+            },
+            {
+              "park_id": 1122,
+              "nombre": "Plaza Dr. Onesimo Leguizamón",
+              "barrio": "Mataderos",
+              "lon": -58.518055,
+              "lat": -34.656193,
+              "people_newly_served": 1490
+            },
+            {
+              "park_id": 1142,
+              "nombre": "Plaza Sarmiento",
+              "barrio": "Liniers",
+              "lon": -58.523605,
+              "lat": -34.644946,
+              "people_newly_served": 1832
+            },
+            {
+              "park_id": 1861,
+              "nombre": "Adolfo García Grau - Paseo de los Vecinos Destacados de Mataderos Comuna 9",
+              "barrio": "Mataderos",
+              "lon": -58.502554,
+              "lat": -34.651686,
+              "people_newly_served": 1319
+            },
+            {
+              "park_id": 2206,
+              "nombre": null,
+              "barrio": "Liniers",
+              "lon": -58.524276,
+              "lat": -34.636054,
+              "people_newly_served": 897
+            },
+            {
+              "park_id": 2288,
+              "nombre": null,
+              "barrio": "Parque Avellaneda",
+              "lon": -58.495068,
+              "lat": -34.644818,
+              "people_newly_served": 1046
+            }
+          ],
+          "achieved_share": 0.7509
+        },
+        "0.80": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 29092,
+            "required": 23274,
+            "served_now": 14117,
+            "served_after": 23883
+          },
+          "sites": [
+            {
+              "park_id": 334,
+              "nombre": null,
+              "barrio": "Parque Avellaneda",
+              "lon": -58.481392,
+              "lat": -34.653658,
+              "people_newly_served": 1144
+            },
+            {
+              "park_id": 794,
+              "nombre": null,
+              "barrio": "Mataderos",
+              "lon": -58.491464,
+              "lat": -34.6563,
+              "people_newly_served": 1062
+            },
+            {
+              "park_id": 1122,
+              "nombre": "Plaza Dr. Onesimo Leguizamón",
+              "barrio": "Mataderos",
+              "lon": -58.518055,
+              "lat": -34.656193,
+              "people_newly_served": 1490
+            },
+            {
+              "park_id": 1142,
+              "nombre": "Plaza Sarmiento",
+              "barrio": "Liniers",
+              "lon": -58.523605,
+              "lat": -34.644946,
+              "people_newly_served": 1832
+            },
+            {
+              "park_id": 1155,
+              "nombre": "Plaza Sgto. Cabral",
+              "barrio": "Liniers",
+              "lon": -58.527246,
+              "lat": -34.651333,
+              "people_newly_served": 942
+            },
+            {
+              "park_id": 1826,
+              "nombre": null,
+              "barrio": "Liniers",
+              "lon": -58.522486,
+              "lat": -34.637146,
+              "people_newly_served": 906
+            },
+            {
+              "park_id": 2203,
+              "nombre": "Corredor Verde Emilio Castro",
+              "barrio": "Liniers",
+              "lon": -58.506267,
+              "lat": -34.647663,
+              "people_newly_served": 1345
+            },
+            {
+              "park_id": 2288,
+              "nombre": null,
+              "barrio": "Parque Avellaneda",
+              "lon": -58.495068,
+              "lat": -34.644818,
+              "people_newly_served": 1046
+            }
+          ],
+          "achieved_share": 0.8209
+        },
+        "0.85": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 29092,
+            "required": 24729,
+            "served_now": 14117,
+            "served_after": 25206
+          },
+          "sites": [
+            {
+              "park_id": 334,
+              "nombre": null,
+              "barrio": "Parque Avellaneda",
+              "lon": -58.481392,
+              "lat": -34.653658,
+              "people_newly_served": 1144
+            },
+            {
+              "park_id": 563,
+              "nombre": "Plaza de Isidora",
+              "barrio": "Liniers",
+              "lon": -58.513451,
+              "lat": -34.641682,
+              "people_newly_served": 585
+            },
+            {
+              "park_id": 794,
+              "nombre": null,
+              "barrio": "Mataderos",
+              "lon": -58.491464,
+              "lat": -34.6563,
+              "people_newly_served": 1062
+            },
+            {
+              "park_id": 1122,
+              "nombre": "Plaza Dr. Onesimo Leguizamón",
+              "barrio": "Mataderos",
+              "lon": -58.518055,
+              "lat": -34.656193,
+              "people_newly_served": 1490
+            },
+            {
+              "park_id": 1142,
+              "nombre": "Plaza Sarmiento",
+              "barrio": "Liniers",
+              "lon": -58.523605,
+              "lat": -34.644946,
+              "people_newly_served": 1832
+            },
+            {
+              "park_id": 1155,
+              "nombre": "Plaza Sgto. Cabral",
+              "barrio": "Liniers",
+              "lon": -58.527246,
+              "lat": -34.651333,
+              "people_newly_served": 942
+            },
+            {
+              "park_id": 1705,
+              "nombre": null,
+              "barrio": "Liniers",
+              "lon": -58.506836,
+              "lat": -34.647539,
+              "people_newly_served": 1248
+            },
+            {
+              "park_id": 1826,
+              "nombre": null,
+              "barrio": "Liniers",
+              "lon": -58.522486,
+              "lat": -34.637146,
+              "people_newly_served": 906
+            },
+            {
+              "park_id": 1861,
+              "nombre": "Adolfo García Grau - Paseo de los Vecinos Destacados de Mataderos Comuna 9",
+              "barrio": "Mataderos",
+              "lon": -58.502554,
+              "lat": -34.651686,
+              "people_newly_served": 834
+            },
+            {
+              "park_id": 2288,
+              "nombre": null,
+              "barrio": "Parque Avellaneda",
+              "lon": -58.495068,
+              "lat": -34.644818,
+              "people_newly_served": 1046
+            }
+          ],
+          "achieved_share": 0.8664
+        },
+        "0.90": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 29092,
+            "required": 26183,
+            "served_now": 14117,
+            "served_after": 26376
+          },
+          "sites": [
+            {
+              "park_id": 334,
+              "nombre": null,
+              "barrio": "Parque Avellaneda",
+              "lon": -58.481392,
+              "lat": -34.653658,
+              "people_newly_served": 1144
+            },
+            {
+              "park_id": 563,
+              "nombre": "Plaza de Isidora",
+              "barrio": "Liniers",
+              "lon": -58.513451,
+              "lat": -34.641682,
+              "people_newly_served": 585
+            },
+            {
+              "park_id": 704,
+              "nombre": null,
+              "barrio": "Parque Avellaneda",
+              "lon": -58.469756,
+              "lat": -34.641652,
+              "people_newly_served": 396
+            },
+            {
+              "park_id": 1066,
+              "nombre": "Julio Cruciani",
+              "barrio": "Mataderos",
+              "lon": -58.492488,
+              "lat": -34.655238,
+              "people_newly_served": 1029
+            },
+            {
+              "park_id": 1122,
+              "nombre": "Plaza Dr. Onesimo Leguizamón",
+              "barrio": "Mataderos",
+              "lon": -58.518055,
+              "lat": -34.656193,
+              "people_newly_served": 1490
+            },
+            {
+              "park_id": 1142,
+              "nombre": "Plaza Sarmiento",
+              "barrio": "Liniers",
+              "lon": -58.523605,
+              "lat": -34.644946,
+              "people_newly_served": 1832
+            },
+            {
+              "park_id": 1155,
+              "nombre": "Plaza Sgto. Cabral",
+              "barrio": "Liniers",
+              "lon": -58.527246,
+              "lat": -34.651333,
+              "people_newly_served": 942
+            },
+            {
+              "park_id": 1642,
+              "nombre": null,
+              "barrio": "Liniers",
+              "lon": -58.52707,
+              "lat": -34.634865,
+              "people_newly_served": 558
+            },
+            {
+              "park_id": 1705,
+              "nombre": null,
+              "barrio": "Liniers",
+              "lon": -58.506836,
+              "lat": -34.647539,
+              "people_newly_served": 1248
+            },
+            {
+              "park_id": 1791,
+              "nombre": null,
+              "barrio": "Mataderos",
+              "lon": -58.516661,
+              "lat": -34.660594,
+              "people_newly_served": 557
+            },
+            {
+              "park_id": 1826,
+              "nombre": null,
+              "barrio": "Liniers",
+              "lon": -58.522486,
+              "lat": -34.637146,
+              "people_newly_served": 598
+            },
+            {
+              "park_id": 1861,
+              "nombre": "Adolfo García Grau - Paseo de los Vecinos Destacados de Mataderos Comuna 9",
+              "barrio": "Mataderos",
+              "lon": -58.502554,
+              "lat": -34.651686,
+              "people_newly_served": 834
+            },
+            {
+              "park_id": 2288,
+              "nombre": null,
+              "barrio": "Parque Avellaneda",
+              "lon": -58.495068,
+              "lat": -34.644818,
+              "people_newly_served": 1046
+            }
+          ],
+          "achieved_share": 0.9067
+        },
+        "0.95": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 29092,
+            "required": 27638,
+            "served_now": 14117,
+            "served_after": 27705
+          },
+          "sites": [
+            {
+              "park_id": 94,
+              "nombre": null,
+              "barrio": "Liniers",
+              "lon": -58.517964,
+              "lat": -34.63312,
+              "people_newly_served": 164
+            },
+            {
+              "park_id": 334,
+              "nombre": null,
+              "barrio": "Parque Avellaneda",
+              "lon": -58.481392,
+              "lat": -34.653658,
+              "people_newly_served": 1144
+            },
+            {
+              "park_id": 346,
+              "nombre": "Diputada Emar Acosta",
+              "barrio": "Mataderos",
+              "lon": -58.495067,
+              "lat": -34.659617,
+              "people_newly_served": 547
+            },
+            {
+              "park_id": 563,
+              "nombre": "Plaza de Isidora",
+              "barrio": "Liniers",
+              "lon": -58.513451,
+              "lat": -34.641682,
+              "people_newly_served": 585
+            },
+            {
+              "park_id": 704,
+              "nombre": null,
+              "barrio": "Parque Avellaneda",
+              "lon": -58.469756,
+              "lat": -34.641652,
+              "people_newly_served": 396
+            },
+            {
+              "park_id": 745,
+              "nombre": "Plazoleta De la Madre",
+              "barrio": "Mataderos",
+              "lon": -58.512334,
+              "lat": -34.65882,
+              "people_newly_served": 940
+            },
+            {
+              "park_id": 905,
+              "nombre": "Plazoleta 17 de Mayo",
+              "barrio": "Mataderos",
+              "lon": -58.483299,
+              "lat": -34.657039,
+              "people_newly_served": 428
+            },
+            {
+              "park_id": 972,
+              "nombre": "Dr. Norberto Piñero",
+              "barrio": "Mataderos",
+              "lon": -58.520932,
+              "lat": -34.654666,
+              "people_newly_served": 1318
+            },
+            {
+              "park_id": 1066,
+              "nombre": "Julio Cruciani",
+              "barrio": "Mataderos",
+              "lon": -58.492488,
+              "lat": -34.655238,
+              "people_newly_served": 626
+            },
+            {
+              "park_id": 1142,
+              "nombre": "Plaza Sarmiento",
+              "barrio": "Liniers",
+              "lon": -58.523605,
+              "lat": -34.644946,
+              "people_newly_served": 1832
+            },
+            {
+              "park_id": 1155,
+              "nombre": "Plaza Sgto. Cabral",
+              "barrio": "Liniers",
+              "lon": -58.527246,
+              "lat": -34.651333,
+              "people_newly_served": 581
+            },
+            {
+              "park_id": 1250,
+              "nombre": "Plazoleta Dr. Carlos S. Lamas",
+              "barrio": "Mataderos",
+              "lon": -58.500608,
+              "lat": -34.668916,
+              "people_newly_served": 175
+            },
+            {
+              "park_id": 1508,
+              "nombre": "Plaza 18 de Diciembre de 1872",
+              "barrio": "Liniers",
+              "lon": -58.528989,
+              "lat": -34.643659,
+              "people_newly_served": 172
+            },
+            {
+              "park_id": 1642,
+              "nombre": null,
+              "barrio": "Liniers",
+              "lon": -58.52707,
+              "lat": -34.634865,
+              "people_newly_served": 537
+            },
+            {
+              "park_id": 1705,
+              "nombre": null,
+              "barrio": "Liniers",
+              "lon": -58.506836,
+              "lat": -34.647539,
+              "people_newly_served": 1248
+            },
+            {
+              "park_id": 1791,
+              "nombre": null,
+              "barrio": "Mataderos",
+              "lon": -58.516661,
+              "lat": -34.660594,
+              "people_newly_served": 313
+            },
+            {
+              "park_id": 1826,
+              "nombre": null,
+              "barrio": "Liniers",
+              "lon": -58.522486,
+              "lat": -34.637146,
+              "people_newly_served": 545
+            },
+            {
+              "park_id": 1850,
+              "nombre": null,
+              "barrio": "Mataderos",
+              "lon": -58.505125,
+              "lat": -34.666648,
+              "people_newly_served": 156
+            },
+            {
+              "park_id": 1861,
+              "nombre": "Adolfo García Grau - Paseo de los Vecinos Destacados de Mataderos Comuna 9",
+              "barrio": "Mataderos",
+              "lon": -58.502554,
+              "lat": -34.651686,
+              "people_newly_served": 834
+            },
+            {
+              "park_id": 2288,
+              "nombre": null,
+              "barrio": "Parque Avellaneda",
+              "lon": -58.495068,
+              "lat": -34.644818,
+              "people_newly_served": 1046
+            }
+          ],
+          "achieved_share": 0.9523
+        }
+      }
+    },
+    "10": {
+      "elderly": 32997,
+      "baseline_share": 0.7303,
+      "max_share": 0.9603,
+      "candidate_points": 102,
+      "targets": {
+        "0.50": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 32997,
+            "required": 16499,
+            "served_now": 24099,
+            "served_after": 24099
+          },
+          "sites": [],
+          "achieved_share": 0.7303
+        },
+        "0.55": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 32997,
+            "required": 18149,
+            "served_now": 24099,
+            "served_after": 24099
+          },
+          "sites": [],
+          "achieved_share": 0.7303
+        },
+        "0.60": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 32997,
+            "required": 19799,
+            "served_now": 24099,
+            "served_after": 24099
+          },
+          "sites": [],
+          "achieved_share": 0.7303
+        },
+        "0.65": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 32997,
+            "required": 21449,
+            "served_now": 24099,
+            "served_after": 24099
+          },
+          "sites": [],
+          "achieved_share": 0.7303
+        },
+        "0.70": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 32997,
+            "required": 23098,
+            "served_now": 24099,
+            "served_after": 24099
+          },
+          "sites": [],
+          "achieved_share": 0.7303
+        },
+        "0.75": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 32997,
+            "required": 24748,
+            "served_now": 24099,
+            "served_after": 25262
+          },
+          "sites": [
+            {
+              "park_id": 180,
+              "nombre": "Plaza Dr. Juan B Terán",
+              "barrio": "Villa Real",
+              "lon": -58.519671,
+              "lat": -34.620808,
+              "people_newly_served": 1163
+            }
+          ],
+          "achieved_share": 0.7656
+        },
+        "0.80": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 32997,
+            "required": 26398,
+            "served_now": 24099,
+            "served_after": 26897
+          },
+          "sites": [
+            {
+              "park_id": 180,
+              "nombre": "Plaza Dr. Juan B Terán",
+              "barrio": "Villa Real",
+              "lon": -58.519671,
+              "lat": -34.620808,
+              "people_newly_served": 1163
+            },
+            {
+              "park_id": 957,
+              "nombre": "Plaza de la Bandera",
+              "barrio": "Velez Sarsfield",
+              "lon": -58.493949,
+              "lat": -34.629166,
+              "people_newly_served": 834
+            },
+            {
+              "park_id": 2378,
+              "nombre": null,
+              "barrio": "Versalles",
+              "lon": -58.514601,
+              "lat": -34.633288,
+              "people_newly_served": 801
+            }
+          ],
+          "achieved_share": 0.8151
+        },
+        "0.85": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 32997,
+            "required": 28048,
+            "served_now": 24099,
+            "served_after": 28309
+          },
+          "sites": [
+            {
+              "park_id": 180,
+              "nombre": "Plaza Dr. Juan B Terán",
+              "barrio": "Villa Real",
+              "lon": -58.519671,
+              "lat": -34.620808,
+              "people_newly_served": 1163
+            },
+            {
+              "park_id": 957,
+              "nombre": "Plaza de la Bandera",
+              "barrio": "Velez Sarsfield",
+              "lon": -58.493949,
+              "lat": -34.629166,
+              "people_newly_served": 834
+            },
+            {
+              "park_id": 1057,
+              "nombre": "Dr. Rodolfo Erausquin",
+              "barrio": "Versalles",
+              "lon": -58.527671,
+              "lat": -34.630841,
+              "people_newly_served": 624
+            },
+            {
+              "park_id": 2210,
+              "nombre": null,
+              "barrio": "Floresta",
+              "lon": -58.476849,
+              "lat": -34.630958,
+              "people_newly_served": 789
+            },
+            {
+              "park_id": 2378,
+              "nombre": null,
+              "barrio": "Versalles",
+              "lon": -58.514601,
+              "lat": -34.633288,
+              "people_newly_served": 801
+            }
+          ],
+          "achieved_share": 0.8579
+        },
+        "0.90": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 32997,
+            "required": 29698,
+            "served_now": 24099,
+            "served_after": 29786
+          },
+          "sites": [
+            {
+              "park_id": 180,
+              "nombre": "Plaza Dr. Juan B Terán",
+              "barrio": "Villa Real",
+              "lon": -58.519671,
+              "lat": -34.620808,
+              "people_newly_served": 1163
+            },
+            {
+              "park_id": 808,
+              "nombre": null,
+              "barrio": "Villa Luro",
+              "lon": -58.496847,
+              "lat": -34.643508,
+              "people_newly_served": 401
+            },
+            {
+              "park_id": 1057,
+              "nombre": "Dr. Rodolfo Erausquin",
+              "barrio": "Versalles",
+              "lon": -58.527671,
+              "lat": -34.630841,
+              "people_newly_served": 624
+            },
+            {
+              "park_id": 1169,
+              "nombre": "Plaza Mons. Fermín Lafitte",
+              "barrio": "Monte Castro",
+              "lon": -58.508757,
+              "lat": -34.619287,
+              "people_newly_served": 389
+            },
+            {
+              "park_id": 1288,
+              "nombre": "Plaza Alberto Vaccarezza",
+              "barrio": "Villa Luro",
+              "lon": -58.512108,
+              "lat": -34.626505,
+              "people_newly_served": 464
+            },
+            {
+              "park_id": 1486,
+              "nombre": "Plaza 29 de Diciembre de 2001",
+              "barrio": "Monte Castro",
+              "lon": -58.496665,
+              "lat": -34.617617,
+              "people_newly_served": 417
+            },
+            {
+              "park_id": 2210,
+              "nombre": null,
+              "barrio": "Floresta",
+              "lon": -58.476849,
+              "lat": -34.630958,
+              "people_newly_served": 789
+            },
+            {
+              "park_id": 2378,
+              "nombre": null,
+              "barrio": "Versalles",
+              "lon": -58.514601,
+              "lat": -34.633288,
+              "people_newly_served": 670
+            },
+            {
+              "park_id": 2380,
+              "nombre": null,
+              "barrio": "Velez Sarsfield",
+              "lon": -58.500226,
+              "lat": -34.6318,
+              "people_newly_served": 770
+            }
+          ],
+          "achieved_share": 0.9027
+        },
+        "0.95": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 32997,
+            "required": 31348,
+            "served_now": 24099,
+            "served_after": 31369
+          },
+          "sites": [
+            {
+              "park_id": 180,
+              "nombre": "Plaza Dr. Juan B Terán",
+              "barrio": "Villa Real",
+              "lon": -58.519671,
+              "lat": -34.620808,
+              "people_newly_served": 1163
+            },
+            {
+              "park_id": 652,
+              "nombre": "Gral. Paz",
+              "barrio": "Villa Real",
+              "lon": -58.530212,
+              "lat": -34.624702,
+              "people_newly_served": 352
+            },
+            {
+              "park_id": 808,
+              "nombre": null,
+              "barrio": "Villa Luro",
+              "lon": -58.496847,
+              "lat": -34.643508,
+              "people_newly_served": 401
+            },
+            {
+              "park_id": 1169,
+              "nombre": "Plaza Mons. Fermín Lafitte",
+              "barrio": "Monte Castro",
+              "lon": -58.508757,
+              "lat": -34.619287,
+              "people_newly_served": 389
+            },
+            {
+              "park_id": 1288,
+              "nombre": "Plaza Alberto Vaccarezza",
+              "barrio": "Villa Luro",
+              "lon": -58.512108,
+              "lat": -34.626505,
+              "people_newly_served": 464
+            },
+            {
+              "park_id": 1454,
+              "nombre": "Plaza Las Toscaneras de Villa Real",
+              "barrio": "Villa Real",
+              "lon": -58.524816,
+              "lat": -34.61613,
+              "people_newly_served": 34
+            },
+            {
+              "park_id": 1486,
+              "nombre": "Plaza 29 de Diciembre de 2001",
+              "barrio": "Monte Castro",
+              "lon": -58.496665,
+              "lat": -34.617617,
+              "people_newly_served": 417
+            },
+            {
+              "park_id": 1780,
+              "nombre": null,
+              "barrio": "Villa Luro",
+              "lon": -58.505032,
+              "lat": -34.634084,
+              "people_newly_served": 313
+            },
+            {
+              "park_id": 1841,
+              "nombre": "Plaza de Proximidad Aguaribay 6768",
+              "barrio": "Versalles",
+              "lon": -58.526578,
+              "lat": -34.633121,
+              "people_newly_served": 541
+            },
+            {
+              "park_id": 2202,
+              "nombre": null,
+              "barrio": "Velez Sarsfield",
+              "lon": -58.487393,
+              "lat": -34.635857,
+              "people_newly_served": 489
+            },
+            {
+              "park_id": 2210,
+              "nombre": null,
+              "barrio": "Floresta",
+              "lon": -58.476849,
+              "lat": -34.630958,
+              "people_newly_served": 789
+            },
+            {
+              "park_id": 2373,
+              "nombre": null,
+              "barrio": "Floresta",
+              "lon": -58.486549,
+              "lat": -34.625393,
+              "people_newly_served": 164
+            },
+            {
+              "park_id": 2375,
+              "nombre": null,
+              "barrio": "Velez Sarsfield",
+              "lon": -58.494249,
+              "lat": -34.629073,
+              "people_newly_served": 828
+            },
+            {
+              "park_id": 2378,
+              "nombre": null,
+              "barrio": "Versalles",
+              "lon": -58.514601,
+              "lat": -34.633288,
+              "people_newly_served": 670
+            },
+            {
+              "park_id": 2380,
+              "nombre": null,
+              "barrio": "Velez Sarsfield",
+              "lon": -58.500226,
+              "lat": -34.6318,
+              "people_newly_served": 257
+            }
+          ],
+          "achieved_share": 0.9507
+        }
+      }
+    },
+    "11": {
+      "elderly": 39298,
+      "baseline_share": 0.596,
+      "max_share": 0.9409,
+      "candidate_points": 97,
+      "targets": {
+        "0.50": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 39298,
+            "required": 19649,
+            "served_now": 23422,
+            "served_after": 23422
+          },
+          "sites": [],
+          "achieved_share": 0.596
+        },
+        "0.55": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 39298,
+            "required": 21614,
+            "served_now": 23422,
+            "served_after": 23422
+          },
+          "sites": [],
+          "achieved_share": 0.596
+        },
+        "0.60": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 39298,
+            "required": 23579,
+            "served_now": 23422,
+            "served_after": 25440
+          },
+          "sites": [
+            {
+              "park_id": 1646,
+              "nombre": "Plazoleta Martín Pescador",
+              "barrio": "Villa Del Parque",
+              "lon": -58.491978,
+              "lat": -34.611762,
+              "people_newly_served": 2018
+            }
+          ],
+          "achieved_share": 0.6474
+        },
+        "0.65": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 39298,
+            "required": 25544,
+            "served_now": 23422,
+            "served_after": 26383
+          },
+          "sites": [
+            {
+              "park_id": 1433,
+              "nombre": "13 de Abril de 1889 - Paseo de los Vecinos Destacados de Villa Devoto Comuna 11",
+              "barrio": "Villa Devoto",
+              "lon": -58.50629,
+              "lat": -34.605992,
+              "people_newly_served": 1210
+            },
+            {
+              "park_id": 1645,
+              "nombre": null,
+              "barrio": "Villa Del Parque",
+              "lon": -58.493208,
+              "lat": -34.613399,
+              "people_newly_served": 1751
+            }
+          ],
+          "achieved_share": 0.6714
+        },
+        "0.70": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 39298,
+            "required": 27509,
+            "served_now": 23422,
+            "served_after": 27914
+          },
+          "sites": [
+            {
+              "park_id": 1433,
+              "nombre": "13 de Abril de 1889 - Paseo de los Vecinos Destacados de Villa Devoto Comuna 11",
+              "barrio": "Villa Devoto",
+              "lon": -58.50629,
+              "lat": -34.605992,
+              "people_newly_served": 1210
+            },
+            {
+              "park_id": 1646,
+              "nombre": "Plazoleta Martín Pescador",
+              "barrio": "Villa Del Parque",
+              "lon": -58.491978,
+              "lat": -34.611762,
+              "people_newly_served": 2018
+            },
+            {
+              "park_id": 2150,
+              "nombre": "Plazoleta María Josefa Ramos de Garmendia",
+              "barrio": "Villa Santa Rita",
+              "lon": -58.480941,
+              "lat": -34.608311,
+              "people_newly_served": 1264
+            }
+          ],
+          "achieved_share": 0.7103
+        },
+        "0.75": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 39298,
+            "required": 29474,
+            "served_now": 23422,
+            "served_after": 30150
+          },
+          "sites": [
+            {
+              "park_id": 341,
+              "nombre": null,
+              "barrio": "Villa Devoto",
+              "lon": -58.51501,
+              "lat": -34.589611,
+              "people_newly_served": 1081
+            },
+            {
+              "park_id": 1433,
+              "nombre": "13 de Abril de 1889 - Paseo de los Vecinos Destacados de Villa Devoto Comuna 11",
+              "barrio": "Villa Devoto",
+              "lon": -58.50629,
+              "lat": -34.605992,
+              "people_newly_served": 1210
+            },
+            {
+              "park_id": 1646,
+              "nombre": "Plazoleta Martín Pescador",
+              "barrio": "Villa Del Parque",
+              "lon": -58.491978,
+              "lat": -34.611762,
+              "people_newly_served": 2018
+            },
+            {
+              "park_id": 2150,
+              "nombre": "Plazoleta María Josefa Ramos de Garmendia",
+              "barrio": "Villa Santa Rita",
+              "lon": -58.480941,
+              "lat": -34.608311,
+              "people_newly_served": 1264
+            },
+            {
+              "park_id": 2370,
+              "nombre": null,
+              "barrio": "Villa Gral. Mitre",
+              "lon": -58.472751,
+              "lat": -34.614513,
+              "people_newly_served": 1155
+            }
+          ],
+          "achieved_share": 0.7672
+        },
+        "0.80": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 39298,
+            "required": 31439,
+            "served_now": 23422,
+            "served_after": 31531
+          },
+          "sites": [
+            {
+              "park_id": 519,
+              "nombre": "Villa Santa Rita",
+              "barrio": "Villa Santa Rita",
+              "lon": -58.479283,
+              "lat": -34.620335,
+              "people_newly_served": 844
+            },
+            {
+              "park_id": 1052,
+              "nombre": "Manuel de Sarratea",
+              "barrio": "Villa Santa Rita",
+              "lon": -58.475121,
+              "lat": -34.616735,
+              "people_newly_served": 970
+            },
+            {
+              "park_id": 1433,
+              "nombre": "13 de Abril de 1889 - Paseo de los Vecinos Destacados de Villa Devoto Comuna 11",
+              "barrio": "Villa Devoto",
+              "lon": -58.50629,
+              "lat": -34.605992,
+              "people_newly_served": 1210
+            },
+            {
+              "park_id": 1572,
+              "nombre": "Plaza El Maestro - Ravignani",
+              "barrio": "Villa Devoto",
+              "lon": -58.522875,
+              "lat": -34.612968,
+              "people_newly_served": 862
+            },
+            {
+              "park_id": 1646,
+              "nombre": "Plazoleta Martín Pescador",
+              "barrio": "Villa Del Parque",
+              "lon": -58.491978,
+              "lat": -34.611762,
+              "people_newly_served": 2018
+            },
+            {
+              "park_id": 1647,
+              "nombre": null,
+              "barrio": "Villa Del Parque",
+              "lon": -58.495534,
+              "lat": -34.601648,
+              "people_newly_served": 942
+            },
+            {
+              "park_id": 2150,
+              "nombre": "Plazoleta María Josefa Ramos de Garmendia",
+              "barrio": "Villa Santa Rita",
+              "lon": -58.480941,
+              "lat": -34.608311,
+              "people_newly_served": 1264
+            }
+          ],
+          "achieved_share": 0.8024
+        },
+        "0.85": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 39298,
+            "required": 33404,
+            "served_now": 23422,
+            "served_after": 33675
+          },
+          "sites": [
+            {
+              "park_id": 341,
+              "nombre": null,
+              "barrio": "Villa Devoto",
+              "lon": -58.51501,
+              "lat": -34.589611,
+              "people_newly_served": 1081
+            },
+            {
+              "park_id": 388,
+              "nombre": null,
+              "barrio": "Villa Del Parque",
+              "lon": -58.501045,
+              "lat": -34.602078,
+              "people_newly_served": 1013
+            },
+            {
+              "park_id": 519,
+              "nombre": "Villa Santa Rita",
+              "barrio": "Villa Santa Rita",
+              "lon": -58.479283,
+              "lat": -34.620335,
+              "people_newly_served": 844
+            },
+            {
+              "park_id": 779,
+              "nombre": "Dante A. Linyera",
+              "barrio": "Villa Del Parque",
+              "lon": -58.489138,
+              "lat": -34.597558,
+              "people_newly_served": 876
+            },
+            {
+              "park_id": 1433,
+              "nombre": "13 de Abril de 1889 - Paseo de los Vecinos Destacados de Villa Devoto Comuna 11",
+              "barrio": "Villa Devoto",
+              "lon": -58.50629,
+              "lat": -34.605992,
+              "people_newly_served": 1140
+            },
+            {
+              "park_id": 1572,
+              "nombre": "Plaza El Maestro - Ravignani",
+              "barrio": "Villa Devoto",
+              "lon": -58.522875,
+              "lat": -34.612968,
+              "people_newly_served": 862
+            },
+            {
+              "park_id": 1646,
+              "nombre": "Plazoleta Martín Pescador",
+              "barrio": "Villa Del Parque",
+              "lon": -58.491978,
+              "lat": -34.611762,
+              "people_newly_served": 2018
+            },
+            {
+              "park_id": 2150,
+              "nombre": "Plazoleta María Josefa Ramos de Garmendia",
+              "barrio": "Villa Santa Rita",
+              "lon": -58.480941,
+              "lat": -34.608311,
+              "people_newly_served": 1264
+            },
+            {
+              "park_id": 2370,
+              "nombre": null,
+              "barrio": "Villa Gral. Mitre",
+              "lon": -58.472751,
+              "lat": -34.614513,
+              "people_newly_served": 1155
+            }
+          ],
+          "achieved_share": 0.8569
+        },
+        "0.90": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 39298,
+            "required": 35369,
+            "served_now": 23422,
+            "served_after": 35557
+          },
+          "sites": [
+            {
+              "park_id": 341,
+              "nombre": null,
+              "barrio": "Villa Devoto",
+              "lon": -58.51501,
+              "lat": -34.589611,
+              "people_newly_served": 1081
+            },
+            {
+              "park_id": 388,
+              "nombre": null,
+              "barrio": "Villa Del Parque",
+              "lon": -58.501045,
+              "lat": -34.602078,
+              "people_newly_served": 1013
+            },
+            {
+              "park_id": 519,
+              "nombre": "Villa Santa Rita",
+              "barrio": "Villa Santa Rita",
+              "lon": -58.479283,
+              "lat": -34.620335,
+              "people_newly_served": 844
+            },
+            {
+              "park_id": 552,
+              "nombre": null,
+              "barrio": "Villa Devoto",
+              "lon": -58.520837,
+              "lat": -34.597585,
+              "people_newly_served": 334
+            },
+            {
+              "park_id": 779,
+              "nombre": "Dante A. Linyera",
+              "barrio": "Villa Del Parque",
+              "lon": -58.489138,
+              "lat": -34.597558,
+              "people_newly_served": 876
+            },
+            {
+              "park_id": 965,
+              "nombre": "Alejo Carpentier - Paseo de las Artes Latinoamericanas",
+              "barrio": "Villa Devoto",
+              "lon": -58.506811,
+              "lat": -34.596017,
+              "people_newly_served": 595
+            },
+            {
+              "park_id": 1200,
+              "nombre": "M. San Martín de Balcarce",
+              "barrio": "Villa Gral. Mitre",
+              "lon": -58.466807,
+              "lat": -34.609616,
+              "people_newly_served": 432
+            },
+            {
+              "park_id": 1433,
+              "nombre": "13 de Abril de 1889 - Paseo de los Vecinos Destacados de Villa Devoto Comuna 11",
+              "barrio": "Villa Devoto",
+              "lon": -58.50629,
+              "lat": -34.605992,
+              "people_newly_served": 1140
+            },
+            {
+              "park_id": 1572,
+              "nombre": "Plaza El Maestro - Ravignani",
+              "barrio": "Villa Devoto",
+              "lon": -58.522875,
+              "lat": -34.612968,
+              "people_newly_served": 862
+            },
+            {
+              "park_id": 1645,
+              "nombre": null,
+              "barrio": "Villa Del Parque",
+              "lon": -58.493208,
+              "lat": -34.613399,
+              "people_newly_served": 1751
+            },
+            {
+              "park_id": 2150,
+              "nombre": "Plazoleta María Josefa Ramos de Garmendia",
+              "barrio": "Villa Santa Rita",
+              "lon": -58.480941,
+              "lat": -34.608311,
+              "people_newly_served": 1264
+            },
+            {
+              "park_id": 2370,
+              "nombre": null,
+              "barrio": "Villa Gral. Mitre",
+              "lon": -58.472751,
+              "lat": -34.614513,
+              "people_newly_served": 1106
+            },
+            {
+              "park_id": 2386,
+              "nombre": "Plaza Villa Santa Rita",
+              "barrio": "Villa Santa Rita",
+              "lon": -58.48833,
+              "lat": -34.610469,
+              "people_newly_served": 837
+            }
+          ],
+          "achieved_share": 0.9048
+        },
+        "0.95": {
+          "status": "unreachable",
+          "people": {
+            "aged_65_plus": 39298,
+            "required": 37334,
+            "served_now": 23422,
+            "served_after": 23422
+          },
+          "sites": [],
+          "achieved_share": null
+        }
+      }
+    },
+    "12": {
+      "elderly": 42372,
+      "baseline_share": 0.6371,
+      "max_share": 0.9599,
+      "candidate_points": 196,
+      "targets": {
+        "0.50": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 42372,
+            "required": 21186,
+            "served_now": 26995,
+            "served_after": 26995
+          },
+          "sites": [],
+          "achieved_share": 0.6371
+        },
+        "0.55": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 42372,
+            "required": 23305,
+            "served_now": 26995,
+            "served_after": 26995
+          },
+          "sites": [],
+          "achieved_share": 0.6371
+        },
+        "0.60": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 42372,
+            "required": 25424,
+            "served_now": 26995,
+            "served_after": 26995
+          },
+          "sites": [],
+          "achieved_share": 0.6371
+        },
+        "0.65": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 42372,
+            "required": 27542,
+            "served_now": 26995,
+            "served_after": 29169
+          },
+          "sites": [
+            {
+              "park_id": 1087,
+              "nombre": "Villa de las Catalinas",
+              "barrio": "Villa Urquiza",
+              "lon": -58.49089,
+              "lat": -34.570915,
+              "people_newly_served": 2174
+            }
+          ],
+          "achieved_share": 0.6884
+        },
+        "0.70": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 42372,
+            "required": 29661,
+            "served_now": 26995,
+            "served_after": 30917
+          },
+          "sites": [
+            {
+              "park_id": 1087,
+              "nombre": "Villa de las Catalinas",
+              "barrio": "Villa Urquiza",
+              "lon": -58.49089,
+              "lat": -34.570915,
+              "people_newly_served": 2174
+            },
+            {
+              "park_id": 1114,
+              "nombre": "Plaza B. Vicuña Mackenna",
+              "barrio": "Saavedra",
+              "lon": -58.477254,
+              "lat": -34.544254,
+              "people_newly_served": 1748
+            }
+          ],
+          "achieved_share": 0.7296
+        },
+        "0.75": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 42372,
+            "required": 31779,
+            "served_now": 26995,
+            "served_after": 32538
+          },
+          "sites": [
+            {
+              "park_id": 1087,
+              "nombre": "Villa de las Catalinas",
+              "barrio": "Villa Urquiza",
+              "lon": -58.49089,
+              "lat": -34.570915,
+              "people_newly_served": 2174
+            },
+            {
+              "park_id": 1114,
+              "nombre": "Plaza B. Vicuña Mackenna",
+              "barrio": "Saavedra",
+              "lon": -58.477254,
+              "lat": -34.544254,
+              "people_newly_served": 1748
+            },
+            {
+              "park_id": 2298,
+              "nombre": null,
+              "barrio": "Coghlan",
+              "lon": -58.478355,
+              "lat": -34.55719,
+              "people_newly_served": 1622
+            }
+          ],
+          "achieved_share": 0.7679
+        },
+        "0.80": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 42372,
+            "required": 33898,
+            "served_now": 26995,
+            "served_after": 34840
+          },
+          "sites": [
+            {
+              "park_id": 827,
+              "nombre": null,
+              "barrio": "Villa Pueyrredon",
+              "lon": -58.499325,
+              "lat": -34.580243,
+              "people_newly_served": 1040
+            },
+            {
+              "park_id": 1012,
+              "nombre": "Plaza Alberdi",
+              "barrio": "Saavedra",
+              "lon": -58.487179,
+              "lat": -34.55996,
+              "people_newly_served": 1341
+            },
+            {
+              "park_id": 1087,
+              "nombre": "Villa de las Catalinas",
+              "barrio": "Villa Urquiza",
+              "lon": -58.49089,
+              "lat": -34.570915,
+              "people_newly_served": 2174
+            },
+            {
+              "park_id": 1114,
+              "nombre": "Plaza B. Vicuña Mackenna",
+              "barrio": "Saavedra",
+              "lon": -58.477254,
+              "lat": -34.544254,
+              "people_newly_served": 1748
+            },
+            {
+              "park_id": 2296,
+              "nombre": null,
+              "barrio": "Coghlan",
+              "lon": -58.476535,
+              "lat": -34.557954,
+              "people_newly_served": 1542
+            }
+          ],
+          "achieved_share": 0.8222
+        },
+        "0.85": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 42372,
+            "required": 36017,
+            "served_now": 26995,
+            "served_after": 36598
+          },
+          "sites": [
+            {
+              "park_id": 662,
+              "nombre": "Parque Presidente Sarmiento",
+              "barrio": "Saavedra",
+              "lon": -58.49699,
+              "lat": -34.563396,
+              "people_newly_served": 710
+            },
+            {
+              "park_id": 1012,
+              "nombre": "Plaza Alberdi",
+              "barrio": "Saavedra",
+              "lon": -58.487179,
+              "lat": -34.55996,
+              "people_newly_served": 1341
+            },
+            {
+              "park_id": 1087,
+              "nombre": "Villa de las Catalinas",
+              "barrio": "Villa Urquiza",
+              "lon": -58.49089,
+              "lat": -34.570915,
+              "people_newly_served": 2174
+            },
+            {
+              "park_id": 1113,
+              "nombre": "Plaza Martín Rodríguez",
+              "barrio": "Villa Pueyrredon",
+              "lon": -58.501138,
+              "lat": -34.590808,
+              "people_newly_served": 924
+            },
+            {
+              "park_id": 1114,
+              "nombre": "Plaza B. Vicuña Mackenna",
+              "barrio": "Saavedra",
+              "lon": -58.477254,
+              "lat": -34.544254,
+              "people_newly_served": 1748
+            },
+            {
+              "park_id": 1664,
+              "nombre": null,
+              "barrio": "Villa Urquiza",
+              "lon": -58.495282,
+              "lat": -34.579559,
+              "people_newly_served": 1165
+            },
+            {
+              "park_id": 2296,
+              "nombre": null,
+              "barrio": "Coghlan",
+              "lon": -58.476535,
+              "lat": -34.557954,
+              "people_newly_served": 1542
+            }
+          ],
+          "achieved_share": 0.8637
+        },
+        "0.90": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 42372,
+            "required": 38135,
+            "served_now": 26995,
+            "served_after": 38394
+          },
+          "sites": [
+            {
+              "park_id": 662,
+              "nombre": "Parque Presidente Sarmiento",
+              "barrio": "Saavedra",
+              "lon": -58.49699,
+              "lat": -34.563396,
+              "people_newly_served": 710
+            },
+            {
+              "park_id": 1012,
+              "nombre": "Plaza Alberdi",
+              "barrio": "Saavedra",
+              "lon": -58.487179,
+              "lat": -34.55996,
+              "people_newly_served": 1341
+            },
+            {
+              "park_id": 1087,
+              "nombre": "Villa de las Catalinas",
+              "barrio": "Villa Urquiza",
+              "lon": -58.49089,
+              "lat": -34.570915,
+              "people_newly_served": 2174
+            },
+            {
+              "park_id": 1113,
+              "nombre": "Plaza Martín Rodríguez",
+              "barrio": "Villa Pueyrredon",
+              "lon": -58.501138,
+              "lat": -34.590808,
+              "people_newly_served": 924
+            },
+            {
+              "park_id": 1114,
+              "nombre": "Plaza B. Vicuña Mackenna",
+              "barrio": "Saavedra",
+              "lon": -58.477254,
+              "lat": -34.544254,
+              "people_newly_served": 1748
+            },
+            {
+              "park_id": 1471,
+              "nombre": "Carlos Carboni",
+              "barrio": "Villa Urquiza",
+              "lon": -58.486504,
+              "lat": -34.578739,
+              "people_newly_served": 544
+            },
+            {
+              "park_id": 1656,
+              "nombre": null,
+              "barrio": "Villa Pueyrredon",
+              "lon": -58.51184,
+              "lat": -34.581252,
+              "people_newly_served": 628
+            },
+            {
+              "park_id": 1664,
+              "nombre": null,
+              "barrio": "Villa Urquiza",
+              "lon": -58.495282,
+              "lat": -34.579559,
+              "people_newly_served": 1165
+            },
+            {
+              "park_id": 2217,
+              "nombre": "Plaza Educativa",
+              "barrio": "Villa Urquiza",
+              "lon": -58.496302,
+              "lat": -34.57108,
+              "people_newly_served": 623
+            },
+            {
+              "park_id": 2296,
+              "nombre": null,
+              "barrio": "Coghlan",
+              "lon": -58.476535,
+              "lat": -34.557954,
+              "people_newly_served": 1542
+            }
+          ],
+          "achieved_share": 0.9061
+        },
+        "0.95": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 42372,
+            "required": 40254,
+            "served_now": 26995,
+            "served_after": 40256
+          },
+          "sites": [
+            {
+              "park_id": 533,
+              "nombre": "Cantero Central Hungría",
+              "barrio": "Saavedra",
+              "lon": -58.491522,
+              "lat": -34.550799,
+              "people_newly_served": 502
+            },
+            {
+              "park_id": 662,
+              "nombre": "Parque Presidente Sarmiento",
+              "barrio": "Saavedra",
+              "lon": -58.49699,
+              "lat": -34.563396,
+              "people_newly_served": 710
+            },
+            {
+              "park_id": 827,
+              "nombre": null,
+              "barrio": "Villa Pueyrredon",
+              "lon": -58.499325,
+              "lat": -34.580243,
+              "people_newly_served": 1040
+            },
+            {
+              "park_id": 927,
+              "nombre": "Plaza Leandro N. Alem",
+              "barrio": "Villa Pueyrredon",
+              "lon": -58.503353,
+              "lat": -34.57642,
+              "people_newly_served": 497
+            },
+            {
+              "park_id": 937,
+              "nombre": "Parque Gral. Paz",
+              "barrio": "Saavedra",
+              "lon": -58.506992,
+              "lat": -34.56798,
+              "people_newly_served": 384
+            },
+            {
+              "park_id": 1012,
+              "nombre": "Plaza Alberdi",
+              "barrio": "Saavedra",
+              "lon": -58.487179,
+              "lat": -34.55996,
+              "people_newly_served": 1341
+            },
+            {
+              "park_id": 1087,
+              "nombre": "Villa de las Catalinas",
+              "barrio": "Villa Urquiza",
+              "lon": -58.49089,
+              "lat": -34.570915,
+              "people_newly_served": 2174
+            },
+            {
+              "park_id": 1113,
+              "nombre": "Plaza Martín Rodríguez",
+              "barrio": "Villa Pueyrredon",
+              "lon": -58.501138,
+              "lat": -34.590808,
+              "people_newly_served": 924
+            },
+            {
+              "park_id": 1114,
+              "nombre": "Plaza B. Vicuña Mackenna",
+              "barrio": "Saavedra",
+              "lon": -58.477254,
+              "lat": -34.544254,
+              "people_newly_served": 1748
+            },
+            {
+              "park_id": 1189,
+              "nombre": "Pque. Av. García del Río",
+              "barrio": "Saavedra",
+              "lon": -58.475778,
+              "lat": -34.54984,
+              "people_newly_served": 426
+            },
+            {
+              "park_id": 1471,
+              "nombre": "Carlos Carboni",
+              "barrio": "Villa Urquiza",
+              "lon": -58.486504,
+              "lat": -34.578739,
+              "people_newly_served": 544
+            },
+            {
+              "park_id": 1656,
+              "nombre": null,
+              "barrio": "Villa Pueyrredon",
+              "lon": -58.51184,
+              "lat": -34.581252,
+              "people_newly_served": 628
+            },
+            {
+              "park_id": 1664,
+              "nombre": null,
+              "barrio": "Villa Urquiza",
+              "lon": -58.495282,
+              "lat": -34.579559,
+              "people_newly_served": 354
+            },
+            {
+              "park_id": 2217,
+              "nombre": "Plaza Educativa",
+              "barrio": "Villa Urquiza",
+              "lon": -58.496302,
+              "lat": -34.57108,
+              "people_newly_served": 513
+            },
+            {
+              "park_id": 2296,
+              "nombre": null,
+              "barrio": "Coghlan",
+              "lon": -58.476535,
+              "lat": -34.557954,
+              "people_newly_served": 1476
+            }
+          ],
+          "achieved_share": 0.9501
+        }
+      }
+    },
+    "13": {
+      "elderly": 53085,
+      "baseline_share": 0.8139,
+      "max_share": 0.9995,
+      "candidate_points": 117,
+      "targets": {
+        "0.50": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 53085,
+            "required": 26543,
+            "served_now": 43206,
+            "served_after": 43206
+          },
+          "sites": [],
+          "achieved_share": 0.8139
+        },
+        "0.55": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 53085,
+            "required": 29197,
+            "served_now": 43206,
+            "served_after": 43206
+          },
+          "sites": [],
+          "achieved_share": 0.8139
+        },
+        "0.60": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 53085,
+            "required": 31851,
+            "served_now": 43206,
+            "served_after": 43206
+          },
+          "sites": [],
+          "achieved_share": 0.8139
+        },
+        "0.65": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 53085,
+            "required": 34506,
+            "served_now": 43206,
+            "served_after": 43206
+          },
+          "sites": [],
+          "achieved_share": 0.8139
+        },
+        "0.70": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 53085,
+            "required": 37160,
+            "served_now": 43206,
+            "served_after": 43206
+          },
+          "sites": [],
+          "achieved_share": 0.8139
+        },
+        "0.75": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 53085,
+            "required": 39814,
+            "served_now": 43206,
+            "served_after": 43206
+          },
+          "sites": [],
+          "achieved_share": 0.8139
+        },
+        "0.80": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 53085,
+            "required": 42468,
+            "served_now": 43206,
+            "served_after": 43206
+          },
+          "sites": [],
+          "achieved_share": 0.8139
+        },
+        "0.85": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 53085,
+            "required": 45123,
+            "served_now": 43206,
+            "served_after": 45761
+          },
+          "sites": [
+            {
+              "park_id": 1238,
+              "nombre": "César Tiempo",
+              "barrio": "Belgrano",
+              "lon": -58.444422,
+              "lat": -34.561547,
+              "people_newly_served": 2554
+            }
+          ],
+          "achieved_share": 0.862
+        },
+        "0.90": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 53085,
+            "required": 47777,
+            "served_now": 43206,
+            "served_after": 48050
+          },
+          "sites": [
+            {
+              "park_id": 1135,
+              "nombre": "Plaza Félix Lima",
+              "barrio": "Nuñez",
+              "lon": -58.47041,
+              "lat": -34.541096,
+              "people_newly_served": 2289
+            },
+            {
+              "park_id": 1238,
+              "nombre": "César Tiempo",
+              "barrio": "Belgrano",
+              "lon": -58.444422,
+              "lat": -34.561547,
+              "people_newly_served": 2554
+            }
+          ],
+          "achieved_share": 0.9051
+        },
+        "0.95": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 53085,
+            "required": 50431,
+            "served_now": 43206,
+            "served_after": 50440
+          },
+          "sites": [
+            {
+              "park_id": 1135,
+              "nombre": "Plaza Félix Lima",
+              "barrio": "Nuñez",
+              "lon": -58.47041,
+              "lat": -34.541096,
+              "people_newly_served": 2289
+            },
+            {
+              "park_id": 1238,
+              "nombre": "César Tiempo",
+              "barrio": "Belgrano",
+              "lon": -58.444422,
+              "lat": -34.561547,
+              "people_newly_served": 2554
+            },
+            {
+              "park_id": 1282,
+              "nombre": "Adán Quiroga",
+              "barrio": "Nuñez",
+              "lon": -58.454339,
+              "lat": -34.548894,
+              "people_newly_served": 1317
+            },
+            {
+              "park_id": 2230,
+              "nombre": null,
+              "barrio": "Colegiales",
+              "lon": -58.447139,
+              "lat": -34.573718,
+              "people_newly_served": 1074
+            }
+          ],
+          "achieved_share": 0.9502
+        }
+      }
+    },
+    "14": {
+      "elderly": 47219,
+      "baseline_share": 0.8783,
+      "max_share": 0.9944,
+      "candidate_points": 183,
+      "targets": {
+        "0.50": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 47219,
+            "required": 23610,
+            "served_now": 41474,
+            "served_after": 41474
+          },
+          "sites": [],
+          "achieved_share": 0.8783
+        },
+        "0.55": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 47219,
+            "required": 25971,
+            "served_now": 41474,
+            "served_after": 41474
+          },
+          "sites": [],
+          "achieved_share": 0.8783
+        },
+        "0.60": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 47219,
+            "required": 28332,
+            "served_now": 41474,
+            "served_after": 41474
+          },
+          "sites": [],
+          "achieved_share": 0.8783
+        },
+        "0.65": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 47219,
+            "required": 30693,
+            "served_now": 41474,
+            "served_after": 41474
+          },
+          "sites": [],
+          "achieved_share": 0.8783
+        },
+        "0.70": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 47219,
+            "required": 33054,
+            "served_now": 41474,
+            "served_after": 41474
+          },
+          "sites": [],
+          "achieved_share": 0.8783
+        },
+        "0.75": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 47219,
+            "required": 35415,
+            "served_now": 41474,
+            "served_after": 41474
+          },
+          "sites": [],
+          "achieved_share": 0.8783
+        },
+        "0.80": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 47219,
+            "required": 37776,
+            "served_now": 41474,
+            "served_after": 41474
+          },
+          "sites": [],
+          "achieved_share": 0.8783
+        },
+        "0.85": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 47219,
+            "required": 40137,
+            "served_now": 41474,
+            "served_after": 41474
+          },
+          "sites": [],
+          "achieved_share": 0.8783
+        },
+        "0.90": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 47219,
+            "required": 42498,
+            "served_now": 41474,
+            "served_after": 44939
+          },
+          "sites": [
+            {
+              "park_id": 1201,
+              "nombre": "Ciudad de Pigüé",
+              "barrio": "Palermo",
+              "lon": -58.439217,
+              "lat": -34.565983,
+              "people_newly_served": 3464
+            }
+          ],
+          "achieved_share": 0.9517
+        },
+        "0.95": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 47219,
+            "required": 44859,
+            "served_now": 41474,
+            "served_after": 44939
+          },
+          "sites": [
+            {
+              "park_id": 1201,
+              "nombre": "Ciudad de Pigüé",
+              "barrio": "Palermo",
+              "lon": -58.439217,
+              "lat": -34.565983,
+              "people_newly_served": 3464
+            }
+          ],
+          "achieved_share": 0.9517
+        }
+      }
+    },
+    "15": {
+      "elderly": 32376,
+      "baseline_share": 0.8106,
+      "max_share": 0.9886,
+      "candidate_points": 95,
+      "targets": {
+        "0.50": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 32376,
+            "required": 16188,
+            "served_now": 26243,
+            "served_after": 26243
+          },
+          "sites": [],
+          "achieved_share": 0.8106
+        },
+        "0.55": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 32376,
+            "required": 17807,
+            "served_now": 26243,
+            "served_after": 26243
+          },
+          "sites": [],
+          "achieved_share": 0.8106
+        },
+        "0.60": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 32376,
+            "required": 19426,
+            "served_now": 26243,
+            "served_after": 26243
+          },
+          "sites": [],
+          "achieved_share": 0.8106
+        },
+        "0.65": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 32376,
+            "required": 21045,
+            "served_now": 26243,
+            "served_after": 26243
+          },
+          "sites": [],
+          "achieved_share": 0.8106
+        },
+        "0.70": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 32376,
+            "required": 22664,
+            "served_now": 26243,
+            "served_after": 26243
+          },
+          "sites": [],
+          "achieved_share": 0.8106
+        },
+        "0.75": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 32376,
+            "required": 24282,
+            "served_now": 26243,
+            "served_after": 26243
+          },
+          "sites": [],
+          "achieved_share": 0.8106
+        },
+        "0.80": {
+          "status": "already_met",
+          "people": {
+            "aged_65_plus": 32376,
+            "required": 25901,
+            "served_now": 26243,
+            "served_after": 26243
+          },
+          "sites": [],
+          "achieved_share": 0.8106
+        },
+        "0.85": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 32376,
+            "required": 27520,
+            "served_now": 26243,
+            "served_after": 27571
+          },
+          "sites": [
+            {
+              "park_id": 1132,
+              "nombre": "Plaza Dr. Alfredo Nobel",
+              "barrio": "Parque Chas",
+              "lon": -58.484556,
+              "lat": -34.587915,
+              "people_newly_served": 1328
+            }
+          ],
+          "achieved_share": 0.8516
+        },
+        "0.90": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 32376,
+            "required": 29139,
+            "served_now": 26243,
+            "served_after": 29407
+          },
+          "sites": [
+            {
+              "park_id": 904,
+              "nombre": "Plaza 24 de Septiembre, Batalla de Tucumán",
+              "barrio": "Villa Crespo",
+              "lon": -58.448457,
+              "lat": -34.6065,
+              "people_newly_served": 595
+            },
+            {
+              "park_id": 1291,
+              "nombre": "Andrés Chazarreta",
+              "barrio": "Parque Chas",
+              "lon": -58.480889,
+              "lat": -34.587232,
+              "people_newly_served": 1075
+            },
+            {
+              "park_id": 1728,
+              "nombre": "Plaza Paso Bajo Nivel Beiró",
+              "barrio": "Agronomia",
+              "lon": -58.490102,
+              "lat": -34.592534,
+              "people_newly_served": 665
+            },
+            {
+              "park_id": 2364,
+              "nombre": null,
+              "barrio": "Villa Crespo",
+              "lon": -58.448166,
+              "lat": -34.59748,
+              "people_newly_served": 829
+            }
+          ],
+          "achieved_share": 0.9083
+        },
+        "0.95": {
+          "status": "optimal",
+          "people": {
+            "aged_65_plus": 32376,
+            "required": 30758,
+            "served_now": 26243,
+            "served_after": 31027
+          },
+          "sites": [
+            {
+              "park_id": 161,
+              "nombre": null,
+              "barrio": "Paternal",
+              "lon": -58.465176,
+              "lat": -34.59504,
+              "people_newly_served": 446
+            },
+            {
+              "park_id": 862,
+              "nombre": "Vicente Chas",
+              "barrio": "Parque Chas",
+              "lon": -58.479244,
+              "lat": -34.582508,
+              "people_newly_served": 721
+            },
+            {
+              "park_id": 904,
+              "nombre": "Plaza 24 de Septiembre, Batalla de Tucumán",
+              "barrio": "Villa Crespo",
+              "lon": -58.448457,
+              "lat": -34.6065,
+              "people_newly_served": 595
+            },
+            {
+              "park_id": 1132,
+              "nombre": "Plaza Dr. Alfredo Nobel",
+              "barrio": "Parque Chas",
+              "lon": -58.484556,
+              "lat": -34.587915,
+              "people_newly_served": 1002
+            },
+            {
+              "park_id": 1192,
+              "nombre": "Plazoleta Colonia Esperanza",
+              "barrio": "Chacarita",
+              "lon": -58.451606,
+              "lat": -34.581885,
+              "people_newly_served": 328
+            },
+            {
+              "park_id": 1728,
+              "nombre": "Plaza Paso Bajo Nivel Beiró",
+              "barrio": "Agronomia",
+              "lon": -58.490102,
+              "lat": -34.592534,
+              "people_newly_served": 527
+            },
+            {
+              "park_id": 2353,
+              "nombre": null,
+              "barrio": "Paternal",
+              "lon": -58.500329,
+              "lat": -34.59567,
+              "people_newly_served": 335
+            },
+            {
+              "park_id": 2364,
+              "nombre": null,
+              "barrio": "Villa Crespo",
+              "lon": -58.448166,
+              "lat": -34.59748,
+              "people_newly_served": 829
+            }
+          ],
+          "achieved_share": 0.9583
+        }
+      }
+    }
+  }
+}

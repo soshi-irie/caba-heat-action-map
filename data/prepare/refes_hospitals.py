@@ -6,7 +6,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-DATA_DIR = Path(__file__).resolve().parent
+DATA_DIR = Path(__file__).resolve().parents[1]
 SOURCE = DATA_DIR / "static" / "refes-2019-08.csv"
 OUTPUT = DATA_DIR.parent / "frontend" / "public" / "refes-hospitals.geojson"
 COMUNAS_SOURCE = DATA_DIR.parent / "frontend" / "public" / "comunas.json"

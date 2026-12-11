@@ -1,178 +1,250 @@
+"""Runs the whole data pipeline and publishes the files the backend serves.
+
+Steps run in dependency order. The inputs are the files in data/static/, plus the
+census files in local/data-to-be-verified/ (not yet in static/). Every input of the
+selected steps is checked before anything runs, so a missing file stops the run
+before any output is overwritten.
+
+Network steps (address geocoding and Landsat imagery) are slow and rely on outside
+services, so they run only when asked for with --network. Without it, their existing
+outputs are used.
+
+Run from data/:
+    uv run python -m main                      # everything except network steps
+    uv run python -m main --network            # also geocoding and Landsat
+    uv run python -m main --only access        # one step and what it needs
+    uv run python -m main --list               # show steps and their order
+"""
+
 import argparse
-import csv
-import json
-import math
-from collections import Counter
+import os
+import shutil
+import subprocess
+import sys
+from dataclasses import dataclass
 from pathlib import Path
 
-from pyproj import Transformer
-
 DATA_DIR = Path(__file__).resolve().parent
-SOURCE = DATA_DIR / "static" / "arbolado-publico-lineal-2017-2018.csv"
-OUTPUT = DATA_DIR.parent / "frontend" / "public" / "street-trees-grid.geojson"
-GREEN_SPACE_SOURCE = DATA_DIR / "static" / "espacios-verdes-por-comuna.csv"
-GREEN_SPACE_OUTPUT = DATA_DIR.parent / "frontend" / "public" / "green-spaces.json"
-GRID_SIZE_METERS = 1000
-VALID_COMUNAS = {str(n) for n in range(1, 16)}
+REPO_DIR = DATA_DIR.parent
+PUBLIC = REPO_DIR / "frontend" / "public"
+STATIC = DATA_DIR / "static"
+OUTPUT = DATA_DIR / "output"
+LOCAL = REPO_DIR / "local" / "data-to-be-verified"
+DEFAULT_SERVING_DIR = REPO_DIR / "backend" / "data"
+SERVING_ENV = "HEATWAVE_DATA_DIR"
+
+# Files the backend serves. Each is copied into the serving directory by "publish".
+PUBLISHED = (
+    PUBLIC / "access-comunas.json",
+    PUBLIC / "population-2022.json",
+    PUBLIC / "elderly-population-comunas.json",
+    OUTPUT / "planner-comunas.json",
+    OUTPUT / "tree-deficit.json",
+)
 
 
-def create_green_space_data(source: Path) -> list[dict[str, int | float]]:
-    with source.open(encoding="utf-8-sig", newline="") as file:
-        reader = csv.DictReader(file)
-        required = {"comuna", "año", "superficie_por_habitante"}
-        if reader.fieldnames is None or not required.issubset(reader.fieldnames):
-            raise ValueError(f"{source}: missing required CSV columns")
-
-        rows = []
-        for line, row in enumerate(reader, start=2):
-            try:
-                year = int(row["año"])
-            except (TypeError, ValueError) as error:
-                raise ValueError(f"Line {line}: invalid year") from error
-            rows.append((line, year, row))
-
-    if not rows:
-        raise ValueError(f"{source}: no green-space records")
-
-    latest_year = max(year for _, year, _ in rows)
-    records = {}
-    for line, year, row in rows:
-        if year != latest_year or row["comuna"].strip() == "Total":
-            continue
-        comuna = row["comuna"].strip()
-        if comuna not in VALID_COMUNAS or comuna in records:
-            raise ValueError(f"Line {line}: invalid or duplicate comuna {comuna!r}")
-        try:
-            value = float(row["superficie_por_habitante"])
-        except (TypeError, ValueError) as error:
-            raise ValueError(f"Line {line}: invalid green-space value") from error
-        if not math.isfinite(value) or value < 0:
-            raise ValueError(f"Line {line}: invalid green-space value")
-        records[comuna] = {
-            "comuna": int(comuna),
-            "year": year,
-            "green_space_hectares_per_1000_inhabitants": value,
-        }
-
-    if records.keys() != VALID_COMUNAS:
-        raise ValueError(
-            f"Missing comunas for {latest_year}: {sorted(VALID_COMUNAS - records.keys(), key=int)}"
-        )
-    return [records[comuna] for comuna in sorted(records, key=int)]
+@dataclass(frozen=True)
+class Step:
+    name: str
+    module: str | None
+    inputs: tuple = ()
+    outputs: tuple = ()
+    needs: tuple = ()
+    network: bool = False
+    args: tuple = ()
 
 
-def create_tree_grid(source: Path) -> tuple[dict, Counter]:
-    to_meters = Transformer.from_crs("EPSG:4326", "EPSG:32721", always_xy=True)
-    to_wgs84 = Transformer.from_crs("EPSG:32721", "EPSG:4326", always_xy=True)
-    cells = Counter()
-    totals = Counter()
-    seen_ids = set()
+STEPS = [
+    Step(
+        "green-spaces",
+        "prepare.main",
+        inputs=(STATIC / "espacios-verdes-por-comuna.csv",),
+        outputs=(PUBLIC / "green-spaces.json",),
+        args=("--dataset", "green-space"),
+    ),
+    Step(
+        "cool-spaces",
+        "prepare.cool_spaces",
+        inputs=(STATIC / "refugios-climaticos.csv",),
+        outputs=(PUBLIC / "cool-spaces.geojson",),
+    ),
+    Step(
+        "refes",
+        "prepare.refes_hospitals",
+        inputs=(STATIC / "refes-2019-08.csv", PUBLIC / "comunas.json"),
+        outputs=(PUBLIC / "refes-hospitals.geojson",),
+        network=True,
+    ),
+    Step(
+        "radios",
+        "prepare.radios",
+        inputs=(LOCAL / "radios-censales-2022-argentina.zip", PUBLIC / "comunas.json"),
+        outputs=(PUBLIC / "radios.geojson",),
+    ),
+    Step(
+        "elderly",
+        "prepare.elderly_radios",
+        inputs=(
+            LOCAL / "censo-2022-caba.zip",
+            PUBLIC / "radios.geojson",
+            PUBLIC / "elderly-population.json",
+        ),
+        outputs=(
+            PUBLIC / "elderly-population-radios.json",
+            PUBLIC / "elderly-population-comunas.json",
+        ),
+        needs=("radios",),
+    ),
+    Step(
+        "landsat",
+        "prepare.landsat_radios",
+        inputs=(
+            PUBLIC / "radios.geojson",
+            PUBLIC / "comunas.json",
+            PUBLIC / "surface-temperature.json",
+            PUBLIC / "vegetation.json",
+        ),
+        outputs=(
+            PUBLIC / "surface-temperature-radios.json",
+            PUBLIC / "vegetation-radios.json",
+        ),
+        needs=("radios",),
+        network=True,
+    ),
+    Step(
+        "street-trees",
+        "prepare.street_trees_radios",
+        inputs=(STATIC / "arbolado-publico-lineal-2017-2018.csv", PUBLIC / "radios.geojson"),
+        outputs=(
+            PUBLIC / "street-trees-radios.json",
+            PUBLIC / "street-trees-comunas.json",
+        ),
+        needs=("radios",),
+    ),
+    Step(
+        "access",
+        "analysis.access",
+        inputs=(
+            PUBLIC / "radios.geojson",
+            PUBLIC / "cool-spaces.geojson",
+            PUBLIC / "refes-hospitals.geojson",
+            PUBLIC / "elderly-population-radios.json",
+        ),
+        outputs=(
+            PUBLIC / "access-radios.json",
+            PUBLIC / "access-comunas.json",
+        ),
+        needs=("radios", "elderly", "cool-spaces", "refes"),
+    ),
+    Step(
+        "trees",
+        "analysis.trees",
+        inputs=(STATIC / "arbolado-publico-lineal-2017-2018.csv", PUBLIC / "radios.geojson"),
+        outputs=(OUTPUT / "tree-deficit.json",),
+        needs=("radios",),
+    ),
+    Step(
+        "planner",
+        "analysis.planner",
+        inputs=(
+            PUBLIC / "radios.geojson",
+            PUBLIC / "elderly-population-radios.json",
+            PUBLIC / "cool-spaces.geojson",
+            PUBLIC / "refes-hospitals.geojson",
+            PUBLIC / "access-comunas.json",
+            STATIC / "espacio_verde_publico.geojson",
+        ),
+        outputs=(OUTPUT / "planner-comunas.json",),
+        needs=("access", "cool-spaces", "refes"),
+    ),
+    Step(
+        "publish",
+        None,
+        inputs=PUBLISHED,
+        needs=("access", "elderly", "trees", "planner"),
+    ),
+]
+STEP_BY_NAME = {step.name: step for step in STEPS}
 
-    with source.open(encoding="utf-8-sig", newline="") as file:
-        reader = csv.DictReader(file)
-        required = {"long", "lat", "nro_registro", "comuna", "estado_plantera"}
-        if reader.fieldnames is None or not required.issubset(reader.fieldnames):
-            raise ValueError(f"{source}: missing required CSV columns")
 
-        for line, row in enumerate(reader, start=2):
-            totals["records"] += 1
-            record_id = row["nro_registro"].strip()
-            comuna = row["comuna"].strip()
-            if not record_id or record_id in seen_ids:
-                raise ValueError(
-                    f"Line {line}: missing or duplicate record ID {record_id!r}"
-                )
-            seen_ids.add(record_id)
-            if comuna not in VALID_COMUNAS:
-                raise ValueError(f"Line {line}: invalid comuna {comuna!r}")
+def closure(names):
+    """The requested steps plus everything they need, in pipeline order."""
+    selected = set()
 
-            if row["estado_plantera"].strip().casefold() == "vacía":
-                totals["empty_pits"] += 1
-                continue
+    def add(name):
+        if name in selected:
+            return
+        for need in STEP_BY_NAME[name].needs:
+            add(need)
+        selected.add(name)
 
-            longitude = row["long"].strip()
-            latitude = row["lat"].strip()
-            if not longitude and not latitude:
-                totals["missing_coordinates"] += 1
-                continue
-            if not longitude or not latitude:
-                raise ValueError(f"Line {line}: incomplete coordinates")
-            try:
-                longitude = float(longitude)
-                latitude = float(latitude)
-            except ValueError as error:
-                raise ValueError(f"Line {line}: invalid coordinates") from error
-            if not (
-                math.isfinite(longitude)
-                and math.isfinite(latitude)
-                and -60 <= longitude <= -54
-                and -80 <= latitude <= 0
-            ):
-                raise ValueError(f"Line {line}: coordinates outside UTM zone 21S")
+    for name in names:
+        add(name)
+    return [step for step in STEPS if step.name in selected]
 
-            east, north = to_meters.transform(longitude, latitude, errcheck=True)
-            cell = (
-                math.floor(east / GRID_SIZE_METERS),
-                math.floor(north / GRID_SIZE_METERS),
-            )
-            cells[cell] += 1
-            totals["included"] += 1
 
-    features = []
-    for (column, row), count in sorted(cells.items()):
-        east = column * GRID_SIZE_METERS
-        north = row * GRID_SIZE_METERS
-        corners = [
-            (east, north),
-            (east + GRID_SIZE_METERS, north),
-            (east + GRID_SIZE_METERS, north + GRID_SIZE_METERS),
-            (east, north + GRID_SIZE_METERS),
-            (east, north),
-        ]
-        ring = [list(to_wgs84.transform(x, y, errcheck=True)) for x, y in corners]
-        features.append(
-            {
-                "type": "Feature",
-                "properties": {"tree_count": count},
-                "geometry": {"type": "Polygon", "coordinates": [ring]},
-            }
-        )
+def missing_inputs(steps):
+    """Inputs of `steps` that are neither produced by a step in `steps` nor present on disk."""
+    produced = {path for step in steps for path in step.outputs}
+    return [
+        str(path)
+        for step in steps
+        for path in step.inputs
+        if path not in produced and not Path(path).exists()
+    ]
 
-    return {
-        "type": "FeatureCollection",
-        "grid_size_meters": GRID_SIZE_METERS,
-        "grid_crs": "EPSG:32721",
-        "survey_period": "2017-2018",
-        "features": features,
-    }, totals
+
+def run_module(step):
+    command = [sys.executable, "-m", step.module, *step.args]
+    print(f"== {step.name}: {' '.join(command[2:])}", flush=True)
+    subprocess.run(command, cwd=DATA_DIR, check=True)
+
+
+def publish(serving_dir):
+    serving_dir.mkdir(parents=True, exist_ok=True)
+    for source in PUBLISHED:
+        shutil.copy2(source, serving_dir / source.name)
+        print(f"published {source.name} -> {serving_dir}", flush=True)
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Prepare datasets for the map.")
-    parser.add_argument("--dataset", choices=("trees", "green-space"), default="trees")
+    parser = argparse.ArgumentParser(description="Run the data pipeline and publish the backend's files.")
+    parser.add_argument("--only", nargs="+", metavar="STEP", choices=list(STEP_BY_NAME))
+    parser.add_argument("--network", action="store_true", help="also run steps that use the internet")
+    parser.add_argument("--list", action="store_true", help="show the steps and exit")
+    parser.add_argument(
+        "--serving-dir",
+        type=Path,
+        default=Path(os.environ.get(SERVING_ENV, DEFAULT_SERVING_DIR)),
+        help=f"where publish copies the backend's files (default: ${SERVING_ENV} or backend/data)",
+    )
     args = parser.parse_args()
 
-    if args.dataset == "green-space":
-        records = create_green_space_data(GREEN_SPACE_SOURCE)
-        with GREEN_SPACE_OUTPUT.open("w", encoding="utf-8") as file:
-            json.dump(records, file, ensure_ascii=False, indent=2, allow_nan=False)
-            file.write("\n")
-        print(f"Wrote {len(records)} comuna records to {GREEN_SPACE_OUTPUT}")
+    if args.list:
+        for step in STEPS:
+            network = " (network)" if step.network else ""
+            print(f"{step.name}{network}: needs {', '.join(step.needs) or 'nothing'}")
         return
 
-    grid, totals = create_tree_grid(SOURCE)
-    with OUTPUT.open("w", encoding="utf-8") as file:
-        json.dump(
-            grid, file, ensure_ascii=False, separators=(",", ":"), allow_nan=False
-        )
-        file.write("\n")
+    selected = closure(args.only or [step.name for step in STEPS])
+    skipped = [step.name for step in selected if step.network and not args.network]
+    running = [step for step in selected if step.name not in skipped]
 
-    print(
-        f"Processed {totals['records']} records: {totals['included']} included in "
-        f"{len(grid['features'])} cells, {totals['empty_pits']} empty pits excluded, "
-        f"{totals['missing_coordinates']} missing coordinates excluded."
-    )
-    print(f"Wrote {OUTPUT}")
+    missing = missing_inputs(running)
+    if missing:
+        print("Missing inputs, nothing was run:", file=sys.stderr)
+        for path in missing:
+            print(f"  {path}", file=sys.stderr)
+        raise SystemExit(1)
+
+    if skipped:
+        print(f"Skipping network steps (use --network): {', '.join(skipped)}")
+    for step in running:
+        if step.module is None:
+            publish(args.serving_dir)
+        else:
+            run_module(step)
+    print("Done.")
 
 
 if __name__ == "__main__":
