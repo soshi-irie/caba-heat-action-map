@@ -5,10 +5,14 @@ import "leaflet/dist/leaflet.css";
 import "leaflet-defaulticon-compatibility/dist/leaflet-defaulticon-compatibility.css";
 import "leaflet-defaulticon-compatibility";
 import MapComunas from "./MapComunas";
-import MapTrees from "./MapTrees";
+import MapRadios from "./MapRadios";
 import MapHospitals from "./MapHospitals";
+import MapCoolSpaces from "./MapCoolSpaces";
+import MapRegionPopup from "./MapRegionPopup";
 import type { DatasetsResult } from "../hooks/useMapDatasets";
 import type { MapColorLayer, SelectedDatasets } from "../types/map";
+import type { RadioLayer } from "../indicators";
+import { useLanguage } from "../language";
 
 /**
  * Interactive map of Buenos Aires showing comuna boundaries.
@@ -24,45 +28,68 @@ export default function Map({
   selectedDatasets,
   colorLayer,
   datasets,
+  radioLayer,
 }: {
   selectedDatasets: SelectedDatasets;
   colorLayer: MapColorLayer;
   datasets: DatasetsResult;
+  /** Layer shaded per census radio instead of per comuna, if any */
+  radioLayer: RadioLayer | null;
 }) {
+  const { language } = useLanguage();
+  const es = language === "es";
   return (
-    <>
+    <div className="flex h-full flex-col">
       <MapContainer
         center={[-34.6037, -58.3816]}
         zoom={12}
         minZoom={11}
-        // Restrict to CABA
-        maxBounds={[
-          [-34.71, -58.56],
-          [-34.52, -58.33],
-        ]}
         maxBoundsViscosity={1}
         scrollWheelZoom={false}
         zoomControl={false}
-        className="h-[70vh] min-h-125 w-full"
+        className="min-h-0 w-full flex-1"
       >
         <TileLayer
-          attribution='&copy; colaboradores de <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+          attribution={
+            es
+              ? '&copy; colaboradores de <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+              : '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+          }
           url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
         />
-        <ZoomControl zoomInTitle="Acercar" zoomOutTitle="Alejar" />
+        <ZoomControl
+          key={`zoom-${language}`}
+          zoomInTitle={es ? "Acercar" : "Zoom in"}
+          zoomOutTitle={es ? "Alejar" : "Zoom out"}
+        />
+        <MapRadios datasets={datasets} layer={radioLayer} />
         <MapComunas
           datasets={datasets}
           selectedDatasets={selectedDatasets}
           colorLayer={colorLayer}
+          outlineOnly={radioLayer !== null}
         />
-        <MapTrees datasets={datasets} selected={selectedDatasets.streetTrees} />
-        <MapHospitals datasets={datasets} selected={selectedDatasets.hospitals} />
+        <MapHospitals
+          datasets={datasets}
+          selected={selectedDatasets.hospitals}
+        />
+        <MapCoolSpaces
+          datasets={datasets}
+          selected={selectedDatasets.coolSpaces}
+        />
+        <MapRegionPopup
+          datasets={datasets}
+          selectedDatasets={selectedDatasets}
+          radioLayer={radioLayer}
+        />
       </MapContainer>
       {datasets.communas.error && (
         <p role="alert">
-          No se pudieron cargar los límites de las comunas. Recargá la página.
+          {es
+            ? "No se pudieron cargar los límites de las comunas. Recargá la página."
+            : "Could not load comuna boundaries. Reload the page."}
         </p>
       )}
-    </>
+    </div>
   );
 }

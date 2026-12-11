@@ -1,0 +1,77 @@
+{
+  "1": {
+    "trees": 11719,
+    "hectares": 1775.56,
+    "per_ha": 6.6
+  },
+  "2": {
+    "trees": 6931,
+    "hectares": 660.03,
+    "per_ha": 10.5
+  },
+  "3": {
+    "trees": 13325,
+    "hectares": 638.33,
+    "per_ha": 20.87
+  },
+  "4": {
+    "trees": 30011,
+    "hectares": 2162.47,
+    "per_ha": 13.88
+  },
+  "5": {
+    "trees": 15044,
+    "hectares": 665.74,
+    "per_ha": 22.6
+  },
+  "6": {
+    "trees": 15213,
+    "hectares": 684.89,
+    "per_ha": 22.21
+  },
+  "7": {
+    "trees": 25333,
+    "hectares": 1242.07,
+    "per_ha": 20.4
+  },
+  "8": {
+    "trees": 19847,
+    "hectares": 2208.47,
+    "per_ha": 8.99
+  },
+  "9": {
+    "trees": 35683,
+    "hectares": 1624.77,
+    "per_ha": 21.96
+  },
+  "10": {
+    "trees": 32660,
+    "hectares": 1252.18,
+    "per_ha": 26.08
+  },
+  "11": {
+    "trees": 35443,
+    "hectares": 1390.97,
+    "per_ha": 25.48
+  },
+  "12": {
+    "trees": 37201,
+    "hectares": 1525.41,
+    "per_ha": 24.39
+  },
+  "13": {
+    "trees": 27287,
+    "hectares": 1475.63,
+    "per_ha": 18.49
+  },
+  "14": {
+    "trees": 20973,
+    "hectares": 1594.08,
+    "per_ha": 13.16
+  },
+  "15": {
+    "trees": 28125,
+    "hectares": 1431.77,
+    "per_ha": 19.64
+  }
+}

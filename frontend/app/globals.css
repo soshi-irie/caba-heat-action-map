@@ -27,3 +27,9 @@ body {
   border-radius: 50%;
   background: #b91c1c;
 }
+
+.cool-space-marker {
+  border: 1px solid white;
+  border-radius: 50%;
+  background: #0369a1;
+}

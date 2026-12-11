@@ -14,7 +14,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Observatorio de Vulnerabilidad al Calor de Buenos Aires",
-  description: "Mapa de datos relacionados con la vulnerabilidad al calor en Buenos Aires.",
+  description:
+    "Mapa de datos relacionados con la vulnerabilidad al calor en Buenos Aires.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -23,11 +24,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="es-AR"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">
-        <div className="mx-auto flex w-full max-w-[1280px] flex-1 flex-col">
-          {children}
-        </div>
-      </body>
+      <body className="flex min-h-screen flex-col">{children}</body>
     </html>
   );
 }

@@ -1,0 +1,4774 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39117,
+          -34.626006
+        ]
+      },
+      "properties": {
+        "id": 1,
+        "nombre": "Sede central",
+        "direccion": "Av. Entre Ríos 1492",
+        "barrio": "Constitución",
+        "comuna": 1,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.377613,
+          -34.628909
+        ]
+      },
+      "properties": {
+        "id": 2,
+        "nombre": "Hospital general de niños Pedro De Elizalde",
+        "direccion": "Manuel A. Montes De Oca 40",
+        "barrio": "Constitución",
+        "comuna": 1,
+        "confianza": "revisar",
+        "nota": "la coordenada cae en la comuna 4, no en la comuna 1 indicada por la fuente"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.388141,
+          -34.614718
+        ]
+      },
+      "properties": {
+        "id": 3,
+        "nombre": "Biblioteca Centenera",
+        "direccion": "Rep. Bolivariana de Venezuela 1538",
+        "barrio": "Monserrat",
+        "comuna": 1,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.372111,
+          -34.610012
+        ]
+      },
+      "properties": {
+        "id": 4,
+        "nombre": "Buenos Aires Museo",
+        "direccion": "Defensa 187",
+        "barrio": "Monserrat",
+        "comuna": 1,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37877,
+          -34.617145
+        ]
+      },
+      "properties": {
+        "id": 5,
+        "nombre": "Comisaría Vecinal 1-B",
+        "direccion": "Tacuarí 770",
+        "barrio": "Monserrat",
+        "comuna": 1,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.507499,
+          -34.62523
+        ]
+      },
+      "properties": {
+        "id": 6,
+        "nombre": "Hospital general de agudos Dalmacio Velez Sarsfield",
+        "direccion": "Pedro Calderon De La Barca 1550",
+        "barrio": "Monte Castro",
+        "comuna": 1,
+        "confianza": "revisar",
+        "nota": "la coordenada cae en la comuna 10, no en la comuna 1 indicada por la fuente"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.389138,
+          -34.599491
+        ]
+      },
+      "properties": {
+        "id": 7,
+        "nombre": "Biblioteca Gálvez",
+        "direccion": "Avenida Córdoba 1556/58",
+        "barrio": "San Nicolás",
+        "comuna": 1,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.377168,
+          -34.623178
+        ]
+      },
+      "properties": {
+        "id": 8,
+        "nombre": "Sede 1",
+        "direccion": "Piedras 1277",
+        "barrio": "San Nicolás",
+        "comuna": 1,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.373277,
+          -34.60206
+        ]
+      },
+      "properties": {
+        "id": 9,
+        "nombre": "Comisaría Vecinal 1-D",
+        "direccion": "Lavalle 451",
+        "barrio": "San Nicolás",
+        "comuna": 1,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.385951,
+          -34.593642
+        ]
+      },
+      "properties": {
+        "id": 10,
+        "nombre": "Biblioteca R. Güiraldes",
+        "direccion": "Talcahuano 1261",
+        "barrio": "Retiro",
+        "comuna": 1,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.379932,
+          -34.590901
+        ]
+      },
+      "properties": {
+        "id": 11,
+        "nombre": "Museo Fernández Blanco - sede Palacio Noel",
+        "direccion": "Suipacha 1422",
+        "barrio": "Retiro",
+        "comuna": 1,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.378699,
+          -34.592283
+        ]
+      },
+      "properties": {
+        "id": 12,
+        "nombre": "Espacio de Arte-Fundación OSDE",
+        "direccion": "Arroyo 807",
+        "barrio": "Retiro",
+        "comuna": 1,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37831,
+          -34.58434
+        ]
+      },
+      "properties": {
+        "id": 13,
+        "nombre": "Centro Comunitario Barrio 31",
+        "direccion": "Vicuña 885",
+        "barrio": "Retiro",
+        "comuna": 1,
+        "confianza": "estimado",
+        "nota": "Vicuña es una calle informal dentro del Barrio Padre Carlos Mugica (Villa 31); no está en el callejero oficial. Estimación: punto de referencia aproximado del barrio, no la dirección puntual."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37831,
+          -34.58434
+        ]
+      },
+      "properties": {
+        "id": 14,
+        "nombre": "CeSAC Nº 21",
+        "direccion": "Prefectura Naval 80",
+        "barrio": "Retiro",
+        "comuna": 1,
+        "confianza": "estimado",
+        "nota": "'Prefectura Naval' no está en el callejero oficial dentro del Barrio Padre Carlos Mugica (Villa 31). Estimación: punto de referencia aproximado del barrio, no la dirección puntual."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37831,
+          -34.58434
+        ]
+      },
+      "properties": {
+        "id": 15,
+        "nombre": "CeSAC Nº 25",
+        "direccion": "Manzana 33",
+        "barrio": "Retiro",
+        "comuna": 1,
+        "confianza": "estimado",
+        "nota": "'Manzana 33' es una referencia de manzana informal dentro del Barrio Padre Carlos Mugica (Villa 31), no una calle catastrada. Estimación: punto de referencia aproximado del barrio."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37831,
+          -34.58434
+        ]
+      },
+      "properties": {
+        "id": 16,
+        "nombre": "CeSAC Nº 47",
+        "direccion": "Alpaca 620",
+        "barrio": "Retiro",
+        "comuna": 1,
+        "confianza": "estimado",
+        "nota": "Alpaca es una calle informal dentro del Barrio Padre Carlos Mugica (Villa 31); no está en el callejero oficial. Estimación: punto de referencia aproximado del barrio, no la dirección puntual."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.380012,
+          -34.594619
+        ]
+      },
+      "properties": {
+        "id": 17,
+        "nombre": "Comisaría Comunal 1-A",
+        "direccion": "Suipacha 1156",
+        "barrio": "Retiro",
+        "comuna": 1,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.370538,
+          -34.585877
+        ]
+      },
+      "properties": {
+        "id": 18,
+        "nombre": "Comisaría Comunal 1",
+        "direccion": "Av. de los Inmigrantes 2250",
+        "barrio": "Retiro",
+        "comuna": 1,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37831,
+          -34.58434
+        ]
+      },
+      "properties": {
+        "id": 19,
+        "nombre": "Sede 1 bis",
+        "direccion": "Galpon 1",
+        "barrio": "Retiro",
+        "comuna": 1,
+        "confianza": "estimado",
+        "nota": "'Galpón 1' no está en el callejero oficial; parece referirse a una edificación dentro del área portuaria/Barrio 31. Estimación: punto de referencia aproximado del barrio, no la dirección puntual."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.369359,
+          -34.620693
+        ]
+      },
+      "properties": {
+        "id": 20,
+        "nombre": "Sede Comunal 1",
+        "direccion": "Humberto 1º 250",
+        "barrio": "San Telmo",
+        "comuna": 1,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.370727,
+          -34.621892
+        ]
+      },
+      "properties": {
+        "id": 21,
+        "nombre": "Museo Moderno de Buenos Aires",
+        "direccion": "Av. San Juan 350",
+        "barrio": "San Telmo",
+        "comuna": 1,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.369818,
+          -34.621221
+        ]
+      },
+      "properties": {
+        "id": 22,
+        "nombre": "CeSAC Nº 15",
+        "direccion": "Balcarce 1150",
+        "barrio": "San Telmo",
+        "comuna": 1,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.376205,
+          -34.624778
+        ]
+      },
+      "properties": {
+        "id": 23,
+        "nombre": "Centro de Día 19",
+        "direccion": "Garay N° 765",
+        "barrio": "San Telmo",
+        "comuna": 1,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.376455,
+          -34.624886
+        ]
+      },
+      "properties": {
+        "id": 24,
+        "nombre": "Centro Modelo",
+        "direccion": "Av. J de Garay 799",
+        "barrio": "San Telmo",
+        "comuna": 1,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.356442,
+          -34.61758
+        ]
+      },
+      "properties": {
+        "id": 25,
+        "nombre": "Reserva Costanera Sur",
+        "direccion": "Av. Dr. Tristán Achával Rodríguez 1550",
+        "barrio": "Puerto Madero",
+        "comuna": 1,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.355815,
+          -34.618686
+        ]
+      },
+      "properties": {
+        "id": 26,
+        "nombre": "Cooperativa La Vivera Orgánica",
+        "direccion": "Av. España 1800",
+        "barrio": "Puerto Madero",
+        "comuna": 1,
+        "confianza": "revisar",
+        "nota": "la coordenada cae en la comuna 4, no en la comuna 1 indicada por la fuente"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.364489,
+          -34.6245
+        ]
+      },
+      "properties": {
+        "id": 27,
+        "nombre": "Comisaría Vecinal 1-E",
+        "direccion": "Av. Ing. Huergo 1500",
+        "barrio": "Puerto Madero",
+        "comuna": 1,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.399038,
+          -34.598285
+        ]
+      },
+      "properties": {
+        "id": 28,
+        "nombre": "Estación Saludable Plaza Houssay",
+        "direccion": "Paraguay y Uriburu",
+        "barrio": "Recoleta",
+        "comuna": 2,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.393914,
+          -34.584053
+        ]
+      },
+      "properties": {
+        "id": 29,
+        "nombre": "Estación saludable Rubén Darío",
+        "direccion": "Av. del Libertador y Dr. Luis Agote",
+        "barrio": "Recoleta",
+        "comuna": 2,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.391578,
+          -34.586496
+        ]
+      },
+      "properties": {
+        "id": 30,
+        "nombre": "Centro cultural Recoleta",
+        "direccion": "Junín 1930",
+        "barrio": "Recoleta",
+        "comuna": 2,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.398846,
+          -34.596667
+        ]
+      },
+      "properties": {
+        "id": 31,
+        "nombre": "Sede Comunal 2",
+        "direccion": "Pres. José E. Uriburu 1022",
+        "barrio": "Recoleta",
+        "comuna": 2,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.398846,
+          -34.596667
+        ]
+      },
+      "properties": {
+        "id": 32,
+        "nombre": "Rinconcito de Recoleta",
+        "direccion": "Uriburu N°1022",
+        "barrio": "Recoleta",
+        "comuna": 2,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.400812,
+          -34.584358
+        ]
+      },
+      "properties": {
+        "id": 33,
+        "nombre": "Hospital general de agudos Bernardino Rivadavia",
+        "direccion": "Av. General Las Heras 2670",
+        "barrio": "Recoleta",
+        "comuna": 2,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.410732,
+          -34.594526
+        ]
+      },
+      "properties": {
+        "id": 34,
+        "nombre": "Hospital general de niños Dr. Ricardo Gutierrez",
+        "direccion": "Gallo 1330",
+        "barrio": "Recoleta",
+        "comuna": 2,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.402698,
+          -34.584427
+        ]
+      },
+      "properties": {
+        "id": 35,
+        "nombre": "Hospital de Odontología Dr. Ramón Carrillo",
+        "direccion": "Sanchez de Bustamante 2529",
+        "barrio": "Recoleta",
+        "comuna": 2,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.393629,
+          -34.588922
+        ]
+      },
+      "properties": {
+        "id": 36,
+        "nombre": "Sede 2",
+        "direccion": "Vicente Lopez 2050",
+        "barrio": "Recoleta",
+        "comuna": 2,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.393708,
+          -34.623726
+        ]
+      },
+      "properties": {
+        "id": 37,
+        "nombre": "Sede comunal 3",
+        "direccion": "Sarandí 1273",
+        "barrio": "San Cristóbal",
+        "comuna": 3,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.411335,
+          -34.624795
+        ]
+      },
+      "properties": {
+        "id": 38,
+        "nombre": "Espacio Cultural Julian Centeya",
+        "direccion": "Av. San Juan 3255",
+        "barrio": "San Cristóbal",
+        "comuna": 3,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.406971,
+          -34.625367
+        ]
+      },
+      "properties": {
+        "id": 39,
+        "nombre": "Estación saludable Martín Fierro",
+        "direccion": "Barcala e/ La Rioja y Gral. Urquiza",
+        "barrio": "San Cristóbal",
+        "comuna": 3,
+        "confianza": "media",
+        "nota": "la fuente indica 'entre La Rioja y Gral. Urquiza'; se geocodificó la esquina con La Rioja"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.408704,
+          -34.626364
+        ]
+      },
+      "properties": {
+        "id": 40,
+        "nombre": "Martin Fierro",
+        "direccion": "Pje. Oruro 1310",
+        "barrio": "San Cristóbal",
+        "comuna": 3,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.398624,
+          -34.623248
+        ]
+      },
+      "properties": {
+        "id": 41,
+        "nombre": "Sede 3",
+        "direccion": "Avenida San Juan 2353",
+        "barrio": "San Cristóbal",
+        "comuna": 3,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.402259,
+          -34.625329
+        ]
+      },
+      "properties": {
+        "id": 42,
+        "nombre": "CeSAC Nº 45",
+        "direccion": "Cochabamba 2622",
+        "barrio": "San Cristóbal",
+        "comuna": 3,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.394469,
+          -34.622832
+        ]
+      },
+      "properties": {
+        "id": 43,
+        "nombre": "Hospital de Oftalmología Santa Lucía",
+        "direccion": "San Juan 2021",
+        "barrio": "San Cristóbal",
+        "comuna": 3,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.413265,
+          -34.607511
+        ]
+      },
+      "properties": {
+        "id": 44,
+        "nombre": "Biblioteca Parque de la Estación",
+        "direccion": "Pres. Tte. Gral. Juan Domingo Perón 3326",
+        "barrio": "Balvanera",
+        "comuna": 3,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.407923,
+          -34.601642
+        ]
+      },
+      "properties": {
+        "id": 45,
+        "nombre": "Museo Casa Carlos Gardel",
+        "direccion": "Jean Jaures 735",
+        "barrio": "Balvanera",
+        "comuna": 3,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.406548,
+          -34.613631
+        ]
+      },
+      "properties": {
+        "id": 46,
+        "nombre": "Estación saludable Manzana 66",
+        "direccion": "Moreno entre Catamarca y Av. Jujuy",
+        "barrio": "Balvanera",
+        "comuna": 3,
+        "confianza": "media",
+        "nota": "ubicación aproximada: entre Catamarca y Av. Jujuy (se geocodificó la esquina con Catamarca)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.41057,
+          -34.599021
+        ]
+      },
+      "properties": {
+        "id": 47,
+        "nombre": "CeSAC Nº 11",
+        "direccion": "Agüero 940",
+        "barrio": "Balvanera",
+        "comuna": 3,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.409401,
+          -34.617623
+        ]
+      },
+      "properties": {
+        "id": 48,
+        "nombre": "Hospital general de agudos Ramos Mejia",
+        "direccion": "General Urquiza 609",
+        "barrio": "Balvanera",
+        "comuna": 3,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.404073,
+          -34.603337
+        ]
+      },
+      "properties": {
+        "id": 49,
+        "nombre": "Comisaría Vecinal 3-A",
+        "direccion": "Lavalle 2625",
+        "barrio": "Balvanera",
+        "comuna": 3,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.393687,
+          -34.615031
+        ]
+      },
+      "properties": {
+        "id": 50,
+        "nombre": "Comisaría Comunal 3",
+        "direccion": "Venezuela 1931",
+        "barrio": "Balvanera",
+        "comuna": 3,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.373485,
+          -34.64493
+        ]
+      },
+      "properties": {
+        "id": 51,
+        "nombre": "Club Social Santa Lucía",
+        "direccion": "Av. Montes de Oca 1517",
+        "barrio": "Barracas",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.389291,
+          -34.649017
+        ]
+      },
+      "properties": {
+        "id": 52,
+        "nombre": "CeSAC Nº 1",
+        "direccion": "Av. Velez Sarsfield 1271",
+        "barrio": "Barracas",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.397295,
+          -34.656133
+        ]
+      },
+      "properties": {
+        "id": 53,
+        "nombre": "CeSAC Nº 8",
+        "direccion": "Osvaldo Cruz 3485",
+        "barrio": "Barracas",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.374707,
+          -34.651867
+        ]
+      },
+      "properties": {
+        "id": 54,
+        "nombre": "CeSAC Nº 16",
+        "direccion": "Osvaldo Cruz 2055",
+        "barrio": "Barracas",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.404549,
+          -34.649397
+        ]
+      },
+      "properties": {
+        "id": 55,
+        "nombre": "CeSAC Nº 30",
+        "direccion": "Av. Amancio Alcorta 3100",
+        "barrio": "Barracas",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.399516,
+          -34.656383
+        ]
+      },
+      "properties": {
+        "id": 56,
+        "nombre": "CeSAC Nº 35",
+        "direccion": "Osvaldo Cruz 3600",
+        "barrio": "Barracas",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.391563,
+          -34.660654
+        ]
+      },
+      "properties": {
+        "id": 57,
+        "nombre": "CeSAC Nº 49",
+        "direccion": "Camino de Sirga s/n y Agustín Magaldi",
+        "barrio": "Barracas",
+        "comuna": 4,
+        "confianza": "media",
+        "nota": "la fuente indica 'Camino de Sirga s/n y Agustín Magaldi' (calle no catastrada); la dirección oficial (buenosaires.gob.ar) del CeSAC Nº 49 es Agustín Magaldi 2189"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.383708,
+          -34.633356
+        ]
+      },
+      "properties": {
+        "id": 58,
+        "nombre": "Centro de Día 1",
+        "direccion": "Amancio Alcorta N° 1402",
+        "barrio": "Barracas",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.383708,
+          -34.633356
+        ]
+      },
+      "properties": {
+        "id": 59,
+        "nombre": "Centro de Día 6",
+        "direccion": "Amancio Alcorta N° 1402",
+        "barrio": "Barracas",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.384326,
+          -34.639083
+        ]
+      },
+      "properties": {
+        "id": 60,
+        "nombre": "Hospital de Salud Mental Braulio Moyano",
+        "direccion": "Brandsen 2570",
+        "barrio": "Barracas",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.381879,
+          -34.63654
+        ]
+      },
+      "properties": {
+        "id": 61,
+        "nombre": "Hospital de Salud Mental J. T. Borda",
+        "direccion": "Doctor Ramón Carrillo 375",
+        "barrio": "Barracas",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.382148,
+          -34.635553
+        ]
+      },
+      "properties": {
+        "id": 62,
+        "nombre": "Hospital Infanto Juvenil C. Tobar García",
+        "direccion": "Doctor Ramón Carrillo 315",
+        "barrio": "Barracas",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.383789,
+          -34.642069
+        ]
+      },
+      "properties": {
+        "id": 63,
+        "nombre": "Talleres de rehabilitación en salud mental",
+        "direccion": "Suárez 2215",
+        "barrio": "Barracas",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.391362,
+          -34.634349
+        ]
+      },
+      "properties": {
+        "id": 64,
+        "nombre": "Hospital de Gastroenterología B. Udaondo",
+        "direccion": "Caseros 2061",
+        "barrio": "Barracas",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.375584,
+          -34.630245
+        ]
+      },
+      "properties": {
+        "id": 65,
+        "nombre": "Hospital de Rehabilitación Respiratoria M. Ferrer",
+        "direccion": "Doctor Enrique Finochietto 849",
+        "barrio": "Barracas",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.410426,
+          -34.637956
+        ]
+      },
+      "properties": {
+        "id": 66,
+        "nombre": "El Templete - Comuna 4",
+        "direccion": "Av. Caseros 3250",
+        "barrio": "Parque Patricios",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.405401,
+          -34.638344
+        ]
+      },
+      "properties": {
+        "id": 67,
+        "nombre": "Estación Saludable Parque Patricios",
+        "direccion": "Patagones y Monteagudo",
+        "barrio": "Parque Patricios",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.408658,
+          -34.639584
+        ]
+      },
+      "properties": {
+        "id": 68,
+        "nombre": "Parque Patricios",
+        "direccion": "Pepirí 135",
+        "barrio": "Parque Patricios",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.383708,
+          -34.633356
+        ]
+      },
+      "properties": {
+        "id": 69,
+        "nombre": "CeSAC Nº 10",
+        "direccion": "Amancio Alcorta 1402",
+        "barrio": "Parque Patricios",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.409827,
+          -34.631008
+        ]
+      },
+      "properties": {
+        "id": 70,
+        "nombre": "CeSAC Nº 39",
+        "direccion": "24 de noviembre 1679",
+        "barrio": "Parque Patricios",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.407019,
+          -34.640329
+        ]
+      },
+      "properties": {
+        "id": 71,
+        "nombre": "Casa de Gobierno",
+        "direccion": "Uspallata 3160",
+        "barrio": "Parque Patricios",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.407683,
+          -34.636832
+        ]
+      },
+      "properties": {
+        "id": 72,
+        "nombre": "Centro de Día 29",
+        "direccion": "Urquiza N° 2247",
+        "barrio": "Parque Patricios",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.411413,
+          -34.643055
+        ]
+      },
+      "properties": {
+        "id": 73,
+        "nombre": "Hospital general de agudos Jose A. Penna",
+        "direccion": "Doctor Profesor Pedro Chutro 3380",
+        "barrio": "Parque Patricios",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.393,
+          -34.637221
+        ]
+      },
+      "properties": {
+        "id": 74,
+        "nombre": "Hospital de Infecciosas F. Muñiz",
+        "direccion": "Uspallata 2272",
+        "barrio": "Parque Patricios",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40254,
+          -34.634826
+        ]
+      },
+      "properties": {
+        "id": 75,
+        "nombre": "Hospital Materno Infantil R. Sardá",
+        "direccion": "Esteban de Luca 2151",
+        "barrio": "Parque Patricios",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.424654,
+          -34.650475
+        ]
+      },
+      "properties": {
+        "id": 76,
+        "nombre": "Sede Comunal 4",
+        "direccion": "Av. Del Barco Centenera 2906",
+        "barrio": "Nueva Pompeya",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.431165,
+          -34.65427
+        ]
+      },
+      "properties": {
+        "id": 77,
+        "nombre": "CeSAC Nº 32",
+        "direccion": "Charrua 2900",
+        "barrio": "Nueva Pompeya",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.427823,
+          -34.644297
+        ]
+      },
+      "properties": {
+        "id": 78,
+        "nombre": "Centro de Día 25",
+        "direccion": "Del bañado N° 2359",
+        "barrio": "Nueva Pompeya",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.417318,
+          -34.644685
+        ]
+      },
+      "properties": {
+        "id": 79,
+        "nombre": "Comisaría Vecinal 4-B",
+        "direccion": "Quilmes 456",
+        "barrio": "Nueva Pompeya",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.356101,
+          -34.628692
+        ]
+      },
+      "properties": {
+        "id": 80,
+        "nombre": "Centro Cultural Usina del Arte",
+        "direccion": "Agustín R. Caffarena 1",
+        "barrio": "La Boca",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.366072,
+          -34.640141
+        ]
+      },
+      "properties": {
+        "id": 81,
+        "nombre": "CeSAC Nº 9",
+        "direccion": "Irala 1254",
+        "barrio": "La Boca",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.357833,
+          -34.631311
+        ]
+      },
+      "properties": {
+        "id": 82,
+        "nombre": "CeSAC Nº 41",
+        "direccion": "Ministro Brin 843",
+        "barrio": "La Boca",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.367988,
+          -34.648843
+        ]
+      },
+      "properties": {
+        "id": 83,
+        "nombre": "CeSAC Nº 46",
+        "direccion": "Av. Regimiento De Patricios 1941",
+        "barrio": "La Boca",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.366028,
+          -34.627784
+        ]
+      },
+      "properties": {
+        "id": 84,
+        "nombre": "Hospital general de agudos DR. Cosme Argerich",
+        "direccion": "Pi Y Margal 750",
+        "barrio": "La Boca",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.360192,
+          -34.638949
+        ]
+      },
+      "properties": {
+        "id": 85,
+        "nombre": "Hospital de Odontología Infantil Don Benito Quinquela Martín",
+        "direccion": "Don Pedro de Mendoza 1795",
+        "barrio": "La Boca",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.361446,
+          -34.642997
+        ]
+      },
+      "properties": {
+        "id": 86,
+        "nombre": "Sede 4",
+        "direccion": "Coronel Salvadores 799",
+        "barrio": "La Boca",
+        "comuna": 4,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.418619,
+          -34.606778
+        ]
+      },
+      "properties": {
+        "id": 87,
+        "nombre": "Estación saludable Almagro",
+        "direccion": "Pres. Tte. Gral. Juan Domingo Perón entre Bulnes y Salguero",
+        "barrio": "Almagro",
+        "comuna": 5,
+        "confianza": "media",
+        "nota": "ubicación aproximada: entre Bulnes y Salguero (se geocodificó la esquina con Bulnes)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.421428,
+          -34.606614
+        ]
+      },
+      "properties": {
+        "id": 88,
+        "nombre": "CeSAC Nº 38",
+        "direccion": "Av. Medrano 350",
+        "barrio": "Almagro",
+        "comuna": 5,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42757,
+          -34.614694
+        ]
+      },
+      "properties": {
+        "id": 89,
+        "nombre": "Hospital de Odontología José Dueñas",
+        "direccion": "Muñiz 15",
+        "barrio": "Almagro",
+        "comuna": 5,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.415698,
+          -34.604286
+        ]
+      },
+      "properties": {
+        "id": 90,
+        "nombre": "Comisaría Comunal 5",
+        "direccion": "Billinghurst 471",
+        "barrio": "Almagro",
+        "comuna": 5,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.426348,
+          -34.625012
+        ]
+      },
+      "properties": {
+        "id": 91,
+        "nombre": "Biblioteca M. Cane",
+        "direccion": "Carlos Calvo 4319",
+        "barrio": "Boedo",
+        "comuna": 5,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.412661,
+          -34.62305
+        ]
+      },
+      "properties": {
+        "id": 92,
+        "nombre": "Sede Comunal 5",
+        "direccion": "Carlos Calvo 3307 Plaza Mariano Boedo",
+        "barrio": "Boedo",
+        "comuna": 5,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.423471,
+          -34.640707
+        ]
+      },
+      "properties": {
+        "id": 93,
+        "nombre": "CeSAC Nº 42",
+        "direccion": "Av. La Plata 2241",
+        "barrio": "Boedo",
+        "comuna": 5,
+        "confianza": "revisar",
+        "nota": "la coordenada cae en la comuna 4, no en la comuna 5 indicada por la fuente"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.425071,
+          -34.628688
+        ]
+      },
+      "properties": {
+        "id": 94,
+        "nombre": "Comisaría Vecinal 5-B",
+        "direccion": "Muñiz 1250",
+        "barrio": "Boedo",
+        "comuna": 5,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42185,
+          -34.627694
+        ]
+      },
+      "properties": {
+        "id": 95,
+        "nombre": "Sede 5",
+        "direccion": "Cochabamba 4048",
+        "barrio": "Boedo",
+        "comuna": 5,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43544,
+          -34.60614
+        ]
+      },
+      "properties": {
+        "id": 96,
+        "nombre": "Estación saludable Parque Centenario",
+        "direccion": "Antonio Machado y Leopoldo Marechal",
+        "barrio": "Caballito",
+        "comuna": 6,
+        "confianza": "estimado",
+        "nota": "'Antonio Machado' y 'Leopoldo Marechal' existen como calles en el geocodificador pero sin coordenadas de intersección registradas (son sendas internas del parque); se usó el centroide público del Parque Centenario (Wikipedia) como estimación, no la esquina puntual."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.448257,
+          -34.615027
+        ]
+      },
+      "properties": {
+        "id": 97,
+        "nombre": "Museo de Esculturas Luis Perlotti",
+        "direccion": "Pujol 644",
+        "barrio": "Caballito",
+        "comuna": 6,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4509,
+          -34.623032
+        ]
+      },
+      "properties": {
+        "id": 98,
+        "nombre": "Coop de Recuperadores Urbanos del Oeste",
+        "direccion": "Yerbal 1473",
+        "barrio": "Caballito",
+        "comuna": 6,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.432762,
+          -34.60604
+        ]
+      },
+      "properties": {
+        "id": 99,
+        "nombre": "Sede Comunal 6",
+        "direccion": "Av. Patricias Argentinas 277",
+        "barrio": "Caballito",
+        "comuna": 6,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.438377,
+          -34.610173
+        ]
+      },
+      "properties": {
+        "id": 100,
+        "nombre": "Hospital general de agudos DR. Carlos G. Durand",
+        "direccion": "Ambrosetti 743",
+        "barrio": "Caballito",
+        "comuna": 6,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.432879,
+          -34.607088
+        ]
+      },
+      "properties": {
+        "id": 101,
+        "nombre": "Hospital Municipal de Oncología María Curie",
+        "direccion": "Patricias Argentinas 750",
+        "barrio": "Caballito",
+        "comuna": 6,
+        "confianza": "media",
+        "nota": "la fuente indica altura 750; la dirección oficial del Hospital María Curie (buenosaires.gob.ar) es Av. Patricias Argentinas 150"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.434994,
+          -34.608533
+        ]
+      },
+      "properties": {
+        "id": 102,
+        "nombre": "Instituto de Zoonosis L. Pasteur",
+        "direccion": "Díaz Vélez 4821",
+        "barrio": "Caballito",
+        "comuna": 6,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.432227,
+          -34.625576
+        ]
+      },
+      "properties": {
+        "id": 103,
+        "nombre": "Hospital de Quemados Dr. Arturo Umberto Illia",
+        "direccion": "Pedro Goyena 369",
+        "barrio": "Caballito",
+        "comuna": 6,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.448088,
+          -34.626636
+        ]
+      },
+      "properties": {
+        "id": 104,
+        "nombre": "Comisaría Vecinal 7-B",
+        "direccion": "Valle 1454",
+        "barrio": "Caballito",
+        "comuna": 6,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.453161,
+          -34.620245
+        ]
+      },
+      "properties": {
+        "id": 105,
+        "nombre": "Comisaría Vecinal 6-B",
+        "direccion": "Av. Avellaneda 1548",
+        "barrio": "Caballito",
+        "comuna": 6,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.441732,
+          -34.63592
+        ]
+      },
+      "properties": {
+        "id": 106,
+        "nombre": "Centro Cultural Adán Buenosayres",
+        "direccion": "Av. Asamblea 1200",
+        "barrio": "Parque Chacabuco",
+        "comuna": 7,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43886,
+          -34.635253
+        ]
+      },
+      "properties": {
+        "id": 107,
+        "nombre": "Estación saludable Parque Chacabuco",
+        "direccion": "Av. Asamblea y Emilio Mitre",
+        "barrio": "Parque Chacabuco",
+        "comuna": 7,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.427338,
+          -34.628477
+        ]
+      },
+      "properties": {
+        "id": 108,
+        "nombre": "Sede Instituto Superior de la Carrera",
+        "direccion": "Zuviría 64",
+        "barrio": "Parque Chacabuco",
+        "comuna": 7,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43509,
+          -34.636603
+        ]
+      },
+      "properties": {
+        "id": 109,
+        "nombre": "Centro de Día 28",
+        "direccion": "Picheuta N° 1517",
+        "barrio": "Parque Chacabuco",
+        "comuna": 7,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.444763,
+          -34.632906
+        ]
+      },
+      "properties": {
+        "id": 110,
+        "nombre": "Chacabuco",
+        "direccion": "Eva Perón 1410",
+        "barrio": "Parque Chacabuco",
+        "comuna": 7,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.432118,
+          -34.650403
+        ]
+      },
+      "properties": {
+        "id": 111,
+        "nombre": "Estación de Bomberos San José de Flores",
+        "direccion": "Av. Perito Moreno 1750",
+        "barrio": "Flores",
+        "comuna": 7,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.450442,
+          -34.641812
+        ]
+      },
+      "properties": {
+        "id": 112,
+        "nombre": "Plaza Brian Aguinaco",
+        "direccion": "Santander y Carlos Ortiz",
+        "barrio": "Flores",
+        "comuna": 7,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.455349,
+          -34.63189
+        ]
+      },
+      "properties": {
+        "id": 113,
+        "nombre": "Plaza de la Misericordia",
+        "direccion": "Av. Directorio 2000",
+        "barrio": "Flores",
+        "comuna": 7,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.473507,
+          -34.622317
+        ]
+      },
+      "properties": {
+        "id": 114,
+        "nombre": "Plaza de los Periodistas",
+        "direccion": "Av. Nazca 900",
+        "barrio": "Flores",
+        "comuna": 7,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.462586,
+          -34.643856
+        ]
+      },
+      "properties": {
+        "id": 115,
+        "nombre": "Plaza de los Virreyes",
+        "direccion": "Av. Lafuente y Av. Eva Perón",
+        "barrio": "Flores",
+        "comuna": 7,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.456077,
+          -34.621203
+        ]
+      },
+      "properties": {
+        "id": 116,
+        "nombre": "Plaza del Ángel Gris",
+        "direccion": "Av. Avellaneda y Av. Donato Álvarez",
+        "barrio": "Flores",
+        "comuna": 7,
+        "confianza": "revisar",
+        "nota": "la coordenada cae en la comuna 6, no en la comuna 7 indicada por la fuente"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.464092,
+          -34.629244
+        ]
+      },
+      "properties": {
+        "id": 117,
+        "nombre": "Plaza General Pueyrredón",
+        "direccion": "Av. Rivadavia 7000",
+        "barrio": "Flores",
+        "comuna": 7,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.464953,
+          -34.627439
+        ]
+      },
+      "properties": {
+        "id": 118,
+        "nombre": "Espacio Cultural Marcó del Pont",
+        "direccion": "Gral. José Gervasio Artigas 202",
+        "barrio": "Flores",
+        "comuna": 7,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.432938,
+          -34.650452
+        ]
+      },
+      "properties": {
+        "id": 119,
+        "nombre": "NIDO Perito Moreno",
+        "direccion": "Av. Perito Moreno y Erezcano, Barrio Ricciardelli",
+        "barrio": "Flores",
+        "comuna": 7,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.467002,
+          -34.630155
+        ]
+      },
+      "properties": {
+        "id": 120,
+        "nombre": "Sede Comunal 7",
+        "direccion": "Av. Rivadavia 7202",
+        "barrio": "Flores",
+        "comuna": 7,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.442231,
+          -34.642941
+        ]
+      },
+      "properties": {
+        "id": 121,
+        "nombre": "CeSAC Nº 19",
+        "direccion": "Curapaligüe 1905",
+        "barrio": "Flores",
+        "comuna": 7,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.438231,
+          -34.649744
+        ]
+      },
+      "properties": {
+        "id": 122,
+        "nombre": "CeSAC Nº 20",
+        "direccion": "Ana María Janer 2330 (Barrio 1 11 14)",
+        "barrio": "Flores",
+        "comuna": 7,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.438062,
+          -34.649536
+        ]
+      },
+      "properties": {
+        "id": 123,
+        "nombre": "CeSAC Nº 31",
+        "direccion": "Avenida Riestra y Ana M Janer",
+        "barrio": "Flores",
+        "comuna": 7,
+        "confianza": "media",
+        "nota": "no se encontró la intersección exacta Riestra y Ana M. Janer en el geocodificador; se usó la esquina cercana Charrúa y Janer (mismo predio que el CeSAC Nº 20)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.445474,
+          -34.645089
+        ]
+      },
+      "properties": {
+        "id": 124,
+        "nombre": "CeSAC Nº 40",
+        "direccion": "Esteban Bonorino 1729",
+        "barrio": "Flores",
+        "comuna": 7,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.431076,
+          -34.650085
+        ]
+      },
+      "properties": {
+        "id": 125,
+        "nombre": "CeSAC Nº 48",
+        "direccion": "Av. Gral. Francisco Fernández de la Cruz 1753",
+        "barrio": "Flores",
+        "comuna": 7,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.454731,
+          -34.637543
+        ]
+      },
+      "properties": {
+        "id": 126,
+        "nombre": "Centro de Día 3",
+        "direccion": "Bonorino N° 897",
+        "barrio": "Flores",
+        "comuna": 7,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46875,
+          -34.63346
+        ]
+      },
+      "properties": {
+        "id": 127,
+        "nombre": "Centro de Día 7",
+        "direccion": "Juan Bautista Alberdi N° 2908",
+        "barrio": "Flores",
+        "comuna": 7,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.469422,
+          -34.624295
+        ]
+      },
+      "properties": {
+        "id": 128,
+        "nombre": "Hospital general de agudos Dr. Teodoro Alvarez",
+        "direccion": "Aranguren 2701",
+        "barrio": "Flores",
+        "comuna": 7,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.453675,
+          -34.644128
+        ]
+      },
+      "properties": {
+        "id": 129,
+        "nombre": "Hospital general de agudos P. Piñero",
+        "direccion": "Avenida Varela 1301",
+        "barrio": "Flores",
+        "comuna": 7,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.455761,
+          -34.638118
+        ]
+      },
+      "properties": {
+        "id": 130,
+        "nombre": "Comisaría Vecinal 7-A",
+        "direccion": "Membrillar 877",
+        "barrio": "Flores",
+        "comuna": 7,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.464908,
+          -34.616045
+        ]
+      },
+      "properties": {
+        "id": 131,
+        "nombre": "Comisaría Vecinal 7-C",
+        "direccion": "Av. Gaona 2738",
+        "barrio": "Flores",
+        "comuna": 7,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.455339,
+          -34.684708
+        ]
+      },
+      "properties": {
+        "id": 132,
+        "nombre": "Sede Comunal 8",
+        "direccion": "Av. Coronel Roca 5252",
+        "barrio": "Villa Lugano",
+        "comuna": 8,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44433,
+          -34.684771
+        ]
+      },
+      "properties": {
+        "id": 133,
+        "nombre": "Reserva de Lugano",
+        "direccion": "Avenida 27 de Febrero y Av. Escalada",
+        "barrio": "Villa Lugano",
+        "comuna": 8,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.460802,
+          -34.671771
+        ]
+      },
+      "properties": {
+        "id": 134,
+        "nombre": "Centro de información y formación ambiental",
+        "direccion": "P.º Islas Malvinas, C1439",
+        "barrio": "Villa Lugano",
+        "comuna": 8,
+        "confianza": "estimado",
+        "nota": "El 'Paseo Islas Malvinas' (Parque Indoamericano) no tiene numeración catastrada en el geocodificador, aunque la dirección oficial del CIFA es Paseo Islas Malvinas 1439. Estimación: punto cercano dentro del mismo parque (Villa Soldati), no la entrada exacta."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.486942,
+          -34.683987
+        ]
+      },
+      "properties": {
+        "id": 135,
+        "nombre": "NIDO Barrio INTA",
+        "direccion": "Los Robles y del Palo Santo",
+        "barrio": "Villa Lugano",
+        "comuna": 8,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.495267,
+          -34.670542
+        ]
+      },
+      "properties": {
+        "id": 136,
+        "nombre": "CeSAC Nº 5",
+        "direccion": "Av. Piedra Buena 3140",
+        "barrio": "Villa Lugano",
+        "comuna": 8,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.492644,
+          -34.679203
+        ]
+      },
+      "properties": {
+        "id": 137,
+        "nombre": "CeSAC Nº 7",
+        "direccion": "2 de Abril de 1982 Nº 6850",
+        "barrio": "Villa Lugano",
+        "comuna": 8,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.468189,
+          -34.67377
+        ]
+      },
+      "properties": {
+        "id": 138,
+        "nombre": "CeSAC Nº 18",
+        "direccion": "Miralla y Batle Ordoñez",
+        "barrio": "Villa Lugano",
+        "comuna": 8,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.486704,
+          -34.684789
+        ]
+      },
+      "properties": {
+        "id": 139,
+        "nombre": "CeSAC Nº 29",
+        "direccion": "Avenida Dellepiane 6999",
+        "barrio": "Villa Lugano",
+        "comuna": 8,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.466531,
+          -34.677726
+        ]
+      },
+      "properties": {
+        "id": 140,
+        "nombre": "CeSAC Nº 43",
+        "direccion": "Fonrouge 4377",
+        "barrio": "Villa Lugano",
+        "comuna": 8,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.467459,
+          -34.660582
+        ]
+      },
+      "properties": {
+        "id": 141,
+        "nombre": "CeSAC Nº 44",
+        "direccion": "Saraza 4202",
+        "barrio": "Villa Lugano",
+        "comuna": 8,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.464147,
+          -34.684542
+        ]
+      },
+      "properties": {
+        "id": 142,
+        "nombre": "CeSAC Nº 3",
+        "direccion": "Soldado de la Frontera 5144",
+        "barrio": "Villa Lugano",
+        "comuna": 8,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48593,
+          -34.673068
+        ]
+      },
+      "properties": {
+        "id": 143,
+        "nombre": "CeSAC Nº 28",
+        "direccion": "Santander 5955",
+        "barrio": "Villa Lugano",
+        "comuna": 8,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.466816,
+          -34.68241
+        ]
+      },
+      "properties": {
+        "id": 144,
+        "nombre": "Centro de Día 2",
+        "direccion": "Coronel Pedro García N° 5606",
+        "barrio": "Villa Lugano",
+        "comuna": 8,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.491265,
+          -34.678116
+        ]
+      },
+      "properties": {
+        "id": 145,
+        "nombre": "Centro de Día 10",
+        "direccion": "2 de Abril y Montiel",
+        "barrio": "Villa Lugano",
+        "comuna": 8,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.471938,
+          -34.663079
+        ]
+      },
+      "properties": {
+        "id": 146,
+        "nombre": "Centro de Día 21",
+        "direccion": "Delapiane sur N°4400",
+        "barrio": "Villa Lugano",
+        "comuna": 8,
+        "confianza": "media",
+        "nota": "la fuente indica 'Delapiane sur'; no se pudo confirmar el tramo sur específico, se geocodificó Av. Dellepiane"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.457167,
+          -34.671625
+        ]
+      },
+      "properties": {
+        "id": 147,
+        "nombre": "Hospital general de agudos Cecilia Grierson",
+        "direccion": "Avenida General Fernández De La Cruz 4402",
+        "barrio": "Villa Lugano",
+        "comuna": 8,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.467776,
+          -34.682118
+        ]
+      },
+      "properties": {
+        "id": 148,
+        "nombre": "Comisaría Vecinal 8-C",
+        "direccion": "Ana Díaz 5651",
+        "barrio": "Villa Lugano",
+        "comuna": 8,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.455842,
+          -34.670384
+        ]
+      },
+      "properties": {
+        "id": 149,
+        "nombre": "Sede 8",
+        "direccion": "Avenida Fernandez de la Cruz 4214",
+        "barrio": "Villa Lugano",
+        "comuna": 8,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.443916,
+          -34.665505
+        ]
+      },
+      "properties": {
+        "id": 150,
+        "nombre": "NIDO Soldati",
+        "direccion": "Corrales 3450",
+        "barrio": "Villa Soldati",
+        "comuna": 8,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.454022,
+          -34.674323
+        ]
+      },
+      "properties": {
+        "id": 151,
+        "nombre": "Estación saludable Parque de la Ciudad",
+        "direccion": "Calle 23 de Junio y Alberto Zorilla",
+        "barrio": "Villa Soldati",
+        "comuna": 8,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.460802,
+          -34.671771
+        ]
+      },
+      "properties": {
+        "id": 152,
+        "nombre": "NIDO Barrio 20",
+        "direccion": "Av Escalada 3850, esquina Chilavert",
+        "barrio": "Villa Soldati",
+        "comuna": 8,
+        "confianza": "media",
+        "nota": "se descartó la calle de la esquina; se usó solo la altura original"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.455339,
+          -34.684708
+        ]
+      },
+      "properties": {
+        "id": 153,
+        "nombre": "Parque Olímpico",
+        "direccion": "Av. Coronel Roca 5252",
+        "barrio": "Villa Soldati",
+        "comuna": 8,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.440949,
+          -34.666769
+        ]
+      },
+      "properties": {
+        "id": 154,
+        "nombre": "CeSAC Nº 6",
+        "direccion": "Mariano Acosta y Presidente Roca",
+        "barrio": "Villa Soldati",
+        "comuna": 8,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.440949,
+          -34.666769
+        ]
+      },
+      "properties": {
+        "id": 155,
+        "nombre": "CeSAC Nº 24",
+        "direccion": "Pasaje L 2300",
+        "barrio": "Villa Soldati",
+        "comuna": 8,
+        "confianza": "estimado",
+        "nota": "'Pasaje L' existe en el callejero pero sin numeración catastrada, aunque la dirección oficial del CeSAC Nº 24 es Pasaje L 2300. Estimación: punto cercano en Villa Soldati, no la dirección puntual."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.473519,
+          -34.690158
+        ]
+      },
+      "properties": {
+        "id": 156,
+        "nombre": "Centro de Día 16",
+        "direccion": "Guamini N° 5202",
+        "barrio": "Villa Riachuelo",
+        "comuna": 8,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.47474,
+          -34.690496
+        ]
+      },
+      "properties": {
+        "id": 157,
+        "nombre": "Centro de Día 33",
+        "direccion": "Montiel N° 5382",
+        "barrio": "Villa Riachuelo",
+        "comuna": 8,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.513666,
+          -34.646543
+        ]
+      },
+      "properties": {
+        "id": 158,
+        "nombre": "Polideportivo Santojanni",
+        "direccion": "Patrón 622",
+        "barrio": "Liniers",
+        "comuna": 9,
+        "confianza": "media",
+        "nota": "la fuente indica 622; la dirección oficial (buenosaires.gob.ar) del Polideportivo Santojanni es Patrón 6222"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5158,
+          -34.649357
+        ]
+      },
+      "properties": {
+        "id": 159,
+        "nombre": "Hospital general de agudos Donacion Francisco Santojanni",
+        "direccion": "Pilar 950",
+        "barrio": "Liniers",
+        "comuna": 9,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.507198,
+          -34.655561
+        ]
+      },
+      "properties": {
+        "id": 160,
+        "nombre": "CeSAC Nº 4",
+        "direccion": "Alberdi y Pilar - Plaza Zalaberry",
+        "barrio": "Mataderos",
+        "comuna": 9,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.504175,
+          -34.665677
+        ]
+      },
+      "properties": {
+        "id": 161,
+        "nombre": "CeSAC Nº 37",
+        "direccion": "Av. los Corrales 6999",
+        "barrio": "Mataderos",
+        "comuna": 9,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.496321,
+          -34.667968
+        ]
+      },
+      "properties": {
+        "id": 162,
+        "nombre": "Centro de Día 24",
+        "direccion": "Yrupé N°6700",
+        "barrio": "Mataderos",
+        "comuna": 9,
+        "confianza": "media",
+        "nota": "la fuente indica 6700; la dirección oficial (buenosaires.gob.ar) es Yrupé 6701"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.501108,
+          -34.661871
+        ]
+      },
+      "properties": {
+        "id": 163,
+        "nombre": "Comisaría Vecinal 9-A",
+        "direccion": "Av. Lisandro de la Torre 2343",
+        "barrio": "Mataderos",
+        "comuna": 9,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.495917,
+          -34.667541
+        ]
+      },
+      "properties": {
+        "id": 164,
+        "nombre": "Dorrego",
+        "direccion": "Monte 6637",
+        "barrio": "Mataderos",
+        "comuna": 9,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.479543,
+          -34.641167
+        ]
+      },
+      "properties": {
+        "id": 165,
+        "nombre": "Centro cultural Chacra de los Remedios",
+        "direccion": "Av. Directorio 3980",
+        "barrio": "Parque avellaneda",
+        "comuna": 9,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.474961,
+          -34.645229
+        ]
+      },
+      "properties": {
+        "id": 166,
+        "nombre": "Estacion saludable Parque Avellaneda",
+        "direccion": "Av. Lacarra y Av. Bilbao",
+        "barrio": "Parque avellaneda",
+        "comuna": 9,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.505088,
+          -34.659689
+        ]
+      },
+      "properties": {
+        "id": 167,
+        "nombre": "Sede Comunal 9",
+        "direccion": "Timoteo Gordillo 2212",
+        "barrio": "Parque avellaneda",
+        "comuna": 9,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.482101,
+          -34.643249
+        ]
+      },
+      "properties": {
+        "id": 168,
+        "nombre": "CeSAC Nº 13",
+        "direccion": "Directorio 4210",
+        "barrio": "Parque avellaneda",
+        "comuna": 9,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.474216,
+          -34.660073
+        ]
+      },
+      "properties": {
+        "id": 169,
+        "nombre": "CeSAC Nº 14",
+        "direccion": "Horacio Casco 4446",
+        "barrio": "Parque avellaneda",
+        "comuna": 9,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.472925,
+          -34.651892
+        ]
+      },
+      "properties": {
+        "id": 170,
+        "nombre": "Centro de Día 12",
+        "direccion": "Pasaje la facultad N° 1772",
+        "barrio": "Parque avellaneda",
+        "comuna": 9,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.472925,
+          -34.651892
+        ]
+      },
+      "properties": {
+        "id": 171,
+        "nombre": "Centro de Día 14",
+        "direccion": "Pasaje la facultad N° 1772",
+        "barrio": "Parque avellaneda",
+        "comuna": 9,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.47425,
+          -34.645792
+        ]
+      },
+      "properties": {
+        "id": 172,
+        "nombre": "Parque Avellaneda",
+        "direccion": "Av. Lacarra 1255",
+        "barrio": "Parque avellaneda",
+        "comuna": 9,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.482812,
+          -34.635466
+        ]
+      },
+      "properties": {
+        "id": 173,
+        "nombre": "Plaza Cnel. Ramón Falcón",
+        "direccion": "Cnel. Ramón Falcón y Benedetti",
+        "barrio": "Floresta",
+        "comuna": 10,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.488448,
+          -34.626973
+        ]
+      },
+      "properties": {
+        "id": 174,
+        "nombre": "Plaza Corralón de Floresta",
+        "direccion": "Av. Gaona 4660",
+        "barrio": "Floresta",
+        "comuna": 10,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.483568,
+          -34.631814
+        ]
+      },
+      "properties": {
+        "id": 175,
+        "nombre": "Sede Comunal 10",
+        "direccion": "Bacacay 3968",
+        "barrio": "Floresta",
+        "comuna": 10,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.491802,
+          -34.62194
+        ]
+      },
+      "properties": {
+        "id": 176,
+        "nombre": "CeSAC N° 36",
+        "direccion": "Mercedes 1371/79",
+        "barrio": "Floresta",
+        "comuna": 10,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.491985,
+          -34.621794
+        ]
+      },
+      "properties": {
+        "id": 177,
+        "nombre": "Pomar",
+        "direccion": "Mercedes 1389",
+        "barrio": "Floresta",
+        "comuna": 10,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.50346,
+          -34.617002
+        ]
+      },
+      "properties": {
+        "id": 178,
+        "nombre": "Centro de Jubilados La Amistad de Monte Castro",
+        "direccion": "Av. Segurola 2112",
+        "barrio": "Monte Castro",
+        "comuna": 10,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.509359,
+          -34.626047
+        ]
+      },
+      "properties": {
+        "id": 179,
+        "nombre": "Plaza Don Bosco",
+        "direccion": "Av. Lope de Vega y Miranda",
+        "barrio": "Monte Castro",
+        "comuna": 10,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.503715,
+          -34.616736
+        ]
+      },
+      "properties": {
+        "id": 180,
+        "nombre": "Centro de Día 31",
+        "direccion": "Segurola N° 2140",
+        "barrio": "Monte Castro",
+        "comuna": 10,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.501731,
+          -34.618493
+        ]
+      },
+      "properties": {
+        "id": 181,
+        "nombre": "Hospital de Rehabilitación M. Rocca",
+        "direccion": "Segurola 1949",
+        "barrio": "Monte Castro",
+        "comuna": 10,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.522807,
+          -34.628456
+        ]
+      },
+      "properties": {
+        "id": 182,
+        "nombre": "Centro Cultural Versalles",
+        "direccion": "Bruselas 785",
+        "barrio": "Versalles",
+        "comuna": 10,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.521726,
+          -34.627932
+        ]
+      },
+      "properties": {
+        "id": 183,
+        "nombre": "Plaza Ciudad de Banff",
+        "direccion": "Arregui y Roma",
+        "barrio": "Versalles",
+        "comuna": 10,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.504924,
+          -34.638131
+        ]
+      },
+      "properties": {
+        "id": 184,
+        "nombre": "Centro de Jubilados Vecinos Activos",
+        "direccion": "Av. Rivadavia 10019",
+        "barrio": "Villa Luro",
+        "comuna": 10,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.50856,
+          -34.638966
+        ]
+      },
+      "properties": {
+        "id": 185,
+        "nombre": "Plaza Ejército de los Andes",
+        "direccion": "Av. Rivadavia 10300",
+        "barrio": "Villa Luro",
+        "comuna": 10,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.505922,
+          -34.635766
+        ]
+      },
+      "properties": {
+        "id": 186,
+        "nombre": "CeSAC Nº 23",
+        "direccion": "Bacacay 5640",
+        "barrio": "Villa Luro",
+        "comuna": 10,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.497516,
+          -34.6362
+        ]
+      },
+      "properties": {
+        "id": 187,
+        "nombre": "Centro de Día 4",
+        "direccion": "Yerbal N° 5025",
+        "barrio": "Villa Luro",
+        "comuna": 10,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.494433,
+          -34.638107
+        ]
+      },
+      "properties": {
+        "id": 188,
+        "nombre": "Centro de Día 27",
+        "direccion": "Ramón Falcón N° 4778",
+        "barrio": "Villa Luro",
+        "comuna": 10,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.494087,
+          -34.639235
+        ]
+      },
+      "properties": {
+        "id": 189,
+        "nombre": "Comisaría Vecinal 10-C",
+        "direccion": "Rafaela 4751",
+        "barrio": "Villa Luro",
+        "comuna": 10,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.527794,
+          -34.619659
+        ]
+      },
+      "properties": {
+        "id": 190,
+        "nombre": "Plaza Villa Real",
+        "direccion": "Irigoyen y José Pedro Varela",
+        "barrio": "Villa Real",
+        "comuna": 10,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.493588,
+          -34.605294
+        ]
+      },
+      "properties": {
+        "id": 191,
+        "nombre": "Estación saludable Aristóbulo del Valle",
+        "direccion": "Baigorria 3250",
+        "barrio": "Villa del Parque",
+        "comuna": 11,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.516368,
+          -34.608753
+        ]
+      },
+      "properties": {
+        "id": 192,
+        "nombre": "Sede Comunal 11",
+        "direccion": "Av. Francisco Beiró 4680",
+        "barrio": "Villa Devoto",
+        "comuna": 11,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.510893,
+          -34.599315
+        ]
+      },
+      "properties": {
+        "id": 193,
+        "nombre": "Biblioteca Devoto",
+        "direccion": "Bahia Blanca 4025/4045",
+        "barrio": "Villa Devoto",
+        "comuna": 11,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.523842,
+          -34.605812
+        ]
+      },
+      "properties": {
+        "id": 194,
+        "nombre": "CeSAC N° 50",
+        "direccion": "Av. Lastra 4180",
+        "barrio": "Villa Devoto",
+        "comuna": 11,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.511817,
+          -34.615239
+        ]
+      },
+      "properties": {
+        "id": 195,
+        "nombre": "Centro de Día 30",
+        "direccion": "Pasaje alejandro posadas N° 2760",
+        "barrio": "Villa Devoto",
+        "comuna": 11,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.511204,
+          -34.599907
+        ]
+      },
+      "properties": {
+        "id": 196,
+        "nombre": "Hospital general de agudos DR. Abel Zubizarreta",
+        "direccion": "Nueva York 3952",
+        "barrio": "Villa Devoto",
+        "comuna": 11,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.515837,
+          -34.598283
+        ]
+      },
+      "properties": {
+        "id": 197,
+        "nombre": "Comisaría Vecinal 11-B",
+        "direccion": "José Cubas 4154",
+        "barrio": "Villa Devoto",
+        "comuna": 11,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.460089,
+          -34.605597
+        ]
+      },
+      "properties": {
+        "id": 198,
+        "nombre": "Hospital Oftalmológico Dr. Pedro Lagleyze",
+        "direccion": "Juan B. Justo 4151",
+        "barrio": "Villa Gral Mitre",
+        "comuna": 11,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.477729,
+          -34.56851
+        ]
+      },
+      "properties": {
+        "id": 199,
+        "nombre": "Sede Comunal 12",
+        "direccion": "Holmberg 2548",
+        "barrio": "Villa Urquiza",
+        "comuna": 12,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.474286,
+          -34.569818
+        ]
+      },
+      "properties": {
+        "id": 200,
+        "nombre": "CeSAC Nº 12",
+        "direccion": "Olazábal 3960",
+        "barrio": "Villa Urquiza",
+        "comuna": 12,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.501878,
+          -34.567303
+        ]
+      },
+      "properties": {
+        "id": 201,
+        "nombre": "Centro de Día 20",
+        "direccion": "Ceretti N° 3524",
+        "barrio": "Villa Urquiza",
+        "comuna": 12,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.482695,
+          -34.565187
+        ]
+      },
+      "properties": {
+        "id": 202,
+        "nombre": "Comisaría Vecinal 12-A",
+        "direccion": "Machaín 3045",
+        "barrio": "Villa Urquiza",
+        "comuna": 12,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.490063,
+          -34.578837
+        ]
+      },
+      "properties": {
+        "id": 203,
+        "nombre": "Comisaría Vecinal 12-B",
+        "direccion": "Av. Olazábal 5437",
+        "barrio": "Villa Urquiza",
+        "comuna": 12,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.47575,
+          -34.573251
+        ]
+      },
+      "properties": {
+        "id": 204,
+        "nombre": "Comisaría Vecinal 12-C",
+        "direccion": "Juramento 4367",
+        "barrio": "Villa Urquiza",
+        "comuna": 12,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.470986,
+          -34.565108
+        ]
+      },
+      "properties": {
+        "id": 205,
+        "nombre": "Hospital general de agudos Dr. Ignacio Pirovano",
+        "direccion": "Monroe 3555",
+        "barrio": "Coghlan",
+        "comuna": 12,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48206,
+          -34.551784
+        ]
+      },
+      "properties": {
+        "id": 206,
+        "nombre": "Estación saludable Parque Saavedra",
+        "direccion": "Roque Perez y Paroissien",
+        "barrio": "Saavedra",
+        "comuna": 12,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.498287,
+          -34.553127
+        ]
+      },
+      "properties": {
+        "id": 207,
+        "nombre": "Parque Sarmiento",
+        "direccion": "Av. Dr. Ricardo Balbín 4750",
+        "barrio": "Saavedra",
+        "comuna": 12,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.486681,
+          -34.547778
+        ]
+      },
+      "properties": {
+        "id": 208,
+        "nombre": "CeSAC Nº 27",
+        "direccion": "Arias 3783",
+        "barrio": "Saavedra",
+        "comuna": 12,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.503206,
+          -34.581205
+        ]
+      },
+      "properties": {
+        "id": 209,
+        "nombre": "Centro de Día 8",
+        "direccion": "Condarco N° 5155",
+        "barrio": "Villa Pueyrredón",
+        "comuna": 12,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.503206,
+          -34.581205
+        ]
+      },
+      "properties": {
+        "id": 210,
+        "nombre": "Centro de Día 18",
+        "direccion": "Condarco N° 5155",
+        "barrio": "Villa Pueyrredón",
+        "comuna": 12,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.509393,
+          -34.576438
+        ]
+      },
+      "properties": {
+        "id": 211,
+        "nombre": "CeSAC Nº 2",
+        "direccion": "Terrada 5850",
+        "barrio": "Villa Pueyrredón",
+        "comuna": 12,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.452595,
+          -34.563839
+        ]
+      },
+      "properties": {
+        "id": 212,
+        "nombre": "Biblioteca L. Lugones",
+        "direccion": "La Pampa 2215",
+        "barrio": "Belgrano",
+        "comuna": 13,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.455265,
+          -34.561129
+        ]
+      },
+      "properties": {
+        "id": 213,
+        "nombre": "Museo de Arte Español Enrique Larreta",
+        "direccion": "Juramento 2291",
+        "barrio": "Belgrano",
+        "comuna": 13,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.401549,
+          -34.565151
+        ]
+      },
+      "properties": {
+        "id": 214,
+        "nombre": "Reserva Costanera Norte",
+        "direccion": "Intendente Güiraldes 2160",
+        "barrio": "Belgrano",
+        "comuna": 13,
+        "confianza": "revisar",
+        "nota": "'Intendente Güiraldes' no se encontró en el geocodificador; la Reserva Costanera Norte se ubica sobre Av. Rafael Obligado, se usó esa altura; la coordenada cae en la comuna 14, no en la comuna 13 indicada por la fuente"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.464026,
+          -34.553783
+        ]
+      },
+      "properties": {
+        "id": 215,
+        "nombre": "Sede Comunal 13",
+        "direccion": "Av. Cabildo 3067",
+        "barrio": "Belgrano",
+        "comuna": 13,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.440839,
+          -34.553977
+        ]
+      },
+      "properties": {
+        "id": 216,
+        "nombre": "Instituto de Rehabilitación Psicofísica ( I.R.E.P. )",
+        "direccion": "Echeverría 955",
+        "barrio": "Belgrano",
+        "comuna": 13,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.443973,
+          -34.555186
+        ]
+      },
+      "properties": {
+        "id": 217,
+        "nombre": "Comisaría Comunal 13",
+        "direccion": "Artilleros 2081",
+        "barrio": "Belgrano",
+        "comuna": 13,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.444639,
+          -34.579412
+        ]
+      },
+      "properties": {
+        "id": 218,
+        "nombre": "Polideportivo Colegiales",
+        "direccion": "Ramón Freire 120",
+        "barrio": "Colegiales",
+        "comuna": 13,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42036,
+          -34.580712
+        ]
+      },
+      "properties": {
+        "id": 219,
+        "nombre": "Ecoparque de Buenos Aires",
+        "direccion": "Av. Sarmiento 2601",
+        "barrio": "Palermo",
+        "comuna": 14,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.435391,
+          -34.555268
+        ]
+      },
+      "properties": {
+        "id": 220,
+        "nombre": "Estacion saludable Lagos de Palermo",
+        "direccion": "Andrés Bello casi esquina Tornquist",
+        "barrio": "Palermo",
+        "comuna": 14,
+        "confianza": "media",
+        "nota": "dirección original con 'esquina' convertida a formato calle y calle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.412469,
+          -34.572149
+        ]
+      },
+      "properties": {
+        "id": 221,
+        "nombre": "Estacion saludable Rosedal",
+        "direccion": "Iraola y Sarmiento",
+        "barrio": "Palermo",
+        "comuna": 14,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.405196,
+          -34.579834
+        ]
+      },
+      "properties": {
+        "id": 222,
+        "nombre": "Museo de Arte Popular Jose Hernandez",
+        "direccion": "Av. del Libertador 2373",
+        "barrio": "Palermo",
+        "comuna": 14,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.417884,
+          -34.583734
+        ]
+      },
+      "properties": {
+        "id": 223,
+        "nombre": "Jardín Botánico Carlos Thays",
+        "direccion": "Av. Santa fe 3951",
+        "barrio": "Palermo",
+        "comuna": 14,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.409438,
+          -34.587236
+        ]
+      },
+      "properties": {
+        "id": 224,
+        "nombre": "Sede Comunal 14",
+        "direccion": "Beruti 3325",
+        "barrio": "Palermo",
+        "comuna": 14,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.416678,
+          -34.584555
+        ]
+      },
+      "properties": {
+        "id": 225,
+        "nombre": "Plaza Intendente Casares",
+        "direccion": "República Árabe Siria 2510",
+        "barrio": "Palermo",
+        "comuna": 14,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.398495,
+          -34.581202
+        ]
+      },
+      "properties": {
+        "id": 226,
+        "nombre": "Plaza Chile",
+        "direccion": "Tagle 2772",
+        "barrio": "Palermo",
+        "comuna": 14,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.414948,
+          -34.584441
+        ]
+      },
+      "properties": {
+        "id": 227,
+        "nombre": "Plaza Alemania",
+        "direccion": "Av. Raúl Scalabrini Ortiz 2602",
+        "barrio": "Palermo",
+        "comuna": 14,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.435466,
+          -34.555834
+        ]
+      },
+      "properties": {
+        "id": 228,
+        "nombre": "Golf",
+        "direccion": "Av. Ernesto Tornquist 6397",
+        "barrio": "Palermo",
+        "comuna": 14,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.419949,
+          -34.592726
+        ]
+      },
+      "properties": {
+        "id": 229,
+        "nombre": "CeSAC Nº 17",
+        "direccion": "El Salvador 4037",
+        "barrio": "Palermo",
+        "comuna": 14,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.425717,
+          -34.587137
+        ]
+      },
+      "properties": {
+        "id": 230,
+        "nombre": "CeSAC Nº 26",
+        "direccion": "Gurruchaga 1939",
+        "barrio": "Palermo",
+        "comuna": 14,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.441726,
+          -34.586453
+        ]
+      },
+      "properties": {
+        "id": 231,
+        "nombre": "CeSAC Nº 33",
+        "direccion": "Córdoba 5741",
+        "barrio": "Palermo",
+        "comuna": 14,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.430634,
+          -34.579759
+        ]
+      },
+      "properties": {
+        "id": 232,
+        "nombre": "Centro de Día 9",
+        "direccion": "Paraguay 5170",
+        "barrio": "Palermo",
+        "comuna": 14,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.430634,
+          -34.579759
+        ]
+      },
+      "properties": {
+        "id": 233,
+        "nombre": "Centro de Día 13",
+        "direccion": "Paraguay 5170",
+        "barrio": "Palermo",
+        "comuna": 14,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.430634,
+          -34.579759
+        ]
+      },
+      "properties": {
+        "id": 234,
+        "nombre": "Centro Cultural",
+        "direccion": "Paraguay 5170",
+        "barrio": "Palermo",
+        "comuna": 14,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.406762,
+          -34.581045
+        ]
+      },
+      "properties": {
+        "id": 235,
+        "nombre": "Hospital general de agudos Dr. Juan A. Fernandez",
+        "direccion": "Cerviño 3356",
+        "barrio": "Palermo",
+        "comuna": 14,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.400831,
+          -34.572237
+        ]
+      },
+      "properties": {
+        "id": 236,
+        "nombre": "Parque Manuel Belgrano",
+        "direccion": "Jerónimo Salguero 3450",
+        "barrio": "Palermo",
+        "comuna": 14,
+        "confianza": "revisar",
+        "nota": "la coordenada cae en la comuna 2, no en la comuna 14 indicada por la fuente"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.408943,
+          -34.587269
+        ]
+      },
+      "properties": {
+        "id": 237,
+        "nombre": "Sede 14",
+        "direccion": "Avenida Coronel Diaz 2110",
+        "barrio": "Palermo",
+        "comuna": 14,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.476968,
+          -34.591493
+        ]
+      },
+      "properties": {
+        "id": 238,
+        "nombre": "Polideportivo Costa Rica",
+        "direccion": "Av. de los Constituyentes 3050",
+        "barrio": "Agronomía",
+        "comuna": 15,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.475889,
+          -34.597124
+        ]
+      },
+      "properties": {
+        "id": 239,
+        "nombre": "Hospital de Emergencias Psiquiátricas Torcuato de Alvear",
+        "direccion": "Warnes 2630",
+        "barrio": "Agronomía",
+        "comuna": 15,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.447601,
+          -34.591702
+        ]
+      },
+      "properties": {
+        "id": 240,
+        "nombre": "Estacion saludable Parque Los Andes",
+        "direccion": "Av. Dorrego y Av. Corrientes",
+        "barrio": "Chacarita",
+        "comuna": 15,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.454386,
+          -34.585836
+        ]
+      },
+      "properties": {
+        "id": 241,
+        "nombre": "Huerta La Ruda",
+        "direccion": "Federico Lacroze y Triunvirato",
+        "barrio": "Chacarita",
+        "comuna": 15,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.459687,
+          -34.585111
+        ]
+      },
+      "properties": {
+        "id": 242,
+        "nombre": "Sede Playon Chacarita",
+        "direccion": "Av. Triunvirato 2651, Chacarita",
+        "barrio": "Chacarita",
+        "comuna": 15,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.441255,
+          -34.586988
+        ]
+      },
+      "properties": {
+        "id": 243,
+        "nombre": "Sede Comunal 15",
+        "direccion": "Av. Córdoba 5690",
+        "barrio": "Chacarita",
+        "comuna": 15,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.478148,
+          -34.606538
+        ]
+      },
+      "properties": {
+        "id": 244,
+        "nombre": "CeSAC Nº 34",
+        "direccion": "Gral. José G. Artigas 2262",
+        "barrio": "La Paternal",
+        "comuna": 15,
+        "confianza": "revisar",
+        "nota": "la coordenada cae en la comuna 11, no en la comuna 15 indicada por la fuente"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.459066,
+          -34.600884
+        ]
+      },
+      "properties": {
+        "id": 245,
+        "nombre": "CeSAC Nº 22",
+        "direccion": "Fragata Pres. Sarmiento 2152",
+        "barrio": "La Paternal",
+        "comuna": 15,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.462336,
+          -34.601682
+        ]
+      },
+      "properties": {
+        "id": 246,
+        "nombre": "Sede 15",
+        "direccion": "Almirante F.J. Segui 2125, planta baja",
+        "barrio": "La Paternal",
+        "comuna": 15,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.429804,
+          -34.597887
+        ]
+      },
+      "properties": {
+        "id": 247,
+        "nombre": "Biblioteca Casa de la Lectura",
+        "direccion": "Lavalleja 924",
+        "barrio": "Villa Crespo",
+        "comuna": 15,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.431943,
+          -34.596178
+        ]
+      },
+      "properties": {
+        "id": 248,
+        "nombre": "Centro de Día 15",
+        "direccion": "Jufré N° 350",
+        "barrio": "Villa Crespo",
+        "comuna": 15,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.441278,
+          -34.599337
+        ]
+      },
+      "properties": {
+        "id": 249,
+        "nombre": "Comisaría Vecinal 15-B",
+        "direccion": "Camargo 645",
+        "barrio": "Villa Crespo",
+        "comuna": 15,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.463186,
+          -34.578972
+        ]
+      },
+      "properties": {
+        "id": 250,
+        "nombre": "Centro de Día 5",
+        "direccion": "Heredia N°1253",
+        "barrio": "Villa Ortuzar",
+        "comuna": 15,
+        "confianza": "alta",
+        "nota": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.470893,
+          -34.58731
+        ]
+      },
+      "properties": {
+        "id": 251,
+        "nombre": "Hospital general de agudos Dr. Enrique Tornu",
+        "direccion": "Combatientes De Malvinas 3002",
+        "barrio": "Villa Ortuzar",
+        "comuna": 15,
+        "confianza": "alta",
+        "nota": ""
+      }
+    }
+  ]
+}

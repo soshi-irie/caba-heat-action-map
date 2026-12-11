@@ -1,14 +1,4 @@
-import {
-  elderlyPopulationColor,
-  getElderlyPopulationOpacity,
-} from "../population-scale";
-import {
-  getLandsatOpacity,
-  surfaceTemperatureScale,
-  vegetationScale,
-} from "../landsat-scale";
-import { greenSpaceScale } from "../green-space-scale";
-import { hospitalRateScale } from "./hospitalRate";
+import { indicators, scaleOpacity } from "../indicators";
 import type { MapColorLayer, MapData } from "../types/map";
 
 /**
@@ -30,58 +20,22 @@ export function getComunaStyle(
       ? String(comuna)
       : "";
 
-  const percentage = mapData.elderlyPercentage?.[id];
-  const measurement =
-    activeColor === "surfaceTemperature"
-      ? mapData.surfaceTemperature?.comunas[id]?.surface_temperature_c
-      : activeColor === "vegetation"
-        ? mapData.vegetation?.comunas[id]?.ndvi
-        : undefined;
-
-  const scale =
-    activeColor === "surfaceTemperature"
-      ? surfaceTemperatureScale
-      : vegetationScale;
-
-  const greenSpace = mapData.greenSpace?.find(
-    (record) => String(record.comuna) === id,
-  )?.green_space_hectares_per_1000_inhabitants;
-  const value =
-    activeColor === "elderlyPercentage"
-      ? percentage
-      : activeColor === "greenSpace"
-        ? greenSpace
-        : activeColor === "hospitalRate"
-          ? mapData.hospitalRate?.[id]?.per100000
-          : measurement?.mean;
+  const indicator = activeColor === "none" ? null : indicators[activeColor];
+  const value = indicator?.comunaValue(mapData, id) ?? null;
 
   return {
     className: "comuna-boundary",
     color: "#2563eb",
     weight: 2,
-    fillColor:
-      activeColor !== "none"
-        ? value == null
-          ? "#e4e4e7"
-          : activeColor === "elderlyPercentage"
-            ? elderlyPopulationColor
-            : activeColor === "greenSpace"
-              ? greenSpaceScale.color
-              : activeColor === "hospitalRate"
-                ? hospitalRateScale.color
-                : scale.color
-        : "#2563eb",
-    fillOpacity:
-      activeColor !== "none"
-        ? value == null
-          ? 0.7
-          : activeColor === "elderlyPercentage"
-            ? getElderlyPopulationOpacity(value)
-            : activeColor === "greenSpace"
-              ? getLandsatOpacity(value, greenSpaceScale)
-              : activeColor === "hospitalRate"
-                ? getLandsatOpacity(value, hospitalRateScale)
-                : getLandsatOpacity(value, scale)
-        : 0.05,
+    fillColor: !indicator
+      ? "#2563eb"
+      : value == null
+        ? "#e4e4e7"
+        : indicator.scale.color,
+    fillOpacity: !indicator
+      ? 0.05
+      : value == null
+        ? 0.7
+        : scaleOpacity(indicator.scale, value),
   };
 }
